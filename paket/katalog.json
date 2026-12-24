@@ -650,7 +650,8 @@
     "pp-79-2013",
     "pp-65-2014",
     "pp-74-2014",
-    "pp-61-2016"
+    "pp-61-2016",
+    "uu-21-2025"
    ]
   },
   {
@@ -806,6 +807,48 @@
     "uu-11-1995",
     "uu-23-1999",
     "uu-21-2011"
+   ]
+  },
+  {
+   "id": "pertahanan",
+   "nama": "Pertahanan dan Keamanan",
+   "deskripsi": "Pertahanan Negara, Tentara Nasional Indonesia, dan Intelijen Negara.",
+   "isi": [
+    "uu-3-2025"
+   ]
+  },
+  {
+   "id": "daerah",
+   "nama": "Peraturan Kedaerahan",
+   "deskripsi": "Undang-Undang tentang pembentukan dan pengaturan provinsi, kabupaten, dan kota di Indonesia.",
+   "isi": [
+    "uu-4-2025",
+    "uu-5-2025",
+    "uu-6-2025",
+    "uu-7-2025",
+    "uu-8-2025",
+    "uu-9-2025",
+    "uu-10-2025",
+    "uu-11-2025",
+    "uu-12-2025",
+    "uu-13-2025"
+   ]
+  },
+  {
+   "id": "apbn",
+   "nama": "APBN",
+   "deskripsi": "Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara dan pertanggungjawaban pelaksanaannya.",
+   "isi": [
+    "uu-15-2025",
+    "uu-17-2025"
+   ]
+  },
+  {
+   "id": "kewarganegaraan",
+   "nama": "Kewarganegaraan",
+   "deskripsi": "Undang-Undang tentang kewarganegaraan, ekstradisi, dan hubungan hukum internasional.",
+   "isi": [
+    "uu-19-2025"
    ]
   }
  ],
@@ -14933,6 +14976,351 @@
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-3-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "3",
+   "tahun": 2025,
+   "singkatan": "UU Perubahan UU TNI",
+   "judul": "Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia",
+   "status": "Berlaku",
+   "perubahan": "Mengubah 34/2004",
+   "pasal": 2,
+   "angka": "7 butir perubahan",
+   "bpk_id": 319166,
+   "pdf": "https://peraturan.bpk.go.id/Details/319166",
+   "versi": 1,
+   "berkas": "uu-3-2025-v1.json.gz",
+   "ukuran": 6974,
+   "ukuran_asli": 48037,
+   "sha256": "b73f2df53810dfe067099d9b58449fcefca08be0ce9d8d758ab0f4b39ad054e2",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-4-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "4",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Gorontalo",
+   "judul": "Kabupaten Gorontalo di Provinsi Gorontalo",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 332355,
+   "pdf": "https://peraturan.bpk.go.id/Details/332355",
+   "versi": 1,
+   "berkas": "uu-4-2025-v1.json.gz",
+   "ukuran": 3197,
+   "ukuran_asli": 11043,
+   "sha256": "b1d08a40c0e774553a7aa1ad1ed7c9117cceb5a7b1ede4ae698a4e15a989156c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-5-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "5",
+   "tahun": 2025,
+   "singkatan": "UU Kota Gorontalo",
+   "judul": "Kota Gorontalo di Provinsi Gorontalo",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 332356,
+   "pdf": "https://peraturan.bpk.go.id/Details/332356",
+   "versi": 1,
+   "berkas": "uu-5-2025-v1.json.gz",
+   "ukuran": 3045,
+   "ukuran_asli": 10096,
+   "sha256": "85c5084fc2134a8980f939c73bacd1ad4b56dd5eb3416c564dc1c4e8ce63f486",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-6-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "6",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Buton",
+   "judul": "Kabupaten Buton di Provinsi Sulawesi Tenggara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 332357,
+   "pdf": "https://peraturan.bpk.go.id/Details/332357",
+   "versi": 1,
+   "berkas": "uu-6-2025-v1.json.gz",
+   "ukuran": 2688,
+   "ukuran_asli": 9243,
+   "sha256": "8e4c8f2919289fef6624315ec7014ec2e8b83a42ce3bf8c895ae94175c44c685",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-7-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "7",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Kolaka",
+   "judul": "Kabupaten Kolaka di Provinsi Sulawesi Tenggara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331516,
+   "pdf": "https://peraturan.bpk.go.id/Details/331516",
+   "versi": 1,
+   "berkas": "uu-7-2025-v1.json.gz",
+   "ukuran": 2857,
+   "ukuran_asli": 9939,
+   "sha256": "1b37ca4b4a7ac8dcb40a37127c402641164a51b2f44a3550d8ee1f9bdb46cb8b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-8-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "8",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Konawe",
+   "judul": "Kabupaten Konawe di Provinsi Sulawesi Tenggara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331517,
+   "pdf": "https://peraturan.bpk.go.id/Details/331517",
+   "versi": 1,
+   "berkas": "uu-8-2025-v1.json.gz",
+   "ukuran": 3121,
+   "ukuran_asli": 11022,
+   "sha256": "fdf19c1c228475c75e6ae843c3acd7ad8e8dd526576b0f754e4c2549c0188cd6",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-9-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "9",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Muna",
+   "judul": "Kabupaten Muna di Provinsi Sulawesi Tenggara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331519,
+   "pdf": "https://peraturan.bpk.go.id/Details/331519",
+   "versi": 1,
+   "berkas": "uu-9-2025-v1.json.gz",
+   "ukuran": 2819,
+   "ukuran_asli": 9893,
+   "sha256": "6e9004375ebd4c4de230fdbcc283cc9a45794c1ab893b969083d3bc4486c0452",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-10-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "10",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Bolaang Mongondow",
+   "judul": "Kabupaten Bolaang Mongondow di Provinsi Sulawesi Utara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331520,
+   "pdf": "https://peraturan.bpk.go.id/Details/331520",
+   "versi": 1,
+   "berkas": "uu-10-2025-v1.json.gz",
+   "ukuran": 2873,
+   "ukuran_asli": 10197,
+   "sha256": "19ef67ed3b6aa27b9589e864a5dcd64b0084632926d60acb5a2e93c3cfee20e1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-11-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "11",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Kepulauan Sangihe",
+   "judul": "Kabupaten Kepulauan Sangihe di Provinsi Sulawesi Utara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331524,
+   "pdf": "https://peraturan.bpk.go.id/Details/331524",
+   "versi": 1,
+   "berkas": "uu-11-2025-v1.json.gz",
+   "ukuran": 2820,
+   "ukuran_asli": 9970,
+   "sha256": "830f67d836d7880d27c61eb70d560677520d8f6fb0327870c6ea536b5ea6e5ba",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-12-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "12",
+   "tahun": 2025,
+   "singkatan": "UU Kabupaten Minahasa",
+   "judul": "Kabupaten Minahasa di Provinsi Sulawesi Utara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 331528,
+   "pdf": "https://peraturan.bpk.go.id/Details/331528",
+   "versi": 1,
+   "berkas": "uu-12-2025-v1.json.gz",
+   "ukuran": 2870,
+   "ukuran_asli": 10263,
+   "sha256": "0a1a4c4913cf41ded87af8334661f900617c9a34c21e204ee6940065882bcfaa",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-13-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "13",
+   "tahun": 2025,
+   "singkatan": "UU Kota Manado",
+   "judul": "Kota Manado di Provinsi Sulawesi Utara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 331531,
+   "pdf": "https://peraturan.bpk.go.id/Details/331531",
+   "versi": 1,
+   "berkas": "uu-13-2025-v1.json.gz",
+   "ukuran": 2676,
+   "ukuran_asli": 9061,
+   "sha256": "18c6e33bf662ffe187a5e6dbf8851b8eba72b4d80f84543eaf6d0811795d1a31",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-15-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "15",
+   "tahun": 2025,
+   "singkatan": "UU Pertanggungjawaban APBN 2024",
+   "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2024",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 13,
+   "angka": "",
+   "bpk_id": 330989,
+   "pdf": "https://peraturan.bpk.go.id/Details/330989",
+   "versi": 1,
+   "berkas": "uu-15-2025-v1.json.gz",
+   "ukuran": 10303,
+   "ukuran_asli": 43916,
+   "sha256": "49464287b5d83da44e3dd4f4750ee8d9e41426f7ec8b2feef83db3ad1fa8b301",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-17-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "17",
+   "tahun": 2025,
+   "singkatan": "UU APBN 2026",
+   "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2026",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 54,
+   "angka": "",
+   "bpk_id": 338666,
+   "pdf": "https://peraturan.bpk.go.id/Details/338666",
+   "versi": 1,
+   "berkas": "uu-17-2025-v1.json.gz",
+   "ukuran": 30655,
+   "ukuran_asli": 149317,
+   "sha256": "20cf866b05552fb0ad195411643484e0bc01eb4e1f482bab160ff1d30ec6950b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-19-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "19",
+   "tahun": 2025,
+   "singkatan": "UU Ekstradisi RI-Rusia",
+   "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Federasi Rusia tentang Ekstradisi (Treaty between the Republic of Indonesia and the Russian Federation on Extradition)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 334498,
+   "pdf": "https://peraturan.bpk.go.id/Details/334498",
+   "versi": 1,
+   "berkas": "uu-19-2025-v1.json.gz",
+   "ukuran": 2101,
+   "ukuran_asli": 6349,
+   "sha256": "6e6b484a2a2d8087854a96b708ace4d9b2cda041f4f594c22caaee0cbb86d14f",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "uu-21-2025",
+   "jenis": "Undang-Undang",
+   "nomor": "21",
+   "tahun": 2025,
+   "singkatan": "UU Pengelolaan Ruang Udara",
+   "judul": "Pengelolaan Ruang Udara",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 63,
+   "angka": "",
+   "bpk_id": 343632,
+   "pdf": "https://peraturan.bpk.go.id/Details/343632",
+   "versi": 1,
+   "berkas": "uu-21-2025-v1.json.gz",
+   "ukuran": 15908,
+   "ukuran_asli": 84976,
+   "sha256": "a19a242f2bc24258693a15be4e157c55f95e99ac4bbb1b2596f8db933369c81e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-25"
    }
   }
  ],
