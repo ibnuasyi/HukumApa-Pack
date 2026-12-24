@@ -34,4 +34,6 @@ jobs:
 
       - name: Jalankan unit test Rust (katalog, perpus, cetak, main)
         working-directory: aplikasi/src-tauri
+        env:
+          CARGO_PROFILE_TEST_OPT_LEVEL: "2"
         run: cargo test -- --nocapture

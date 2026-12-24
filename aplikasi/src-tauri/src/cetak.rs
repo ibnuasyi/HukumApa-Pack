@@ -121,15 +121,18 @@ impl Huruf {
 
 /// Huruf yang tidak ada di fon bawaan diganti padanannya.
 fn rapikan(s: &str) -> String {
-    s.chars()
-        .map(|c| match c {
-            '‟' => '“',
-            '→' | '➢' => '»',
-            '\u{37e}' => ';',
-            '\u{a0}' | '\t' => ' ',
-            c => c,
-        })
-        .collect()
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars() {
+        match c {
+            '‟' => out.push('“'),
+            '→' | '➢' => out.push('»'),
+            '\u{37e}' => out.push(';'),
+            '\u{a0}' | '\t' => out.push(' '),
+            '√' => out.push_str("akar "),
+            c => out.push(c),
+        }
+    }
+    out
 }
 
 /* ---------- Susunan: isi peraturan menjadi deretan blok ---------- */
