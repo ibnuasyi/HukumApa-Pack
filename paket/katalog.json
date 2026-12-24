@@ -41,7 +41,10 @@
         "uu-28-1999",
         "uu-39-1999",
         "uu-44-2008",
-        "uu-9-1998"
+        "uu-9-1998",
+        "uu-22-2022",
+        "uu-5-2021",
+        "uu-5-2020"
       ]
     },
     {
@@ -77,7 +80,10 @@
         "pp-40-2022",
         "pp-44-2024",
         "uu-30-1999",
-        "uu-3-2026"
+        "uu-3-2026",
+        "uu-8-2021",
+        "uu-9-2021",
+        "uu-10-2021"
       ]
     },
     {
@@ -256,7 +262,8 @@
         "pp-36-2017",
         "pp-45-2019",
         "pp-93-2021",
-        "pp-9-2022"
+        "pp-9-2022",
+        "uu-10-2020"
       ]
     },
     {
@@ -310,7 +317,8 @@
         "uu-18-2019",
         "uu-5-2017",
         "uu-11-2022",
-        "uu-4-2024"
+        "uu-4-2024",
+        "uu-23-2022"
       ]
     },
     {
@@ -334,7 +342,8 @@
         "pp-82-2012",
         "pp-15-2013",
         "pp-56-2022",
-        "uu-28-2026"
+        "uu-28-2026",
+        "uu-4-2021"
       ]
     },
     {
@@ -398,7 +407,9 @@
         "uu-59-2024",
         "uu-61-2024",
         "uu-64-2024",
-        "uu-21-2023"
+        "uu-21-2023",
+        "uu-3-2022",
+        "uu-6-2020"
       ]
     },
     {
@@ -479,7 +490,11 @@
         "uu-42-1999",
         "uu-16-2001",
         "uu-4-2026",
-        "uu-65-2024"
+        "uu-65-2024",
+        "uu-24-2022",
+        "uu-25-2022",
+        "uu-1-2021",
+        "uu-1-2020"
       ]
     },
     {
@@ -818,7 +833,10 @@
       "isi": [
         "uu-11-1995",
         "uu-23-1999",
-        "uu-21-2011"
+        "uu-21-2011",
+        "uu-1-2022",
+        "uu-2-2020",
+        "uu-13-2020"
       ]
     },
     {
@@ -834,7 +852,9 @@
         "uu-71-2024",
         "uu-2-2023",
         "uu-3-2023",
-        "uu-22-2023"
+        "uu-22-2023",
+        "uu-4-2020",
+        "uu-12-2020"
       ]
     },
     {
@@ -993,7 +1013,24 @@
         "uu-12-2023",
         "uu-13-2023",
         "uu-14-2023",
-        "uu-15-2023"
+        "uu-15-2023",
+        "uu-4-2022",
+        "uu-5-2022",
+        "uu-6-2022",
+        "uu-7-2022",
+        "uu-8-2022",
+        "uu-9-2022",
+        "uu-10-2022",
+        "uu-14-2022",
+        "uu-15-2022",
+        "uu-16-2022",
+        "uu-17-2022",
+        "uu-18-2022",
+        "uu-19-2022",
+        "uu-20-2022",
+        "uu-21-2022",
+        "uu-29-2022",
+        "uu-2-2021"
       ]
     },
     {
@@ -1007,7 +1044,13 @@
         "uu-60-2024",
         "uu-62-2024",
         "uu-18-2023",
-        "uu-19-2023"
+        "uu-19-2023",
+        "uu-26-2022",
+        "uu-28-2022",
+        "uu-3-2021",
+        "uu-6-2021",
+        "uu-8-2020",
+        "uu-9-2020"
       ]
     },
     {
@@ -19350,6 +19393,998 @@
       "ukuran": 6341,
       "ukuran_asli": 18957,
       "sha256": "57deb9651e4f4927ec67a438d5d6f0bee46421a150cd3797c1d704029b440b6e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2022,
+      "singkatan": "UU HKPD",
+      "judul": "Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 189,
+      "angka": 0,
+      "bpk_id": 195696,
+      "pdf": "https://peraturan.bpk.go.id/Details/195696",
+      "versi": 1,
+      "berkas": "uu-1-2022-v1.json.gz",
+      "ukuran": 41610,
+      "ukuran_asli": 228124,
+      "sha256": "dc6c2eaf2dbb3aa0d69669625e110ee6f6f1ca4ec15fcc62b4fcc1df2cb026bb",
+      "bukti": {
+        "tingkat": "belum",
+        "tanggal": "2026-12-25",
+        "temuan": [
+          "Pasal 44 ayat 3 lalu 6"
+        ]
+      }
+    },
+    {
+      "slug": "uu-3-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2022,
+      "singkatan": "UU IKN",
+      "judul": "Ibu Kota Negara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 43,
+      "angka": 0,
+      "bpk_id": 198400,
+      "pdf": "https://peraturan.bpk.go.id/Details/198400",
+      "versi": 1,
+      "berkas": "uu-3-2022-v1.json.gz",
+      "ukuran": 15041,
+      "ukuran_asli": 75312,
+      "sha256": "ce0b816ca492d4c80475b3c9695444c80c931dc3a5d1218e525e8d1f2926ecc4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Sulawesi Selatan",
+      "judul": "Provinsi Sulawesi Selatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 202500,
+      "pdf": "https://peraturan.bpk.go.id/Details/202500",
+      "versi": 1,
+      "berkas": "uu-4-2022-v1.json.gz",
+      "ukuran": 2097,
+      "ukuran_asli": 7771,
+      "sha256": "9668962575cee1fe81ce7224693ae2402a79f16773a7a80b8a375328ada61a3e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Sulawesi Utara",
+      "judul": "Provinsi Sulawesi Utara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 202511,
+      "pdf": "https://peraturan.bpk.go.id/Details/202511",
+      "versi": 1,
+      "berkas": "uu-5-2022-v1.json.gz",
+      "ukuran": 2327,
+      "ukuran_asli": 8851,
+      "sha256": "2ae34cc1d2d20bb5bbf004fa359f26ec6bf70480c8ee7d867749ad997b8a4d11",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Sulawesi Tengah",
+      "judul": "Provinsi Sulawesi Tengah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 7,
+      "angka": 0,
+      "bpk_id": 202519,
+      "pdf": "https://peraturan.bpk.go.id/Details/202519",
+      "versi": 1,
+      "berkas": "uu-6-2022-v1.json.gz",
+      "ukuran": 1960,
+      "ukuran_asli": 6994,
+      "sha256": "ab3096d3607364a0511b657f04b22995869227f227db99e7f4f5d90fa0dd2d51",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-7-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "7",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Sulawesi Tenggara",
+      "judul": "Provinsi Sulawesi Tenggara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 202527,
+      "pdf": "https://peraturan.bpk.go.id/Details/202527",
+      "versi": 1,
+      "berkas": "uu-7-2022-v1.json.gz",
+      "ukuran": 2427,
+      "ukuran_asli": 9220,
+      "sha256": "49a550ba0d1cac8e647cd062eeeb3e35d8c001497eb9ac685aa521711adc6eec",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Kalimantan Selatan",
+      "judul": "Provinsi Kalimantan Selatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 16,
+      "angka": 0,
+      "bpk_id": 202556,
+      "pdf": "https://peraturan.bpk.go.id/Details/202556",
+      "versi": 1,
+      "berkas": "uu-8-2022-v1.json.gz",
+      "ukuran": 2106,
+      "ukuran_asli": 8085,
+      "sha256": "3cdee3baf14809c6b0690873f1d3e9e9462c19b81113200cf21fdd08dbe342f3",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Kalimantan Barat",
+      "judul": "Provinsi Kalimantan Barat",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 202573,
+      "pdf": "https://peraturan.bpk.go.id/Details/202573",
+      "versi": 1,
+      "berkas": "uu-9-2022-v1.json.gz",
+      "ukuran": 1744,
+      "ukuran_asli": 5693,
+      "sha256": "173c418de095b33da06c1a95837ad9085997a4d1c6ccf0d3331fcd0112048344",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Kalimantan Timur",
+      "judul": "Provinsi Kalimantan Timur",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 202576,
+      "pdf": "https://peraturan.bpk.go.id/Details/202576",
+      "versi": 1,
+      "berkas": "uu-10-2022-v1.json.gz",
+      "ukuran": 2334,
+      "ukuran_asli": 7872,
+      "sha256": "ae2ea96de9853f6466c29ed63357ddbec5b129d1f2b84104a201a9935eb08112",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Papua Selatan",
+      "judul": "Pembentukan Provinsi Papua Selatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 23,
+      "angka": 0,
+      "bpk_id": 217796,
+      "pdf": "https://peraturan.bpk.go.id/Details/217796",
+      "versi": 1,
+      "berkas": "uu-14-2022-v1.json.gz",
+      "ukuran": 6309,
+      "ukuran_asli": 28440,
+      "sha256": "ebf728367fae29cde2b64b51f3f15d74a92c48818f4605c5b9e9b0f5279e1a1d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-15-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "15",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Papua Tengah",
+      "judul": "Pembentukan Provinsi Papua Tengah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 23,
+      "angka": 0,
+      "bpk_id": 217798,
+      "pdf": "https://peraturan.bpk.go.id/Details/217798",
+      "versi": 1,
+      "berkas": "uu-15-2022-v1.json.gz",
+      "ukuran": 5461,
+      "ukuran_asli": 24883,
+      "sha256": "1137ef470ac156bc8dab8bc5e0f95f3c01d7eada19395eafc26c31e5327ce88b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-16-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "16",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Papua Pegunungan",
+      "judul": "Pembentukan Provinsi Papua Pegunungan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 24,
+      "angka": 0,
+      "bpk_id": 217799,
+      "pdf": "https://peraturan.bpk.go.id/Details/217799",
+      "versi": 1,
+      "berkas": "uu-16-2022-v1.json.gz",
+      "ukuran": 5389,
+      "ukuran_asli": 24812,
+      "sha256": "a0080297d09fee15142c64805f7fd9f47013f6ed4559fbb881de2c42bed1482c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-17-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "17",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Sumatera Barat",
+      "judul": "Provinsi Sumatera Barat",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 8,
+      "angka": 0,
+      "bpk_id": 217800,
+      "pdf": "https://peraturan.bpk.go.id/Details/217800",
+      "versi": 1,
+      "berkas": "uu-17-2022-v1.json.gz",
+      "ukuran": 2472,
+      "ukuran_asli": 8379,
+      "sha256": "8c62989b3df4b26b33bc87267bf16a18ff0b663d0b749ef7481edc3be3d87396",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-18-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "18",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Jambi",
+      "judul": "Provinsi Jambi",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 217801,
+      "pdf": "https://peraturan.bpk.go.id/Details/217801",
+      "versi": 1,
+      "berkas": "uu-18-2022-v1.json.gz",
+      "ukuran": 2946,
+      "ukuran_asli": 10020,
+      "sha256": "6018f57b174b5e7bbf84719868fc4866bf5a73289a4358dfe324ead82417313c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-19-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "19",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Riau",
+      "judul": "Provinsi Riau",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 217802,
+      "pdf": "https://peraturan.bpk.go.id/Details/217802",
+      "versi": 1,
+      "berkas": "uu-19-2022-v1.json.gz",
+      "ukuran": 2927,
+      "ukuran_asli": 10074,
+      "sha256": "25dfc03573f932e44c636e4c1e68e78bb3459f6f5f751cd7e005a4a54dca3e0f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-20-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "20",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Nusa Tenggara Barat",
+      "judul": "Provinsi Nusa Tenggara Barat",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 217804,
+      "pdf": "https://peraturan.bpk.go.id/Details/217804",
+      "versi": 1,
+      "berkas": "uu-20-2022-v1.json.gz",
+      "ukuran": 1994,
+      "ukuran_asli": 6722,
+      "sha256": "7b24e3a3afcffaaca80ddc4938bedd97c8b05c344de052d17e7ee77d01698db8",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-21-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "21",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Nusa Tenggara Timur",
+      "judul": "Provinsi Nusa Tenggara Timur",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 217806,
+      "pdf": "https://peraturan.bpk.go.id/Details/217806",
+      "versi": 1,
+      "berkas": "uu-21-2022-v1.json.gz",
+      "ukuran": 2157,
+      "ukuran_asli": 7351,
+      "sha256": "fb63713f12b4dc12b16d3df255d81a8c3a52c119d307e6dec2a3ec195f4e25db",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-22-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "22",
+      "tahun": 2022,
+      "singkatan": "UU Pemasyarakatan",
+      "judul": "Pemasyarakatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 100,
+      "angka": 0,
+      "bpk_id": 218804,
+      "pdf": "https://peraturan.bpk.go.id/Details/218804",
+      "versi": 1,
+      "berkas": "uu-22-2022-v1.json.gz",
+      "ukuran": 17182,
+      "ukuran_asli": 105529,
+      "sha256": "75a57fccc7dc189721193b17b99c37176f68cc168439fe70271bcb7853c4d91b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-23-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "23",
+      "tahun": 2022,
+      "singkatan": "UU Pendidikan dan Layanan Psikologi",
+      "judul": "Pendidikan dan Layanan Psikologi",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 61,
+      "angka": 0,
+      "bpk_id": 218816,
+      "pdf": "https://peraturan.bpk.go.id/Details/218816",
+      "versi": 1,
+      "berkas": "uu-23-2022-v1.json.gz",
+      "ukuran": 10721,
+      "ukuran_asli": 55943,
+      "sha256": "0f212ac6eb30b5eb0bc49be880fd27b216bdbcfb136fc379f9b5b646bfd541da",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-24-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "24",
+      "tahun": 2022,
+      "singkatan": "UU RCEP",
+      "judul": "Pengesahan Regional Comprehensive Economic Partnership Agreement (Persetujuan Kemitraan Ekonomi Komprehensif Regional)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 228347,
+      "pdf": "https://peraturan.bpk.go.id/Details/228347",
+      "versi": 1,
+      "berkas": "uu-24-2022-v1.json.gz",
+      "ukuran": 1585,
+      "ukuran_asli": 4284,
+      "sha256": "d5754efedd4ae95aadc2875aa70d98fc40e82b43a4be4d3e90c4b54f7378ea68",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-25-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "25",
+      "tahun": 2022,
+      "singkatan": "UU IK-CEPA",
+      "judul": "Pengesahan Perjanjian Kemitraan Ekonomi Komprehensif antara Pemerintah Republik Indonesia dan Pemerintah Republik Korea",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 228475,
+      "pdf": "https://peraturan.bpk.go.id/Details/228475",
+      "versi": 1,
+      "berkas": "uu-25-2022-v1.json.gz",
+      "ukuran": 1587,
+      "ukuran_asli": 4736,
+      "sha256": "668a981dc28c757e8d1e13dfacdc8b3283cfdf3a48b58ffadf3e435c4cb8b4d5",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-26-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "26",
+      "tahun": 2022,
+      "singkatan": "UU Pertanggungjawaban APBN 2021",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2021",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 12,
+      "angka": 0,
+      "bpk_id": 230406,
+      "pdf": "https://peraturan.bpk.go.id/Details/230406",
+      "versi": 1,
+      "berkas": "uu-26-2022-v1.json.gz",
+      "ukuran": 4513,
+      "ukuran_asli": 18996,
+      "sha256": "f6a13d7a8196023e86177174ff3cc6f951086880e85dc417f6ba6e265064ef06",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-28-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "28",
+      "tahun": 2022,
+      "singkatan": "UU APBN 2023",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 55,
+      "angka": 0,
+      "bpk_id": 232782,
+      "pdf": "https://peraturan.bpk.go.id/Details/232782",
+      "versi": 1,
+      "berkas": "uu-28-2022-v1.json.gz",
+      "ukuran": 33092,
+      "ukuran_asli": 158647,
+      "sha256": "6b5cc512fce87bfbe874fb82b05dec7538f80256c97f40a5e3643d99a40881d0",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-29-2022",
+      "jenis": "Undang-Undang",
+      "nomor": "29",
+      "tahun": 2022,
+      "singkatan": "UU Provinsi Papua Barat Daya",
+      "judul": "Pembentukan Provinsi Papua Barat Daya",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 24,
+      "angka": 0,
+      "bpk_id": 232726,
+      "pdf": "https://peraturan.bpk.go.id/Details/232726",
+      "versi": 1,
+      "berkas": "uu-29-2022-v1.json.gz",
+      "ukuran": 6491,
+      "ukuran_asli": 30286,
+      "sha256": "3b6417bfc974be50b71333d0ba8613e2c114eeb3218e88d429851ee3d428e68d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2021,
+      "singkatan": "UU IE-CEPA (EFTA)",
+      "judul": "Pengesahan Comprehensive Economic Partnership Agreement Between The Republic of Indonesia and The EFTA States (Persetujuan Kemitraan Ekonomi Komprehensif antara Republik Indonesia dan Negara-Negara EFTA)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 172399,
+      "pdf": "https://peraturan.bpk.go.id/Details/172399",
+      "versi": 1,
+      "berkas": "uu-1-2021-v1.json.gz",
+      "ukuran": 3009,
+      "ukuran_asli": 8886,
+      "sha256": "3d9395d3575862d5b69d82421d1553c7e25bd8602951a53a1fe4cbe45daea4a1",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2021,
+      "singkatan": "UU Perubahan Kedua Otsus Papua",
+      "judul": "Perubahan Kedua atas Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Papua",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 172403,
+      "pdf": "https://peraturan.bpk.go.id/Details/172403",
+      "versi": 1,
+      "berkas": "uu-2-2021-v1.json.gz",
+      "ukuran": 9832,
+      "ukuran_asli": 40874,
+      "sha256": "8b4c890c82ed95a5a604bb67f7a8df346102b9a318d74a216fa3010963b52a21",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2021,
+      "singkatan": "UU Pertanggungjawaban APBN 2020",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 14,
+      "angka": 0,
+      "bpk_id": 184578,
+      "pdf": "https://peraturan.bpk.go.id/Details/184578",
+      "versi": 1,
+      "berkas": "uu-3-2021-v1.json.gz",
+      "ukuran": 12169,
+      "ukuran_asli": 51703,
+      "sha256": "5bfcb1da7bc9a61ea10fa412f917ab52435337c456e15d29c640f9b509d0b742",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2021,
+      "singkatan": "UU ASEAN E-Commerce",
+      "judul": "Pengesahan ASEAN Agreement on Electronic Commerce (Persetujuan ASEAN tentang Perdagangan Melalui Sistem Elektronik)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 184579,
+      "pdf": "https://peraturan.bpk.go.id/Details/184579",
+      "versi": 1,
+      "berkas": "uu-4-2021-v1.json.gz",
+      "ukuran": 2926,
+      "ukuran_asli": 8633,
+      "sha256": "e9cdf9ed54d95de779e12064ef51a0d77d77f9e94202a413c86d784d85938394",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2021,
+      "singkatan": "UU MLA Pidana RI-Rusia",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Federasi Rusia tentang Bantuan Hukum Timbal Balik dalam Masalah Pidana",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 187207,
+      "pdf": "https://peraturan.bpk.go.id/Details/187207",
+      "versi": 1,
+      "berkas": "uu-5-2021-v1.json.gz",
+      "ukuran": 2339,
+      "ukuran_asli": 6969,
+      "sha256": "ead98ae93e4416c5cb8a81f144663520ad7ff32b3172a82a470175b4878588e4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2021,
+      "singkatan": "UU APBN 2022",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 51,
+      "angka": 0,
+      "bpk_id": 185161,
+      "pdf": "https://peraturan.bpk.go.id/Details/185161",
+      "versi": 1,
+      "berkas": "uu-6-2021-v1.json.gz",
+      "ukuran": 32791,
+      "ukuran_asli": 155443,
+      "sha256": "286ede03ba9f4969d2ba213da3088c6e84bbb5b2a32bdd09f18bd3616e52156c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2021,
+      "singkatan": "UU Pembentukan 5 PTA",
+      "judul": "Pembentukan Pengadilan Tinggi Agama Bali, Pengadilan Tinggi Agama Papua Barat, Pengadilan Tinggi Agama Kepulauan Riau, Pengadilan Tinggi Agama Sulawesi Barat, dan Pengadilan Tinggi Agama Kalimantan Utara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 11,
+      "angka": 0,
+      "bpk_id": 195537,
+      "pdf": "https://peraturan.bpk.go.id/Details/195537",
+      "versi": 1,
+      "berkas": "uu-8-2021-v1.json.gz",
+      "ukuran": 3881,
+      "ukuran_asli": 20154,
+      "sha256": "2b2e5a1039d055bd486849c1bfb09eec2cfa24730bce7edd121f5627a83043c9",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2021,
+      "singkatan": "UU Pembentukan 4 PT",
+      "judul": "Pembentukan Pengadilan Tinggi Papua Barat, Pengadilan Tinggi Kepulauan Riau, Pengadilan Tinggi Sulawesi Barat, dan Pengadilan Tinggi Kalimantan Utara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 11,
+      "angka": 0,
+      "bpk_id": 195541,
+      "pdf": "https://peraturan.bpk.go.id/Details/195541",
+      "versi": 1,
+      "berkas": "uu-9-2021-v1.json.gz",
+      "ukuran": 3634,
+      "ukuran_asli": 18336,
+      "sha256": "692da027adbe165b7c506ee753df9d1fd3b4806a6c93eaf29c2fc069286f5f59",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2021",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2021,
+      "singkatan": "UU Pembentukan 4 PTTUN",
+      "judul": "Pembentukan Pengadilan Tinggi Tata Usaha Negara Palembang, Pengadilan Tinggi Tata Usaha Negara Banjarmasin, Pengadilan Tinggi Tata Usaha Negara Mataram, dan Pengadilan Tinggi Tata Usaha Negara Manado",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 11,
+      "angka": 0,
+      "bpk_id": 195543,
+      "pdf": "https://peraturan.bpk.go.id/Details/195543",
+      "versi": 1,
+      "berkas": "uu-10-2021-v1.json.gz",
+      "ukuran": 4368,
+      "ukuran_asli": 21736,
+      "sha256": "15cd9bb3ae18106e457e572f62cbf3ff51cf7094f6ece7aae5a58823159c1279",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2020,
+      "singkatan": "UU IA-CEPA",
+      "judul": "Pengesahan Persetujuan Kemitraan Ekonomi Komprehensif Indonesia-Australia (Indonesia-Australia Comprehensive Economic Partnership Agreement)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 134563,
+      "pdf": "https://peraturan.bpk.go.id/Details/134563",
+      "versi": 1,
+      "berkas": "uu-1-2020-v1.json.gz",
+      "ukuran": 2605,
+      "ukuran_asli": 7478,
+      "sha256": "20b5abcb65fa52faa32d05b8f368173226fdc7bace5339ccdd8744c5ded2f136",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2020,
+      "singkatan": "UU Penetapan Perppu Covid-19",
+      "judul": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2020 tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi Corona Virus Disease 2019 (Covid-19) dan/atau Dalam Rangka Menghadapi Ancaman yang Membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 137323,
+      "pdf": "https://peraturan.bpk.go.id/Details/137323",
+      "versi": 1,
+      "berkas": "uu-2-2020-v1.json.gz",
+      "ukuran": 2968,
+      "ukuran_asli": 10151,
+      "sha256": "16980b13ba0acf31f094960fdda814fc5f91dd4c8610b331e29914ccad0349a7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2020,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Ukraina",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Kabinet Menteri Ukraina tentang Kerja Sama dalam Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 143974,
+      "pdf": "https://peraturan.bpk.go.id/Details/143974",
+      "versi": 1,
+      "berkas": "uu-4-2020-v1.json.gz",
+      "ukuran": 1621,
+      "ukuran_asli": 4576,
+      "sha256": "a3ce5f9ab70f988ab576556e8f729690554ff4e577fcebcf95a75a9600be1776",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2020,
+      "singkatan": "UU MLA Pidana RI-Swiss",
+      "judul": "Pengesahan Perjanjian tentang Bantuan Hukum Timbal Balik dalam Masalah Pidana antara Republik Indonesia dan Konfederasi Swiss",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 143983,
+      "pdf": "https://peraturan.bpk.go.id/Details/143983",
+      "versi": 1,
+      "berkas": "uu-5-2020-v1.json.gz",
+      "ukuran": 2172,
+      "ukuran_asli": 6549,
+      "sha256": "e0b455b4cc78ae8eacac260579031582166d737ff914dcfe706fdf7cafe7c530",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2020,
+      "singkatan": "UU Penetapan Perppu Pilkada 2020",
+      "judul": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2020 tentang Perubahan Ketiga atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota Menjadi Undang-Undang Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 143512,
+      "pdf": "https://peraturan.bpk.go.id/Details/143512",
+      "versi": 1,
+      "berkas": "uu-6-2020-v1.json.gz",
+      "ukuran": 1909,
+      "ukuran_asli": 7942,
+      "sha256": "3cf487e960b13dbce3c45512b0615992bfba57dce0745e00e03a428cb9c5ccc8",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2020,
+      "singkatan": "UU Pertanggungjawaban APBN 2019",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2019",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 15,
+      "angka": 0,
+      "bpk_id": 149746,
+      "pdf": "https://peraturan.bpk.go.id/Details/149746",
+      "versi": 1,
+      "berkas": "uu-8-2020-v1.json.gz",
+      "ukuran": 12006,
+      "ukuran_asli": 47405,
+      "sha256": "7a9ae46941db608c2c96ae2d931ff95017108cbdf85b0f17a576b82314c15b31",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2020,
+      "singkatan": "UU APBN 2021",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2021",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 60,
+      "angka": 0,
+      "bpk_id": 149747,
+      "pdf": "https://peraturan.bpk.go.id/Details/149747",
+      "versi": 1,
+      "berkas": "uu-9-2020-v1.json.gz",
+      "ukuran": 29833,
+      "ukuran_asli": 150902,
+      "sha256": "d2e30a72bfd5a5c8f6f73133d40e8754bfa72144a8089f2f548961c538adb5d5",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2020,
+      "singkatan": "UU Bea Meterai",
+      "judul": "Bea Meterai",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 35,
+      "angka": 0,
+      "bpk_id": 149748,
+      "pdf": "https://peraturan.bpk.go.id/Details/149748",
+      "versi": 1,
+      "berkas": "uu-10-2020-v1.json.gz",
+      "ukuran": 10842,
+      "ukuran_asli": 50470,
+      "sha256": "ba3e31f9674085d9a602c87bdba2e57331f3285519dc93f0e1d1ab42f1410190",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2020,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Swedia",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Swedia tentang Kerja Sama dalam Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 154124,
+      "pdf": "https://peraturan.bpk.go.id/Details/154124",
+      "versi": 1,
+      "berkas": "uu-12-2020-v1.json.gz",
+      "ukuran": 1655,
+      "ukuran_asli": 4658,
+      "sha256": "68160844e5996302da50b128da15e4b19ea7c2b3bd43e3da7d04122bbf7a4e07",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2020",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2020,
+      "singkatan": "UU AFAS Jasa Keuangan VII",
+      "judul": "Pengesahan Protocol to Implement the Seventh Package of Commitments on Financial Services under the ASEAN Framework Agreement on Services",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 154401,
+      "pdf": "https://peraturan.bpk.go.id/Details/154401",
+      "versi": 1,
+      "berkas": "uu-13-2020-v1.json.gz",
+      "ukuran": 4736,
+      "ukuran_asli": 15241,
+      "sha256": "8361d1ab2cc83beeb5aa26ba4ec21f3047fd84e0a25c2c5fef17c198cb63b25f",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
