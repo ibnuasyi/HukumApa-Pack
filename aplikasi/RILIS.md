@@ -99,3 +99,18 @@ Workflow meneruskan secret Apple berikut ke `tauri-action` apabila pengelola mem
 - `APPLE_TEAM_ID`: Team ID akun Apple Developer
 
 Selama secret tersebut belum diisi, aplikasi tetap dapat dibangun dan diunduh pengguna dengan petunjuk buka bawaan di Windows (**More info -> Run anyway**) dan macOS (**System Settings -> Privacy & Security -> Open Anyway**).
+
+## Rilis paket data ke GitHub Releases
+
+Selain rilis aplikasi desktop, berkas [`.github/workflows/rilis-paket.yml`](../.github/workflows/rilis-paket.yml) dapat dipakai untuk menerbitkan paket data (`semua.hukumapa`, `katalog.json`, dan opsional seluruh `.json.gz`) ke GitHub Releases secara terpisah tanpa perlu menyimpan ulang arsip biner besar di riwayat Git.
+
+### Cara menjalankan
+
+1. Buka tab **Actions -> Rilis Paket Data HukumApa -> Run workflow** (atau kirim tag berawalan `paket-*`, misalnya `paket-terbaru`).
+2. Pilih `mode`:
+   - **`bundel-dan-katalog` (bawaan):** memverifikasi seluruh SHA-256 di `paket/katalog.json`, membangun ulang `semua.hukumapa` secara otomatis, lalu mengunggah `semua.hukumapa` dan `katalog.json` ke Release.
+   - **`semua-berkas`:** ikut mengunggah seluruh berkas `.json.gz` yang tercantum di `paket/katalog.json` ke Release sehingga alamat `https://github.com/<pemilik>/<repo>/releases/download/<tag>/katalog.json` dapat langsung dipakai di menu **Setelan -> Alamat katalog paket** pada aplikasi HukumApa.
+
+### Catatan batas GitHub Releases
+
+GitHub Releases membatasi maksimal **1.000 aset per satu Release**. Workflow akan berhenti otomatis dengan pesan peringatan jika mode `semua-berkas` dipilih saat jumlah berkas mendekati batas tersebut (di atas 990 aset). Untuk koleksi yang melebihi batas itu, gunakan mode `bundel-dan-katalog`, pecah rilis data per tahun/segmen (karena `katalog.rs` mendukung alamat URL penuh per berkas), atau simpan berkas `.json.gz` di object storage seperti Cloudflare R2.

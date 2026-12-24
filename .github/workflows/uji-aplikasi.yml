@@ -1,0 +1,37 @@
+name: Uji Aplikasi HukumApa
+
+on:
+  pull_request:
+    paths:
+      - "aplikasi/**"
+      - ".github/workflows/uji-aplikasi.yml"
+  push:
+    paths:
+      - "aplikasi/**"
+      - ".github/workflows/uji-aplikasi.yml"
+  workflow_dispatch:
+
+jobs:
+  cargo-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust build
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: aplikasi/src-tauri
+
+      - name: Siapkan paket bawaan aplikasi
+        shell: bash
+        run: |
+          mkdir -p aplikasi/src-tauri/paket
+          cp paket/katalog.json aplikasi/src-tauri/paket/katalog.json
+
+      - name: Jalankan unit test Rust (katalog, perpus, cetak, main)
+        working-directory: aplikasi/src-tauri
+        run: cargo test -- --nocapture

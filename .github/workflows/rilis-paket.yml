@@ -1,0 +1,157 @@
+name: Rilis Paket Data HukumApa
+
+on:
+  push:
+    tags:
+      - "paket-*"
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Tag rilis paket data (mis. paket-terbaru atau paket-2026-12)"
+        required: true
+        default: "paket-terbaru"
+      mode:
+        description: "Aset yang diunggah ke GitHub Releases"
+        type: choice
+        default: "bundel-dan-katalog"
+        options:
+          - bundel-dan-katalog
+          - semua-berkas
+      draft:
+        description: "Terbitkan sebagai draft release"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  rilis-paket:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verifikasi integritas paket dan bangun semua.hukumapa
+        id: verifikasi
+        shell: bash
+        env:
+          MODE: ${{ github.event.inputs.mode || 'bundel-dan-katalog' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys, zipfile
+          from pathlib import Path
+
+          paket_dir = Path("paket")
+          kat_path = paket_dir / "katalog.json"
+          if not kat_path.exists():
+              sys.exit("Galat: paket/katalog.json tidak ditemukan.")
+
+          kat = json.loads(kat_path.read_text("utf-8"))
+          semua = kat.get("peraturan", []) + kat.get("putusan", [])
+          galat = []
+          berkas_aktif = []
+
+          for ent in semua:
+              nama = ent["berkas"]
+              p = paket_dir / nama
+              if not p.exists():
+                  galat.append(f"berkas hilang: {nama}")
+                  continue
+              data = p.read_bytes()
+              if len(data) != ent["ukuran"] or hashlib.sha256(data).hexdigest() != ent["sha256"]:
+                  galat.append(f"SHA-256 atau ukuran tidak cocok: {nama}")
+                  continue
+              berkas_aktif.append(p)
+
+          if galat:
+              sys.exit("Integritas paket gagal:\n" + "\n".join(galat[:20]))
+
+          mode = os.environ.get("MODE", "bundel-dan-katalog")
+          if mode == "semua-berkas" and len(berkas_aktif) + 2 > 990:
+              sys.exit(
+                  f"Jumlah aset ({len(berkas_aktif) + 2}) mendekati batas 1.000 aset per GitHub Release. "
+                  "Gunakan mode 'bundel-dan-katalog' atau pecah rilis data per kelompok/tahun."
+              )
+
+          out_dir = Path("dist_paket")
+          out_dir.mkdir(exist_ok=True)
+          bundle_path = out_dir / "semua.hukumapa"
+          with zipfile.ZipFile(bundle_path, "w") as z:
+              z.write(kat_path, "katalog.json")
+              for p in berkas_aktif:
+                  z.write(p, p.name)
+
+          with zipfile.ZipFile(bundle_path, "r") as z:
+              bad = z.testzip()
+              if bad:
+                  sys.exit(f"Arsip semua.hukumapa rusak di entri: {bad}")
+
+          (out_dir / "daftar_aset.txt").write_text(
+              "\n".join(str(p) for p in berkas_aktif) + "\n", encoding="utf-8"
+          )
+          out_env = Path(os.environ["GITHUB_OUTPUT"])
+          with out_env.open("a", encoding="utf-8") as f:
+              f.write(f"jumlah_peraturan={len(kat.get('peraturan', []))}\n")
+              f.write(f"jumlah_putusan={len(kat.get('putusan', []))}\n")
+              f.write(f"jumlah_paket={len(kat.get('paket', []))}\n")
+              f.write(f"terbit={kat.get('terbit', '')}\n")
+          print(
+              f"OK: {len(kat.get('paket', []))} paket, "
+              f"{len(kat.get('peraturan', []))} peraturan, "
+              f"{len(kat.get('putusan', []))} putusan, "
+              f"semua.hukumapa={bundle_path.stat().st_size // 1024} KB"
+          )
+          PY
+
+      - name: Buat atau perbarui GitHub Release paket data
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.inputs.tag_name || github.ref_name }}
+          MODE: ${{ github.event.inputs.mode || 'bundel-dan-katalog' }}
+          DRAFT: ${{ github.event.inputs.draft || 'false' }}
+          JML_PER: ${{ steps.verifikasi.outputs.jumlah_peraturan }}
+          JML_PUT: ${{ steps.verifikasi.outputs.jumlah_putusan }}
+          JML_PKT: ${{ steps.verifikasi.outputs.jumlah_paket }}
+          TERBIT: ${{ steps.verifikasi.outputs.terbit }}
+        run: |
+          CATATAN=$(cat <<EOF
+          Paket data **HukumApa** (terbit ${TERBIT}):
+          - **${JML_PKT}** segmen paket
+          - **${JML_PER}** peraturan perundang-undangan
+          - **${JML_PUT}** putusan pengadilan/MK
+
+          **Cara pakai:**
+          - Unduh \`semua.hukumapa\` untuk pemasangan offline lewat **Unduh paket -> Pasang dari berkas**.
+          - Jika mode \`semua-berkas\` dipakai, alamat katalog \`https://github.com/${{ github.repository }}/releases/download/${TAG}/katalog.json\` bisa dimasukkan langsung ke **Setelan -> Alamat katalog paket** di aplikasi HukumApa.
+          EOF
+          )
+
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release edit "$TAG" --repo "${{ github.repository }}" \
+              --title "Paket Data HukumApa (${TAG})" \
+              --notes "$CATATAN"
+          else
+            EXTRA=""
+            if [ "$DRAFT" = "true" ]; then
+              EXTRA="--draft"
+            fi
+            gh release create "$TAG" --repo "${{ github.repository }}" \
+              --title "Paket Data HukumApa (${TAG})" \
+              --notes "$CATATAN" $EXTRA
+          fi
+
+          gh release upload "$TAG" dist_paket/semua.hukumapa paket/katalog.json \
+            --clobber --repo "${{ github.repository }}"
+
+          if [ "$MODE" = "semua-berkas" ]; then
+            xargs -a dist_paket/daftar_aset.txt -n 40 \
+              gh release upload "$TAG" --clobber --repo "${{ github.repository }}"
+          fi
