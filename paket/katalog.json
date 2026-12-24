@@ -76,7 +76,8 @@
         "pp-74-2016",
         "pp-40-2022",
         "pp-44-2024",
-        "uu-30-1999"
+        "uu-30-1999",
+        "uu-3-2026"
       ]
     },
     {
@@ -194,7 +195,8 @@
         "pp-22-2022",
         "pp-59-2022",
         "uu-2-2004",
-        "uu-7-1981"
+        "uu-7-1981",
+        "uu-2-2026"
       ]
     },
     {
@@ -330,7 +332,8 @@
         "pp-61-2010",
         "pp-82-2012",
         "pp-15-2013",
-        "pp-56-2022"
+        "pp-56-2022",
+        "uu-28-2026"
       ]
     },
     {
@@ -469,7 +472,8 @@
         "pp-47-2024",
         "pp-34-2025",
         "uu-42-1999",
-        "uu-16-2001"
+        "uu-16-2001",
+        "uu-4-2026"
       ]
     },
     {
@@ -840,7 +844,8 @@
       "deskripsi": "Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara dan pertanggungjawaban pelaksanaannya.",
       "isi": [
         "uu-15-2025",
-        "uu-17-2025"
+        "uu-17-2025",
+        "uu-26-2026"
       ]
     },
     {
@@ -15318,6 +15323,121 @@
       "ukuran": 15908,
       "ukuran_asli": 84976,
       "sha256": "a19a242f2bc24258693a15be4e157c55f95e99ac4bbb1b2596f8db933369c81e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2026",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2026,
+      "singkatan": "UU PPRT",
+      "judul": "Pelindungan Pekerja Rumah Tangga",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 37,
+      "angka": 0,
+      "bpk_id": 352436,
+      "pdf": "https://peraturan.bpk.go.id/Details/352436",
+      "versi": 1,
+      "berkas": "uu-2-2026-v1.json.gz",
+      "ukuran": 10102,
+      "ukuran_asli": 45430,
+      "sha256": "da2dfeea08b3bbef5f05867c7eeea105d6741c1da62322d3277839f0a27703a3",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2026",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2026,
+      "singkatan": "UU Pelindungan Saksi dan Korban",
+      "judul": "Pelindungan Saksi dan Korban",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 78,
+      "angka": 0,
+      "bpk_id": 349942,
+      "pdf": "https://peraturan.bpk.go.id/Details/349942",
+      "versi": 1,
+      "berkas": "uu-3-2026-v1.json.gz",
+      "ukuran": 16727,
+      "ukuran_asli": 87049,
+      "sha256": "3eb3c86dfa9a92b4ee19375497fa98bdc28ef6740e13403bc7898c138c19d2ee",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2026",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2026,
+      "singkatan": "UU Perubahan UU P2SK",
+      "judul": "Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 91,
+      "bpk_id": 350166,
+      "pdf": "https://peraturan.bpk.go.id/Details/350166",
+      "versi": 1,
+      "berkas": "uu-4-2026-v1.json.gz",
+      "ukuran": 53882,
+      "ukuran_asli": 308935,
+      "sha256": "2e1435ab220452bfcb1fc5283f46bc1cac0ba3d2a6ba17514bc52843ae3b6081",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-26-2026",
+      "jenis": "Undang-Undang",
+      "nomor": "26",
+      "tahun": 2026,
+      "singkatan": "UU APBN 2027",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2027",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 56,
+      "angka": 0,
+      "bpk_id": 361777,
+      "pdf": "https://peraturan.bpk.go.id/Details/361777",
+      "versi": 1,
+      "berkas": "uu-26-2026-v1.json.gz",
+      "ukuran": 35187,
+      "ukuran_asli": 164288,
+      "sha256": "f35059893fcd8529aa308e8e607215d2627b2e94b41e69e769515b79d3265277",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-28-2026",
+      "jenis": "Undang-Undang",
+      "nomor": "28",
+      "tahun": 2026,
+      "singkatan": "UU Satu Data Indonesia",
+      "judul": "Satu Data Indonesia",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 141,
+      "angka": 0,
+      "bpk_id": 361191,
+      "pdf": "https://peraturan.bpk.go.id/Details/361191",
+      "versi": 1,
+      "berkas": "uu-28-2026-v1.json.gz",
+      "ukuran": 27764,
+      "ukuran_asli": 147696,
+      "sha256": "2d68958749e2a9c1d9eb1aef0a2d9d09ea4ce5e4f0ab95f1a0e476439f9ba11a",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
