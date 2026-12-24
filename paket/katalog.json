@@ -397,7 +397,8 @@
         "uu-16-2017",
         "uu-59-2024",
         "uu-61-2024",
-        "uu-64-2024"
+        "uu-64-2024",
+        "uu-21-2023"
       ]
     },
     {
@@ -591,7 +592,8 @@
         "pp-46-2017",
         "pp-52-2022",
         "uu-5-1990",
-        "uu-32-2024"
+        "uu-32-2024",
+        "uu-16-2023"
       ]
     },
     {
@@ -829,7 +831,10 @@
         "uu-68-2024",
         "uu-69-2024",
         "uu-70-2024",
-        "uu-71-2024"
+        "uu-71-2024",
+        "uu-2-2023",
+        "uu-3-2023",
+        "uu-22-2023"
       ]
     },
     {
@@ -980,7 +985,15 @@
         "uu-147-2024",
         "uu-148-2024",
         "uu-149-2024",
-        "uu-150-2024"
+        "uu-150-2024",
+        "uu-8-2023",
+        "uu-9-2023",
+        "uu-10-2023",
+        "uu-11-2023",
+        "uu-12-2023",
+        "uu-13-2023",
+        "uu-14-2023",
+        "uu-15-2023"
       ]
     },
     {
@@ -992,7 +1005,9 @@
         "uu-17-2025",
         "uu-26-2026",
         "uu-60-2024",
-        "uu-62-2024"
+        "uu-62-2024",
+        "uu-18-2023",
+        "uu-19-2023"
       ]
     },
     {
@@ -1000,7 +1015,8 @@
       "nama": "Kewarganegaraan",
       "deskripsi": "Undang-Undang tentang kewarganegaraan, ekstradisi, dan hubungan hukum internasional.",
       "isi": [
-        "uu-19-2025"
+        "uu-19-2025",
+        "uu-5-2023"
       ]
     }
   ],
@@ -18966,6 +18982,374 @@
       "ukuran": 2860,
       "ukuran_asli": 10309,
       "sha256": "728529b99e1465c65e244669b446f66263b56a73007cf728c6f979a584a25cf7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2023,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Fiji",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Fiji tentang Kerja Sama Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 238785,
+      "pdf": "https://peraturan.bpk.go.id/Details/238785",
+      "versi": 1,
+      "berkas": "uu-2-2023-v1.json.gz",
+      "ukuran": 1671,
+      "ukuran_asli": 4615,
+      "sha256": "2dc5f366a0b2df34b632c0734ef6d8e5f363057b930e4609ba2fdddd6aab1832",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2023,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Singapura",
+      "judul": "Pengesahan Perjanjian antara Pemerintah Republik Indonesia dan Pemerintah Republik Singapura tentang Kerja Sama Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 238790,
+      "pdf": "https://peraturan.bpk.go.id/Details/238790",
+      "versi": 1,
+      "berkas": "uu-3-2023-v1.json.gz",
+      "ukuran": 1626,
+      "ukuran_asli": 4542,
+      "sha256": "e55ad9bbea07c1a10b7b37312dcbfcda4be99a9c509d22b2f970bd30827903f2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2023,
+      "singkatan": "UU Ekstradisi RI-Singapura",
+      "judul": "Pengesahan Perjanjian antara Pemerintah Republik Indonesia dan Pemerintah Republik Singapura tentang Ekstradisi Buronan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 240345,
+      "pdf": "https://peraturan.bpk.go.id/Details/240345",
+      "versi": 1,
+      "berkas": "uu-5-2023-v1.json.gz",
+      "ukuran": 2132,
+      "ukuran_asli": 6630,
+      "sha256": "8143e7079a0450a0978bae9fc2c5421257eae346caae8f5a5c94a1e467d455d0",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Sumatera Utara",
+      "judul": "Provinsi Sumatera Utara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 10,
+      "angka": 0,
+      "bpk_id": 249318,
+      "pdf": "https://peraturan.bpk.go.id/Details/249318",
+      "versi": 1,
+      "berkas": "uu-8-2023-v1.json.gz",
+      "ukuran": 3247,
+      "ukuran_asli": 11685,
+      "sha256": "63bcfe79f37c06fec67381ae7297b7f53c9d041ac26a1c1c5eeef5494db6e92b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Sumatera Selatan",
+      "judul": "Provinsi Sumatera Selatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 10,
+      "angka": 0,
+      "bpk_id": 249333,
+      "pdf": "https://peraturan.bpk.go.id/Details/249333",
+      "versi": 1,
+      "berkas": "uu-9-2023-v1.json.gz",
+      "ukuran": 3122,
+      "ukuran_asli": 11499,
+      "sha256": "94ce9c957e46bfc6011595231ee70f0325d7a4484770f4ac15712a145c176d93",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Jawa Barat",
+      "judul": "Provinsi Jawa Barat",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 249334,
+      "pdf": "https://peraturan.bpk.go.id/Details/249334",
+      "versi": 1,
+      "berkas": "uu-10-2023-v1.json.gz",
+      "ukuran": 2122,
+      "ukuran_asli": 6798,
+      "sha256": "b887f57489347a96bd886f70c9b4562d1944996b7501fb8a8d8606718329e8a9",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Jawa Tengah",
+      "judul": "Provinsi Jawa Tengah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 249335,
+      "pdf": "https://peraturan.bpk.go.id/Details/249335",
+      "versi": 1,
+      "berkas": "uu-11-2023-v1.json.gz",
+      "ukuran": 2275,
+      "ukuran_asli": 7332,
+      "sha256": "6970585ef2dc8b86b20d8d4004ad288c8d8c45ea8f7af38b359693c5ed77c6b3",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Jawa Timur",
+      "judul": "Provinsi Jawa Timur",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 249356,
+      "pdf": "https://peraturan.bpk.go.id/Details/249356",
+      "versi": 1,
+      "berkas": "uu-12-2023-v1.json.gz",
+      "ukuran": 2294,
+      "ukuran_asli": 8117,
+      "sha256": "ff6d9bd7c01f7d9135cd97829fc14e144c56dd00fbd75d4326b49615330a995f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Maluku",
+      "judul": "Provinsi Maluku",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 249368,
+      "pdf": "https://peraturan.bpk.go.id/Details/249368",
+      "versi": 1,
+      "berkas": "uu-13-2023-v1.json.gz",
+      "ukuran": 2890,
+      "ukuran_asli": 9982,
+      "sha256": "bfc6f836f12b91066009355858ad2158807b7da21c79af19f1d0850bc9c33015",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Kalimantan Tengah",
+      "judul": "Provinsi Kalimantan Tengah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 0,
+      "bpk_id": 249370,
+      "pdf": "https://peraturan.bpk.go.id/Details/249370",
+      "versi": 1,
+      "berkas": "uu-14-2023-v1.json.gz",
+      "ukuran": 2843,
+      "ukuran_asli": 10826,
+      "sha256": "ec2b511b2f92268e00f30f15829433f9561cde6be8105a2c020692c29bdc9728",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-15-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "15",
+      "tahun": 2023,
+      "singkatan": "UU Provinsi Bali",
+      "judul": "Provinsi Bali",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 12,
+      "angka": 0,
+      "bpk_id": 249375,
+      "pdf": "https://peraturan.bpk.go.id/Details/249375",
+      "versi": 1,
+      "berkas": "uu-15-2023-v1.json.gz",
+      "ukuran": 3660,
+      "ukuran_asli": 13007,
+      "sha256": "2273c59461b54c39752e6b142fee13c3d36c90eeb7da5dcdcae883573a9d8245",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-16-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "16",
+      "tahun": 2023,
+      "singkatan": "UU Landas Kontinen",
+      "judul": "Landas Kontinen",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 58,
+      "angka": 0,
+      "bpk_id": 249379,
+      "pdf": "https://peraturan.bpk.go.id/Details/249379",
+      "versi": 1,
+      "berkas": "uu-16-2023-v1.json.gz",
+      "ukuran": 11434,
+      "ukuran_asli": 61711,
+      "sha256": "bf6a2754b3e4d607310117c070a6b1534b573f30b49d2acfbe08fc14a6010d1a",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-18-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "18",
+      "tahun": 2023,
+      "singkatan": "UU Pertanggungjawaban APBN 2022",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 13,
+      "angka": 0,
+      "bpk_id": 269587,
+      "pdf": "https://peraturan.bpk.go.id/Details/269587",
+      "versi": 1,
+      "berkas": "uu-18-2023-v1.json.gz",
+      "ukuran": 11824,
+      "ukuran_asli": 46659,
+      "sha256": "22af371469313c35503e29bff0907a0a5a3d11b19b21443f685558bbb5893c21",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-19-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "19",
+      "tahun": 2023,
+      "singkatan": "UU APBN 2024",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2024",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 51,
+      "angka": 0,
+      "bpk_id": 267797,
+      "pdf": "https://peraturan.bpk.go.id/Details/267797",
+      "versi": 1,
+      "berkas": "uu-19-2023-v1.json.gz",
+      "ukuran": 32680,
+      "ukuran_asli": 153079,
+      "sha256": "1449304e7c967cc77159d3e91ed9bea86e2d7fd58be29b8c455b22bc7ba5c3ac",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-21-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "21",
+      "tahun": 2023,
+      "singkatan": "UU Perubahan UU IKN",
+      "judul": "Perubahan atas Undang-Undang Nomor 3 Tahun 2022 tentang Ibu Kota Negara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 17,
+      "bpk_id": 269494,
+      "pdf": "https://peraturan.bpk.go.id/Details/269494",
+      "versi": 1,
+      "berkas": "uu-21-2023-v1.json.gz",
+      "ukuran": 14530,
+      "ukuran_asli": 78769,
+      "sha256": "99a5d51053684b41295791c295611d4b800431fa8208d89e33b11c042c063d98",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-22-2023",
+      "jenis": "Undang-Undang",
+      "nomor": "22",
+      "tahun": 2023,
+      "singkatan": "UU Traktat Pelarangan Senjata Nuklir",
+      "judul": "Pengesahan Treaty on the Prohibition of Nuclear Weapons (Traktat mengenai Pelarangan Senjata Nuklir)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 274228,
+      "pdf": "https://peraturan.bpk.go.id/Details/274228",
+      "versi": 1,
+      "berkas": "uu-22-2023-v1.json.gz",
+      "ukuran": 6341,
+      "ukuran_asli": 18957,
+      "sha256": "57deb9651e4f4927ec67a438d5d6f0bee46421a150cd3797c1d704029b440b6e",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
