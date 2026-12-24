@@ -309,7 +309,8 @@
         "uu-12-2012",
         "uu-18-2019",
         "uu-5-2017",
-        "uu-11-2022"
+        "uu-11-2022",
+        "uu-4-2024"
       ]
     },
     {
@@ -393,7 +394,10 @@
         "pp-1-2023",
         "uu-24-2009",
         "uu-17-2014",
-        "uu-16-2017"
+        "uu-16-2017",
+        "uu-59-2024",
+        "uu-61-2024",
+        "uu-64-2024"
       ]
     },
     {
@@ -473,7 +477,8 @@
         "pp-34-2025",
         "uu-42-1999",
         "uu-16-2001",
-        "uu-4-2026"
+        "uu-4-2026",
+        "uu-65-2024"
       ]
     },
     {
@@ -585,7 +590,8 @@
         "pp-28-2017",
         "pp-46-2017",
         "pp-52-2022",
-        "uu-5-1990"
+        "uu-5-1990",
+        "uu-32-2024"
       ]
     },
     {
@@ -818,7 +824,12 @@
       "nama": "Pertahanan dan Keamanan",
       "deskripsi": "Pertahanan Negara, Tentara Nasional Indonesia, dan Intelijen Negara.",
       "isi": [
-        "uu-3-2025"
+        "uu-3-2025",
+        "uu-67-2024",
+        "uu-68-2024",
+        "uu-69-2024",
+        "uu-70-2024",
+        "uu-71-2024"
       ]
     },
     {
@@ -835,7 +846,9 @@
         "uu-10-2025",
         "uu-11-2025",
         "uu-12-2025",
-        "uu-13-2025"
+        "uu-13-2025",
+        "uu-2-2024",
+        "uu-151-2024"
       ]
     },
     {
@@ -845,7 +858,9 @@
       "isi": [
         "uu-15-2025",
         "uu-17-2025",
-        "uu-26-2026"
+        "uu-26-2026",
+        "uu-60-2024",
+        "uu-62-2024"
       ]
     },
     {
@@ -15438,6 +15453,351 @@
       "ukuran": 27764,
       "ukuran_asli": 147696,
       "sha256": "2d68958749e2a9c1d9eb1aef0a2d9d09ea4ce5e4f0ab95f1a0e476439f9ba11a",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2024,
+      "singkatan": "UU DKJ",
+      "judul": "Provinsi Daerah Khusus Jakarta",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 73,
+      "angka": 0,
+      "bpk_id": 283616,
+      "pdf": "https://peraturan.bpk.go.id/Details/283616",
+      "versi": 1,
+      "berkas": "uu-2-2024-v1.json.gz",
+      "ukuran": 18023,
+      "ukuran_asli": 92742,
+      "sha256": "21db8da738b497bd3688b6ba1b13c67fe5a998c98e2cff9281657ea9801cffda",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2024,
+      "singkatan": "UU KIA",
+      "judul": "Kesejahteraan Ibu dan Anak pada Fase Seribu Hari Pertama Kehidupan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 46,
+      "angka": 0,
+      "bpk_id": 289997,
+      "pdf": "https://peraturan.bpk.go.id/Details/289997",
+      "versi": 1,
+      "berkas": "uu-4-2024-v1.json.gz",
+      "ukuran": 11881,
+      "ukuran_asli": 60504,
+      "sha256": "f1ea6bdf029f8c3b086dfbc3b35a94f4faf74309242300ae75d2e772f4f668b5",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-32-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "32",
+      "tahun": 2024,
+      "singkatan": "UU Perubahan UU KSDAE",
+      "judul": "Perubahan atas Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 1,
+      "bpk_id": 295135,
+      "pdf": "https://peraturan.bpk.go.id/Details/295135",
+      "versi": 1,
+      "berkas": "uu-32-2024-v1.json.gz",
+      "ukuran": 13631,
+      "ukuran_asli": 80173,
+      "sha256": "390678b69d866802c05888583916170db6ed85e3a47cdd08f40b0e91559126c4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-59-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "59",
+      "tahun": 2024,
+      "singkatan": "UU RPJPN 2025-2045",
+      "judul": "Rencana Pembangunan Jangka Panjang Nasional Tahun 2025-2045",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 21,
+      "angka": 0,
+      "bpk_id": 299728,
+      "pdf": "https://peraturan.bpk.go.id/Details/299728",
+      "versi": 1,
+      "berkas": "uu-59-2024-v1.json.gz",
+      "ukuran": 11826,
+      "ukuran_asli": 52700,
+      "sha256": "99e40ce66f02af9336ddbcad91f35a1297aae657f9e552f642c0399a15b0cd61",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-60-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "60",
+      "tahun": 2024,
+      "singkatan": "UU Pertanggungjawaban APBN 2023",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 13,
+      "angka": 0,
+      "bpk_id": 304399,
+      "pdf": "https://peraturan.bpk.go.id/Details/304399",
+      "versi": 1,
+      "berkas": "uu-60-2024-v1.json.gz",
+      "ukuran": 10627,
+      "ukuran_asli": 41284,
+      "sha256": "e7f09599e98ab70a31414faf16caea55f0e5dc7be43efb8ffe36517904c2cb15",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-61-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "61",
+      "tahun": 2024,
+      "singkatan": "UU Perubahan UU Kementerian Negara",
+      "judul": "Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 5,
+      "bpk_id": 304396,
+      "pdf": "https://peraturan.bpk.go.id/Details/304396",
+      "versi": 1,
+      "berkas": "uu-61-2024-v1.json.gz",
+      "ukuran": 2999,
+      "ukuran_asli": 9907,
+      "sha256": "28659c11994e9eb87e263fc85273be6cf64cf95c0584de8fee671cd356de6948",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-62-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "62",
+      "tahun": 2024,
+      "singkatan": "UU APBN 2025",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2025",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 52,
+      "angka": 0,
+      "bpk_id": 304894,
+      "pdf": "https://peraturan.bpk.go.id/Details/304894",
+      "versi": 1,
+      "berkas": "uu-62-2024-v1.json.gz",
+      "ukuran": 19053,
+      "ukuran_asli": 91099,
+      "sha256": "2bccba7a108f73de662e5298c25ca91565c99280c841ed4d3d766e62befc3ade",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-64-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "64",
+      "tahun": 2024,
+      "singkatan": "UU Perubahan UU Wantimpres",
+      "judul": "Perubahan atas Undang-Undang Nomor 19 Tahun 2006 tentang Dewan Pertimbangan Presiden",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 7,
+      "bpk_id": 304920,
+      "pdf": "https://peraturan.bpk.go.id/Details/304920",
+      "versi": 1,
+      "berkas": "uu-64-2024-v1.json.gz",
+      "ukuran": 3164,
+      "ukuran_asli": 11922,
+      "sha256": "da1b926ff1477e5ac33db9d8b867da184bcbddd4dda3bafb476c37c3660342e7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-65-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "65",
+      "tahun": 2024,
+      "singkatan": "UU Perubahan Ketiga UU Paten",
+      "judul": "Perubahan Ketiga atas Undang-Undang Nomor 13 Tahun 2016 tentang Paten",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 1,
+      "bpk_id": 306515,
+      "pdf": "https://peraturan.bpk.go.id/Details/306515",
+      "versi": 1,
+      "berkas": "uu-65-2024-v1.json.gz",
+      "ukuran": 11793,
+      "ukuran_asli": 56881,
+      "sha256": "71757724c32cd152114131f16cd95bbe800ab1862b59b21d15067d4bc3c15ce7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-67-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "67",
+      "tahun": 2024,
+      "singkatan": "UU Kerja Sama Pertahanan RI-India",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik India mengenai Kerja Sama dalam Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 3,
+      "angka": 0,
+      "bpk_id": 306536,
+      "pdf": "https://peraturan.bpk.go.id/Details/306536",
+      "versi": 1,
+      "berkas": "uu-67-2024-v1.json.gz",
+      "ukuran": 1757,
+      "ukuran_asli": 5211,
+      "sha256": "4e4e1597e31b19780e08353a716df35d417d2baa524e84a6f26dcfa217a93944",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-68-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "68",
+      "tahun": 2024,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Brasil",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Federatif Brasil tentang Kerja Sama Terkait Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 306542,
+      "pdf": "https://peraturan.bpk.go.id/Details/306542",
+      "versi": 1,
+      "berkas": "uu-68-2024-v1.json.gz",
+      "ukuran": 1707,
+      "ukuran_asli": 4799,
+      "sha256": "e57e1c0d21d0225262b337d10606d6b349e3407b81ce5c017021bf3596603b96",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-69-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "69",
+      "tahun": 2024,
+      "singkatan": "UU Kerja Sama Pertahanan RI-UEA",
+      "judul": "Pengesahan Memorandum Saling Pengertian antara Kementerian Pertahanan Republik Indonesia dan Kementerian Pertahanan Persatuan Emirat Arab mengenai Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 306550,
+      "pdf": "https://peraturan.bpk.go.id/Details/306550",
+      "versi": 1,
+      "berkas": "uu-69-2024-v1.json.gz",
+      "ukuran": 2445,
+      "ukuran_asli": 7969,
+      "sha256": "1cad229b9f4a610478d1ae9c4add7bdde4b3db5d924b2f3e1c8fe548153eb37e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-70-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "70",
+      "tahun": 2024,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Kamboja",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Kamboja tentang Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 306558,
+      "pdf": "https://peraturan.bpk.go.id/Details/306558",
+      "versi": 1,
+      "berkas": "uu-70-2024-v1.json.gz",
+      "ukuran": 2031,
+      "ukuran_asli": 5435,
+      "sha256": "8a0f3de5b35952945307903d8d6512916fb5520a99af01c6933a272999b273c4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-71-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "71",
+      "tahun": 2024,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Prancis",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Prancis tentang Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 306561,
+      "pdf": "https://peraturan.bpk.go.id/Details/306561",
+      "versi": 1,
+      "berkas": "uu-71-2024-v1.json.gz",
+      "ukuran": 1661,
+      "ukuran_asli": 4759,
+      "sha256": "711cf37bcb658c10212a65eb69e935e14099cdc6a0bbfadb0508785d269d8104",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-151-2024",
+      "jenis": "Undang-Undang",
+      "nomor": "151",
+      "tahun": 2024,
+      "singkatan": "UU Perubahan UU DKJ",
+      "judul": "Perubahan atas Undang-Undang Nomor 2 Tahun 2024 tentang Provinsi Daerah Khusus Jakarta",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 1,
+      "bpk_id": 309354,
+      "pdf": "https://peraturan.bpk.go.id/Details/309354",
+      "versi": 1,
+      "berkas": "uu-151-2024-v1.json.gz",
+      "ukuran": 1742,
+      "ukuran_asli": 6531,
+      "sha256": "c2f5eb57c21fbc5a34867afffdc15edebafd76eefe0bdeb12b3880d22fa13972",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
