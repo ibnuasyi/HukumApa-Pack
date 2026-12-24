@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p aplikasi/src-tauri/paket
-          cp paket/katalog.json aplikasi/src-tauri/paket/katalog.json
+          cp -r paket/* aplikasi/src-tauri/paket/
 
       - name: Jalankan unit test Rust (katalog, perpus, cetak, main)
         working-directory: aplikasi/src-tauri
