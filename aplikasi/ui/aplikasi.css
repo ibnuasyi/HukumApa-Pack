@@ -46,7 +46,9 @@ button:disabled{opacity:.5;cursor:default}
 #belumIsi h1{font:700 32px/1.15 var(--serif);color:var(--head);margin:0 auto 10px}
 #belumIsi .lead{margin:0 auto 22px;color:var(--muted);max-width:1080px}
 .maju,.pesan{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;background:var(--head);color:var(--bg);border-radius:12px;padding:12px 18px;font:14px/1.45 var(--sans);max-width:min(560px,90vw)}
-.maju{display:grid;gap:8px;width:min(420px,90vw)}
+.maju{display:grid;gap:8px;width:min(440px,90vw)}
+.maju-atas{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.maju-batal{padding:4px 10px;font-size:12.5px;flex-shrink:0;background:transparent;color:var(--bg);border-color:currentColor}
 .maju progress{width:100%;accent-color:var(--side-on)}
 .pesan.galat{background:var(--st-cabut);color:#fff}
 :root[data-theme=gelap] .pesan.galat{color:#1A1E2A}

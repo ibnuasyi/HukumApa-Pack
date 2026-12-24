@@ -713,14 +713,33 @@
       hasil = false;
       try { terima(await invoke('muat')); } catch (e2) { /* pesan pertama sudah cukup */ }
       pesan(e, true);
-    } finally { sibuk = false; $('maju').hidden = true; kunciTombol(); }
+    } finally {
+      sibuk = false;
+      $('maju').hidden = true;
+      if ($('majuBatal')) { $('majuBatal').disabled = false; $('majuBatal').textContent = 'Batal'; }
+      kunciTombol();
+    }
     return hasil;
   }
   const unduh = slug => kerja(() => invoke('unduh', { slug }), slug.length + (slug.every(s => diKatalog(s)?.jenis_dokumen) ? ' putusan' : ' peraturan') + ' sudah ada di komputer ini.');
+  if ($('majuBatal')) {
+    $('majuBatal').addEventListener('click', () => {
+      $('majuBatal').disabled = true;
+      $('majuBatal').textContent = 'Membatalkan…';
+      invoke('batal_unduh').catch(() => {});
+    });
+  }
   window.__TAURI__.event.listen('kemajuan', ({ payload: k }) => {
     $('maju').hidden = false;
-    $('majuBar').max = k.jumlah; $('majuBar').value = k.selesai;
-    $('majuTeks').textContent = 'Memasang ' + (k.selesai + 1) + ' dari ' + k.jumlah + ': ' + regName(k.slug);
+    if (k.jumlah === 1 && k.byte_jumlah > 0) {
+      $('majuBar').max = k.byte_jumlah;
+      $('majuBar').value = k.byte_selesai || 0;
+    } else {
+      $('majuBar').max = k.jumlah;
+      $('majuBar').value = k.selesai;
+    }
+    const byteInfo = k.byte_jumlah > 0 && k.byte_selesai > 0 ? ' (' + uk(k.byte_selesai) + ' / ' + uk(k.byte_jumlah) + ')' : '';
+    $('majuTeks').textContent = 'Memasang ' + (k.selesai + 1) + ' dari ' + k.jumlah + ': ' + regName(k.slug) + byteInfo;
   });
   $('pkIsi').addEventListener('toggle', e => { const id = e.target.dataset.p; if (id) e.target.open ? dibuka.add(id) : dibuka.delete(id); }, true);
   document.addEventListener('click', async e => {

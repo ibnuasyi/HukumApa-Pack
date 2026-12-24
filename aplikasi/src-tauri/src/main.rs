@@ -11,6 +11,7 @@ use serde::Serialize;
 use serde_json::Value;
 use std::io::{Cursor, Read};
 use std::path::PathBuf;
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::Mutex;
 use tauri::{ipc::InvokeBody, Emitter, Manager, State};
 
@@ -24,6 +25,8 @@ const SUMBER_UTAMA: &str = "https://raw.githubusercontent.com/bulabul14/HukumApa
 struct Aplikasi {
     perpus: Mutex<Perpus>,
     bawaan: PathBuf,
+    cache_unduh: PathBuf,
+    batal_unduh: AtomicBool,
 }
 
 impl Aplikasi {
@@ -107,18 +110,80 @@ struct Kemajuan<'a> {
     selesai: usize,
     jumlah: usize,
     slug: &'a str,
+    byte_selesai: u64,
+    byte_jumlah: u64,
 }
 
-/// Unduh dan pasang beberapa peraturan. Yang sudah berhasil tetap terpasang walau yang berikutnya gagal.
+#[tauri::command]
+fn batal_unduh(a: State<Aplikasi>) {
+    a.batal_unduh.store(true, Ordering::SeqCst);
+}
+
+/// Unduh dan pasang beberapa peraturan. Yang sudah berhasil tetap terpasang walau yang berikutnya gagal,
+/// dan berkas yang terputus disimpan sementara (.part) supaya bisa dilanjutkan lewat HTTP Range.
 #[tauri::command(async)]
 fn unduh(app: tauri::AppHandle, a: State<Aplikasi>, slug: Vec<String>) -> Hasil<Keadaan> {
+    a.batal_unduh.store(false, Ordering::SeqCst);
     let (sumber, bawaan, kat) = (a.sumber()?, a.bawaan(), a.katalog()?);
+    let mut gagal: Vec<String> = Vec::new();
     for (i, s) in slug.iter().enumerate() {
-        let _ = app.emit("kemajuan", Kemajuan { selesai: i, jumlah: slug.len(), slug: s });
-        let e = kat.cari(s).ok_or_else(|| format!("{s} tidak ada di katalog."))?;
-        // Tanpa internet, pakai salinan yang ikut di aplikasi bila isinya sama persis dengan katalog.
-        let isi = sumber.berkas(e).or_else(|galat| bawaan.berkas(e).map_err(|_| galat))?;
-        a.perpus().pasang(e, &isi)?;
+        if a.batal_unduh.load(Ordering::SeqCst) {
+            return Err("Unduhan dibatalkan. Peraturan yang sudah selesai dan bagian yang terunduh tetap tersimpan.".into());
+        }
+        let e = match kat.cari(s) {
+            Some(e) => e,
+            None if slug.len() == 1 => return Err(format!("{s} tidak ada di katalog.")),
+            None => {
+                gagal.push(s.clone());
+                continue;
+            }
+        };
+        let _ = app.emit(
+            "kemajuan",
+            Kemajuan { selesai: i, jumlah: slug.len(), slug: s, byte_selesai: 0, byte_jumlah: e.ukuran },
+        );
+        let mut terakhir = 0u64;
+        let hasil = sumber
+            .berkas_dengan(e, Some(&a.cache_unduh), Some(&a.batal_unduh), &mut |done, total| {
+                if done == total || done.saturating_sub(terakhir) >= 32 * 1024 {
+                    terakhir = done;
+                    let _ = app.emit(
+                        "kemajuan",
+                        Kemajuan { selesai: i, jumlah: slug.len(), slug: s, byte_selesai: done, byte_jumlah: total },
+                    );
+                }
+            })
+            .or_else(|galat| {
+                if a.batal_unduh.load(Ordering::SeqCst) {
+                    Err(galat)
+                } else {
+                    // Tanpa internet, pakai salinan yang ikut di aplikasi bila isinya sama persis dengan katalog.
+                    bawaan.berkas(e).map_err(|_| galat)
+                }
+            });
+        match hasil {
+            Ok(isi) => a.perpus().pasang(e, &isi)?,
+            Err(galat) => {
+                if a.batal_unduh.load(Ordering::SeqCst) {
+                    return Err("Unduhan dibatalkan. Peraturan yang sudah selesai dan bagian yang terunduh tetap tersimpan.".into());
+                }
+                if slug.len() == 1 {
+                    return Err(galat);
+                }
+                gagal.push(s.clone());
+            }
+        }
+    }
+    if !gagal.is_empty() {
+        let cuplikan: Vec<&str> = gagal.iter().take(5).map(|x| x.as_str()).collect();
+        let sisa = if gagal.len() > 5 { format!(" dan {} lainnya", gagal.len() - 5) } else { String::new() };
+        return Err(format!(
+            "{} dari {} dokumen gagal diunduh ({}{}). Yang berhasil sudah terpasang dan sisanya bisa dilanjutkan.",
+            gagal.len(),
+            slug.len(),
+            cuplikan.join(", "),
+            sisa
+        ));
     }
     keadaan(&a)
 }
@@ -313,14 +378,17 @@ fn main() {
         .setup(|app| {
             let folder = app.path().app_data_dir()?;
             std::fs::create_dir_all(&folder)?;
+            let cache_unduh = app.path().app_cache_dir()?.join("unduhan");
             app.manage(Aplikasi {
                 perpus: Mutex::new(Perpus::buka(&folder.join("perpustakaan.sqlite"))?),
                 bawaan: app.path().resource_dir()?.join("paket"),
+                cache_unduh,
+                batal_unduh: AtomicBool::new(false),
             });
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            muat, segarkan, atur_sumber, unduh, hapus, pasang_berkas, baca, cari, buka_resmi, perbesar, buat_pdf,
+            muat, segarkan, atur_sumber, unduh, batal_unduh, hapus, pasang_berkas, baca, cari, buka_resmi, perbesar, buat_pdf,
             buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
             pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])
