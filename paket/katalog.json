@@ -36,7 +36,12 @@
     "pp-25-2011",
     "pp-40-2013",
     "pp-43-2017",
-    "pp-5-2023"
+    "pp-5-2023",
+    "uu-46-2009",
+    "uu-28-1999",
+    "uu-39-1999",
+    "uu-44-2008",
+    "uu-9-1998"
    ]
   },
   {
@@ -70,7 +75,8 @@
     "pp-94-2012",
     "pp-74-2016",
     "pp-40-2022",
-    "pp-44-2024"
+    "pp-44-2024",
+    "uu-30-1999"
    ]
   },
   {
@@ -186,7 +192,9 @@
     "pp-84-2015",
     "pp-53-2018",
     "pp-22-2022",
-    "pp-59-2022"
+    "pp-59-2022",
+    "uu-2-2004",
+    "uu-7-1981"
    ]
   },
   {
@@ -294,7 +302,12 @@
     "pp-43-2017",
     "pp-44-2017",
     "pp-53-2018",
-    "pp-8-2022"
+    "pp-8-2022",
+    "uu-8-2016",
+    "uu-12-2012",
+    "uu-18-2019",
+    "uu-5-2017",
+    "uu-11-2022"
    ]
   },
   {
@@ -374,7 +387,10 @@
     "pp-52-2018",
     "pp-51-2020",
     "pp-19-2022",
-    "pp-1-2023"
+    "pp-1-2023",
+    "uu-24-2009",
+    "uu-17-2014",
+    "uu-16-2017"
    ]
   },
   {
@@ -451,7 +467,9 @@
     "pp-52-2018",
     "pp-5-2023",
     "pp-47-2024",
-    "pp-34-2025"
+    "pp-34-2025",
+    "uu-42-1999",
+    "uu-16-2001"
    ]
   },
   {
@@ -562,7 +580,8 @@
     "pp-7-2017",
     "pp-28-2017",
     "pp-46-2017",
-    "pp-52-2022"
+    "pp-52-2022",
+    "uu-5-1990"
    ]
   },
   {
@@ -777,6 +796,16 @@
     "pp-53-2022",
     "pp-54-2022",
     "pp-3-2023"
+   ]
+  },
+  {
+   "id": "keuangan",
+   "nama": "Keuangan Negara, Perbankan, dan Kepabeanan",
+   "deskripsi": "Keuangan Negara, Perbendaharaan, BPK, HKPD, Bank Indonesia, OJK, LPS, Asuransi, Pasar Modal, Kepabeanan, dan Cukai.",
+   "isi": [
+    "uu-11-1995",
+    "uu-23-1999",
+    "uu-21-2011"
    ]
   }
  ],
@@ -14395,6 +14424,512 @@
    "ukuran": 6803,
    "ukuran_asli": 35011,
    "sha256": "09bd64a49edf13339532cbd9f8eafe7ac4cb7daa03c303517c9ba1632c143ac3",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-46-2009",
+   "jenis": "Undang-Undang",
+   "nomor": "46",
+   "tahun": 2009,
+   "singkatan": "UU Pengadilan Tipikor",
+   "judul": "Pengadilan Tindak Pidana Korupsi",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 40,
+   "angka": "",
+   "bpk_id": 38791,
+   "pdf": "https://peraturan.bpk.go.id/Details/38791",
+   "versi": 1,
+   "berkas": "uu-46-2009-v1.json.gz",
+   "ukuran": 5765,
+   "ukuran_asli": 27201,
+   "sha256": "f9b9a85b32a6091a4f70d32d64958d7306fbf9bd34c5e8742679505ace5bc6f0",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-28-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "28",
+   "tahun": 1999,
+   "singkatan": "UU Penyelenggara Negara Bersih KKN",
+   "judul": "Penyelenggara Negara yang Bersih dan Bebas dari Korupsi, Kolusi dan Nepotisme",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 24,
+   "angka": "",
+   "bpk_id": 45345,
+   "pdf": "https://peraturan.bpk.go.id/Details/45345",
+   "versi": 1,
+   "berkas": "uu-28-1999-v1.json.gz",
+   "ukuran": 7940,
+   "ukuran_asli": 34197,
+   "sha256": "3e9cf6057870433601f5933b41842164d97b6a28028eee1d697208a23257ec94",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-39-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "39",
+   "tahun": 1999,
+   "singkatan": "UU HAM",
+   "judul": "Hak Asasi Manusia",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 106,
+   "angka": "",
+   "bpk_id": 45361,
+   "pdf": "https://peraturan.bpk.go.id/Details/45361",
+   "versi": 1,
+   "berkas": "uu-39-1999-v1.json.gz",
+   "ukuran": 18805,
+   "ukuran_asli": 83916,
+   "sha256": "cff2208b6fa2046b730d21a3ed825de870a1bc2752dade6f894f5ca8b6604a5d",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-30-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "30",
+   "tahun": 1999,
+   "singkatan": "UU Arbitrase dan APS",
+   "judul": "Arbitrase dan Alternatif Penyelesaian Sengketa",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 82,
+   "angka": "",
+   "bpk_id": 45348,
+   "pdf": "https://peraturan.bpk.go.id/Details/45348",
+   "versi": 1,
+   "berkas": "uu-30-1999-v1.json.gz",
+   "ukuran": 15148,
+   "ukuran_asli": 69485,
+   "sha256": "14a79b552a91e90bc491668aa0485520430467062d4ff9558917ec823efa3fe3",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-42-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "42",
+   "tahun": 1999,
+   "singkatan": "UU Jaminan Fidusia",
+   "judul": "Jaminan Fidusia",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 41,
+   "angka": "",
+   "bpk_id": 45374,
+   "pdf": "https://peraturan.bpk.go.id/Details/45374",
+   "versi": 1,
+   "berkas": "uu-42-1999-v1.json.gz",
+   "ukuran": 8957,
+   "ukuran_asli": 38969,
+   "sha256": "3d3f60b1b4490f6b938893e58cc7966e0e5d6e4832e74b5e07337b159594c2f8",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-44-2008",
+   "jenis": "Undang-Undang",
+   "nomor": "44",
+   "tahun": 2008,
+   "singkatan": "UU Pornografi",
+   "judul": "Pornografi",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 45,
+   "angka": "",
+   "bpk_id": 39740,
+   "pdf": "https://peraturan.bpk.go.id/Details/39740",
+   "versi": 1,
+   "berkas": "uu-44-2008-v1.json.gz",
+   "ukuran": 7629,
+   "ukuran_asli": 34386,
+   "sha256": "e67e33a13e449877c0e86818962717dc702b1606c9f9751effebd02a9f8a3ea5",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-9-1998",
+   "jenis": "Undang-Undang",
+   "nomor": "9",
+   "tahun": 1998,
+   "singkatan": "UU Kemerdekaan Menyampaikan Pendapat",
+   "judul": "Kemerdekaan Menyampaikan Pendapat di Muka Umum",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 20,
+   "angka": "",
+   "bpk_id": 45478,
+   "pdf": "https://peraturan.bpk.go.id/Details/45478",
+   "versi": 1,
+   "berkas": "uu-9-1998-v1.json.gz",
+   "ukuran": 6078,
+   "ukuran_asli": 23658,
+   "sha256": "75d3062a5820f5ca9f2a05f418fe8e91eb72c743b8480bc0025eefa0c899a51e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-2-2004",
+   "jenis": "Undang-Undang",
+   "nomor": "2",
+   "tahun": 2004,
+   "singkatan": "UU PPHI",
+   "judul": "Penyelesaian Perselisihan Hubungan Industrial",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 126,
+   "angka": "",
+   "bpk_id": 40452,
+   "pdf": "https://peraturan.bpk.go.id/Details/40452",
+   "versi": 1,
+   "berkas": "uu-2-2004-v1.json.gz",
+   "ukuran": 20285,
+   "ukuran_asli": 112571,
+   "sha256": "6fdffecc49687451578b71c1c0d8611d5dbdd5a8cace6a0f7ad29742a6c20506",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-7-1981",
+   "jenis": "Undang-Undang",
+   "nomor": "7",
+   "tahun": 1981,
+   "singkatan": "UU Wajib Lapor Ketenagakerjaan",
+   "judul": "Wajib Lapor Ketenaga Kerjaan Di Perusahaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 15,
+   "angka": "",
+   "bpk_id": 47039,
+   "pdf": "https://peraturan.bpk.go.id/Details/47039",
+   "versi": 1,
+   "berkas": "uu-7-1981-v1.json.gz",
+   "ukuran": 3820,
+   "ukuran_asli": 14553,
+   "sha256": "fe249628efeb6598553c8170acb6eb77b1219226de12f492b94cb9582e62eb74",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-8-2016",
+   "jenis": "Undang-Undang",
+   "nomor": "8",
+   "tahun": 2016,
+   "singkatan": "UU Penyandang Disabilitas",
+   "judul": "Penyandang Disabilitas",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 153,
+   "angka": "",
+   "bpk_id": 37251,
+   "pdf": "https://peraturan.bpk.go.id/Details/37251",
+   "versi": 1,
+   "berkas": "uu-8-2016-v1.json.gz",
+   "ukuran": 16663,
+   "ukuran_asli": 93692,
+   "sha256": "d3bf3eb003eb999c264810ca1273387aed11d9e94823a3bac479f26849b63b8c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-11-1995",
+   "jenis": "Undang-Undang",
+   "nomor": "11",
+   "tahun": 1995,
+   "singkatan": "UU Cukai",
+   "judul": "Cukai",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 72,
+   "angka": "",
+   "bpk_id": 46203,
+   "pdf": "https://peraturan.bpk.go.id/Details/46203",
+   "versi": 1,
+   "berkas": "uu-11-1995-v1.json.gz",
+   "ukuran": 23646,
+   "ukuran_asli": 114081,
+   "sha256": "ad6a0e8d062006e37c3dae77b360625d10182bff45102fed3354550c7744b05e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-23-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "23",
+   "tahun": 1999,
+   "singkatan": "UU Bank Indonesia",
+   "judul": "Bank Indonesia",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 77,
+   "angka": "",
+   "bpk_id": 45332,
+   "pdf": "https://peraturan.bpk.go.id/Details/45332",
+   "versi": 1,
+   "berkas": "uu-23-1999-v1.json.gz",
+   "ukuran": 25879,
+   "ukuran_asli": 115635,
+   "sha256": "7ba187c00b8b34b3db6fccb4bb204d6b697499bb8d67038b5b3a2025c07eb9d9",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-21-2011",
+   "jenis": "Undang-Undang",
+   "nomor": "21",
+   "tahun": 2011,
+   "singkatan": "UU OJK",
+   "judul": "Otoritas Jasa Keuangan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 71,
+   "angka": "",
+   "bpk_id": 39257,
+   "pdf": "https://peraturan.bpk.go.id/Details/39257",
+   "versi": 1,
+   "berkas": "uu-21-2011-v1.json.gz",
+   "ukuran": 14530,
+   "ukuran_asli": 78164,
+   "sha256": "449e417b65214c3e7c8f8141bc49db96ee101358202e82889c55aee7609886d7",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-24-2009",
+   "jenis": "Undang-Undang",
+   "nomor": "24",
+   "tahun": 2009,
+   "singkatan": "UU Bendera, Bahasa, Lambang & Lagu",
+   "judul": "Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 74,
+   "angka": "",
+   "bpk_id": 38661,
+   "pdf": "https://peraturan.bpk.go.id/Details/38661",
+   "versi": 1,
+   "berkas": "uu-24-2009-v1.json.gz",
+   "ukuran": 14870,
+   "ukuran_asli": 73841,
+   "sha256": "5863825ccbbac52ebad3d4bfc71bb706ba5e9c82424090d0637a833aa695f628",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-17-2014",
+   "jenis": "Undang-Undang",
+   "nomor": "17",
+   "tahun": 2014,
+   "singkatan": "UU MD3",
+   "judul": "Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 428,
+   "angka": "",
+   "bpk_id": 38643,
+   "pdf": "https://peraturan.bpk.go.id/Details/38643",
+   "versi": 1,
+   "berkas": "uu-17-2014-v1.json.gz",
+   "ukuran": 52405,
+   "ukuran_asli": 335251,
+   "sha256": "95233ad8ef73c56bc34f21228ee64ac4f5ecf44d33482f23bd8723255b326064",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-16-2017",
+   "jenis": "Undang-Undang",
+   "nomor": "16",
+   "tahun": 2017,
+   "singkatan": "UU Perubahan UU Ormas",
+   "judul": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2017 tentang Perubahan atas Undang-Undang Nomor 17 Tahun 2013 tentang Organisasi Kemasyarakatan Menjadi Undang-Undang",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 12,
+   "angka": "",
+   "bpk_id": 64506,
+   "pdf": "https://peraturan.bpk.go.id/Details/64506",
+   "versi": 1,
+   "berkas": "uu-16-2017-v1.json.gz",
+   "ukuran": 7722,
+   "ukuran_asli": 29109,
+   "sha256": "3b3ead53bd8317d910f17bcad939d21ed79fbe50df5db12b7f147ae6027c6742",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-12-2012",
+   "jenis": "Undang-Undang",
+   "nomor": "12",
+   "tahun": 2012,
+   "singkatan": "UU Pendidikan Tinggi",
+   "judul": "Pendidikan Tinggi",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 100,
+   "angka": "",
+   "bpk_id": 39063,
+   "pdf": "https://peraturan.bpk.go.id/Details/39063",
+   "versi": 1,
+   "berkas": "uu-12-2012-v1.json.gz",
+   "ukuran": 16890,
+   "ukuran_asli": 91034,
+   "sha256": "3e1d02c01915391b0f110e957a5f8ef14a5670b8e27b36eca130d7fb7d18ee23",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-18-2019",
+   "jenis": "Undang-Undang",
+   "nomor": "18",
+   "tahun": 2019,
+   "singkatan": "UU Pesantren",
+   "judul": "Pesantren",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 55,
+   "angka": "",
+   "bpk_id": 122743,
+   "pdf": "https://peraturan.bpk.go.id/Details/122743",
+   "versi": 1,
+   "berkas": "uu-18-2019-v1.json.gz",
+   "ukuran": 7511,
+   "ukuran_asli": 35549,
+   "sha256": "9bc625065bd190b5de1bf5b5d4346f2cd7f5ef23830ad4cf40d611a7aa44e16b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-5-2017",
+   "jenis": "Undang-Undang",
+   "nomor": "5",
+   "tahun": 2017,
+   "singkatan": "UU Pemajuan Kebudayaan",
+   "judul": "Pemajuan Kebudayaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 61,
+   "angka": "",
+   "bpk_id": 37642,
+   "pdf": "https://peraturan.bpk.go.id/Details/37642",
+   "versi": 1,
+   "berkas": "uu-5-2017-v1.json.gz",
+   "ukuran": 7151,
+   "ukuran_asli": 39170,
+   "sha256": "270e70c161b9b26f4759f91c1538f9368511cc3a588992152758ca94eb3df17d",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-11-2022",
+   "jenis": "Undang-Undang",
+   "nomor": "11",
+   "tahun": 2022,
+   "singkatan": "UU Keolahragaan",
+   "judul": "Keolahragaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 110,
+   "angka": "",
+   "bpk_id": 203148,
+   "pdf": "https://peraturan.bpk.go.id/Details/203148",
+   "versi": 1,
+   "berkas": "uu-11-2022-v1.json.gz",
+   "ukuran": 17552,
+   "ukuran_asli": 95923,
+   "sha256": "a1a0b9b631ccddb9db5a3804fd20d66f0198a6dfd6b8f8a97d915e8756a47f71",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-16-2001",
+   "jenis": "Undang-Undang",
+   "nomor": "16",
+   "tahun": 2001,
+   "singkatan": "UU Yayasan",
+   "judul": "Yayasan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 73,
+   "angka": "",
+   "bpk_id": 44893,
+   "pdf": "https://peraturan.bpk.go.id/Details/44893",
+   "versi": 1,
+   "berkas": "uu-16-2001-v1.json.gz",
+   "ukuran": 11711,
+   "ukuran_asli": 59333,
+   "sha256": "ba23611d7e59c16abcdf75c8392a4739fb6d13ef75421eaac8bd6e023f3e9bb3",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-24"
+   }
+  },
+  {
+   "slug": "uu-5-1990",
+   "jenis": "Undang-Undang",
+   "nomor": "5",
+   "tahun": 1990,
+   "singkatan": "UU KSDAE",
+   "judul": "Konservasi Sumber Daya Alam Hayati dan Ekosistemnya",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 45,
+   "angka": "",
+   "bpk_id": 46710,
+   "pdf": "https://peraturan.bpk.go.id/Details/46710",
+   "versi": 1,
+   "berkas": "uu-5-1990-v1.json.gz",
+   "ukuran": 12041,
+   "ukuran_asli": 53861,
+   "sha256": "a7bdba2a9c52f41770692ffa80919403767aaf2d3dd8d1f1e0193ed7173f0700",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-24"
