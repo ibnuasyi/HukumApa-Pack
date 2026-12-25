@@ -44,7 +44,11 @@
         "uu-9-1998",
         "uu-22-2022",
         "uu-5-2021",
-        "uu-5-2020"
+        "uu-5-2020",
+        "uu-6-2019",
+        "uu-10-2019",
+        "uu-5-2018",
+        "uu-12-2017"
       ]
     },
     {
@@ -202,7 +206,8 @@
         "pp-59-2022",
         "uu-2-2004",
         "uu-7-1981",
-        "uu-2-2026"
+        "uu-2-2026",
+        "uu-14-2019"
       ]
     },
     {
@@ -263,7 +268,8 @@
         "pp-45-2019",
         "pp-93-2021",
         "pp-9-2022",
-        "uu-10-2020"
+        "uu-10-2020",
+        "uu-9-2017"
       ]
     },
     {
@@ -318,7 +324,11 @@
         "uu-5-2017",
         "uu-11-2022",
         "uu-4-2024",
-        "uu-23-2022"
+        "uu-23-2022",
+        "uu-4-2019",
+        "uu-1-2018",
+        "uu-6-2018",
+        "uu-3-2017"
       ]
     },
     {
@@ -343,7 +353,8 @@
         "pp-15-2013",
         "pp-56-2022",
         "uu-28-2026",
-        "uu-4-2021"
+        "uu-4-2021",
+        "uu-13-2018"
       ]
     },
     {
@@ -409,7 +420,9 @@
         "uu-64-2024",
         "uu-21-2023",
         "uu-3-2022",
-        "uu-6-2020"
+        "uu-6-2020",
+        "uu-13-2019",
+        "uu-2-2018"
       ]
     },
     {
@@ -494,7 +507,9 @@
         "uu-24-2022",
         "uu-25-2022",
         "uu-1-2021",
-        "uu-1-2020"
+        "uu-1-2020",
+        "uu-24-2019",
+        "uu-17-2017"
       ]
     },
     {
@@ -608,7 +623,8 @@
         "pp-52-2022",
         "uu-5-1990",
         "uu-32-2024",
-        "uu-16-2023"
+        "uu-16-2023",
+        "uu-11-2017"
       ]
     },
     {
@@ -641,7 +657,8 @@
         "pp-24-2015",
         "pp-13-2016",
         "pp-3-2017",
-        "pp-34-2024"
+        "pp-34-2024",
+        "uu-21-2019"
       ]
     },
     {
@@ -836,7 +853,9 @@
         "uu-21-2011",
         "uu-1-2022",
         "uu-2-2020",
-        "uu-13-2020"
+        "uu-13-2020",
+        "uu-4-2018",
+        "uu-9-2018"
       ]
     },
     {
@@ -854,7 +873,19 @@
         "uu-3-2023",
         "uu-22-2023",
         "uu-4-2020",
-        "uu-12-2020"
+        "uu-12-2020",
+        "uu-2-2019",
+        "uu-3-2019",
+        "uu-5-2019",
+        "uu-7-2019",
+        "uu-23-2019",
+        "uu-3-2018",
+        "uu-7-2018",
+        "uu-10-2018",
+        "uu-11-2018",
+        "uu-1-2017",
+        "uu-4-2017",
+        "uu-14-2017"
       ]
     },
     {
@@ -1050,7 +1081,14 @@
         "uu-3-2021",
         "uu-6-2021",
         "uu-8-2020",
-        "uu-9-2020"
+        "uu-9-2020",
+        "uu-12-2019",
+        "uu-20-2019",
+        "uu-8-2018",
+        "uu-12-2018",
+        "uu-8-2017",
+        "uu-10-2017",
+        "uu-15-2017"
       ]
     },
     {
@@ -1059,7 +1097,10 @@
       "deskripsi": "Undang-Undang tentang kewarganegaraan, ekstradisi, dan hubungan hukum internasional.",
       "isi": [
         "uu-19-2025",
-        "uu-5-2023"
+        "uu-5-2023",
+        "uu-1-2019",
+        "uu-9-2019",
+        "uu-13-2017"
       ]
     }
   ],
@@ -20385,6 +20426,949 @@
       "ukuran": 4736,
       "ukuran_asli": 15241,
       "sha256": "8361d1ab2cc83beeb5aa26ba4ec21f3047fd84e0a25c2c5fef17c198cb63b25f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2019,
+      "singkatan": "UU Ekstradisi RI-PEA",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Persatuan Emirat Arab mengenai Ekstradisi (Treaty Between the Republic of Indonesia and the United Arab Emirates on Extradition)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 100996,
+      "pdf": "https://peraturan.bpk.go.id/Details/100996",
+      "versi": 1,
+      "berkas": "uu-1-2019-v1.json.gz",
+      "ukuran": 2309,
+      "ukuran_asli": 6863,
+      "sha256": "756afbb7172ced136a38524d1933e8154e2e44789b0cf5d808989eeda767b5ef",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2019,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Spanyol",
+      "judul": "Pengesahan Nota Kesepahaman antara Kementerian Pertahanan Republik Indonesia dan Kementerian Pertahanan Kerajaan Spanyol tentang Kegiatan Kerja Sama di Bidang Pertahanan (Memorandum of Understanding Between the Ministry of Defence of the Republic of Indonesia and the Ministry of Defence of the Kingdom of Spain on Cooperative Activities in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 101000,
+      "pdf": "https://peraturan.bpk.go.id/Details/101000",
+      "versi": 1,
+      "berkas": "uu-2-2019-v1.json.gz",
+      "ukuran": 2783,
+      "ukuran_asli": 8428,
+      "sha256": "019e67fad9f0f3dac6583d4e582682088aca7a0b61c3d64cde7aa308baa0b9f4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2019,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Serbia",
+      "judul": "Pengesahan Nota Kesepahaman antara Kementerian Pertahanan Republik Indonesia dan Pemerintah Republik Serbia tentang Kegiatan Kerja Sama di Bidang Pertahanan (Memorandum of Understanding Between the Government of the Republic of Indonesia and the Government of the Republic of Serbia on Cooperation in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 101004,
+      "pdf": "https://peraturan.bpk.go.id/Details/101004",
+      "versi": 1,
+      "berkas": "uu-3-2019-v1.json.gz",
+      "ukuran": 2797,
+      "ukuran_asli": 8175,
+      "sha256": "1419ddc6ead1246183bc7e5d1e8f2f1d7dedc1887c4c81387ee4cde89d30a728",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2019,
+      "singkatan": "UU Kebidanan",
+      "judul": "Kebidanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 78,
+      "angka": 0,
+      "bpk_id": 104274,
+      "pdf": "https://peraturan.bpk.go.id/Details/104274",
+      "versi": 1,
+      "berkas": "uu-4-2019-v1.json.gz",
+      "ukuran": 11763,
+      "ukuran_asli": 65282,
+      "sha256": "803b2111366a95d8a2778d178e2f22e022739adf80249f904b29cfadde6ef5e9",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2019,
+      "singkatan": "UU Kerja Sama Industri Pertahanan RI-Belarus",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Belarus tentang Kerja Sama Industri Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Republic of Belarus on Defence Industry Cooperation)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 104168,
+      "pdf": "https://peraturan.bpk.go.id/Details/104168",
+      "versi": 1,
+      "berkas": "uu-5-2019-v1.json.gz",
+      "ukuran": 2797,
+      "ukuran_asli": 8186,
+      "sha256": "5ac7ae7a266ab9a0adecef98daa174a8158db8b1f26a9383ce3387bf4a72a63d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2019,
+      "singkatan": "UU MLA Pidana RI-PEA",
+      "judul": "Pengesahan Perjanjian mengenai Bantuan Timbal Balik dalam Masalah Pidana antara Republik Indonesia dan Persatuan Emirat Arab (Treaty on Mutual Legal Assistance in Criminal Matters Between the Republic of Indonesia and the United Arab Emirates)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 104170,
+      "pdf": "https://peraturan.bpk.go.id/Details/104170",
+      "versi": 1,
+      "berkas": "uu-6-2019-v1.json.gz",
+      "ukuran": 2512,
+      "ukuran_asli": 7335,
+      "sha256": "cc496a778b4820cdf61937080419ccd77daa00359153c039b9314ad187c7c10c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-7-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "7",
+      "tahun": 2019,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Rusia",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Federasi Rusia tentang Kerja Sama di Bidang Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Russian Federation on Cooperation in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 107866,
+      "pdf": "https://peraturan.bpk.go.id/Details/107866",
+      "versi": 1,
+      "berkas": "uu-7-2019-v1.json.gz",
+      "ukuran": 2528,
+      "ukuran_asli": 7567,
+      "sha256": "39320bdbb51a3e74020658f37894be9ef18bd893a2d1100acc2b58cff1a5b6c9",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2019,
+      "singkatan": "UU Ekstradisi RI-Iran",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Republik Islam Iran tentang Ekstradisi (Treaty Between the Republic of Indonesia and the Islamic Republic of Iran on Extradition)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 117012,
+      "pdf": "https://peraturan.bpk.go.id/Details/117012",
+      "versi": 1,
+      "berkas": "uu-9-2019-v1.json.gz",
+      "ukuran": 1553,
+      "ukuran_asli": 3762,
+      "sha256": "bae1ab7c46e2f38c8784c957d462aa0273b6efd480ac23ba8f74e12cc6bd3329",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2019,
+      "singkatan": "UU MLA Pidana RI-Iran",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Republik Islam Iran tentang Bantuan Timbal Balik dalam Masalah Pidana (Treaty Between the Republic of Indonesia and the Islamic Republic of Iran on Mutual Legal Assistance in Criminal Matters)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 117019,
+      "pdf": "https://peraturan.bpk.go.id/Details/117019",
+      "versi": 1,
+      "berkas": "uu-10-2019-v1.json.gz",
+      "ukuran": 2625,
+      "ukuran_asli": 7032,
+      "sha256": "6b7f650366b78c7187344c5fa952250b5c8e50a4c9eef2d0fae50e961b9ead6e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2019,
+      "singkatan": "UU Pertanggungjawaban APBN 2018",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 14,
+      "angka": 0,
+      "bpk_id": 121700,
+      "pdf": "https://peraturan.bpk.go.id/Details/121700",
+      "versi": 1,
+      "berkas": "uu-12-2019-v1.json.gz",
+      "ukuran": 10829,
+      "ukuran_asli": 41862,
+      "sha256": "a6d50cf70adc7237c2bf186c7a1d3c1c38ad5766b56c27a338bafdf1d7b1261f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2019,
+      "singkatan": "UU Perubahan Ketiga MD3",
+      "judul": "Perubahan Ketiga atas Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 1,
+      "angka": 2,
+      "bpk_id": 121709,
+      "pdf": "https://peraturan.bpk.go.id/Details/121709",
+      "versi": 1,
+      "berkas": "uu-13-2019-v1.json.gz",
+      "ukuran": 2690,
+      "ukuran_asli": 9750,
+      "sha256": "8143788cae5e84fc53f0e63e5b34106143b8291bc1b383a70e7cf1228c3accab",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2019,
+      "singkatan": "UU Pekerja Sosial",
+      "judul": "Pekerja Sosial",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 69,
+      "angka": 0,
+      "bpk_id": 122024,
+      "pdf": "https://peraturan.bpk.go.id/Details/122024",
+      "versi": 1,
+      "berkas": "uu-14-2019-v1.json.gz",
+      "ukuran": 8649,
+      "ukuran_asli": 49351,
+      "sha256": "76064a33a32b46a9186d78f373dceeaefa9dc90f653f971a9268cbdbc22d4bab",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-20-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "20",
+      "tahun": 2019,
+      "singkatan": "UU APBN 2020",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2020",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 48,
+      "angka": 0,
+      "bpk_id": 122744,
+      "pdf": "https://peraturan.bpk.go.id/Details/122744",
+      "versi": 1,
+      "berkas": "uu-20-2019-v1.json.gz",
+      "ukuran": 25131,
+      "ukuran_asli": 122836,
+      "sha256": "eff60e03d9585ffd609f0ebf8aba34c6a0fe580255a52d2a234235c12713ab9c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-21-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "21",
+      "tahun": 2019,
+      "singkatan": "UU Karantina Hewan, Ikan, dan Tumbuhan",
+      "judul": "Karantina Hewan, Ikan, dan Tumbuhan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 96,
+      "angka": 0,
+      "bpk_id": 123687,
+      "pdf": "https://peraturan.bpk.go.id/Details/123687",
+      "versi": 1,
+      "berkas": "uu-21-2019-v1.json.gz",
+      "ukuran": 20929,
+      "ukuran_asli": 109011,
+      "sha256": "623eb5c2cb24a647cf47514d2044e7bf3e1249e0fa9c39a5dae40114d06611f2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-23-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "23",
+      "tahun": 2019,
+      "singkatan": "UU PSDN Pertahanan Negara",
+      "judul": "Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 87,
+      "angka": 0,
+      "bpk_id": 123685,
+      "pdf": "https://peraturan.bpk.go.id/Details/123685",
+      "versi": 1,
+      "berkas": "uu-23-2019-v1.json.gz",
+      "ukuran": 9231,
+      "ukuran_asli": 58068,
+      "sha256": "be7d3a44c896ad04a571aab341a13333474005d90fbbe1cfbe78d5fc77391160",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-24-2019",
+      "jenis": "Undang-Undang",
+      "nomor": "24",
+      "tahun": 2019,
+      "singkatan": "UU Ekonomi Kreatif",
+      "judul": "Ekonomi Kreatif",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 34,
+      "angka": 0,
+      "bpk_id": 123686,
+      "pdf": "https://peraturan.bpk.go.id/Details/123686",
+      "versi": 1,
+      "berkas": "uu-24-2019-v1.json.gz",
+      "ukuran": 4151,
+      "ukuran_asli": 19692,
+      "sha256": "935708653dd7568e77e134f972b64de351685baf67dceb8d2b16ff0a5b72b2c8",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2018,
+      "singkatan": "UU Kepalangmerahan",
+      "judul": "Kepalangmerahan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 46,
+      "angka": 0,
+      "bpk_id": 70086,
+      "pdf": "https://peraturan.bpk.go.id/Details/70086",
+      "versi": 1,
+      "berkas": "uu-1-2018-v1.json.gz",
+      "ukuran": 8446,
+      "ukuran_asli": 38187,
+      "sha256": "77ed6568ea279fa3797e0dcc42c19e745e999eb7876153642320aab213b6ab82",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2018,
+      "singkatan": "UU Perubahan Kedua MD3",
+      "judul": "Perubahan Kedua atas Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 25,
+      "angka": 19,
+      "bpk_id": 72791,
+      "pdf": "https://peraturan.bpk.go.id/Details/72791",
+      "versi": 1,
+      "berkas": "uu-2-2018-v1.json.gz",
+      "ukuran": 10532,
+      "ukuran_asli": 52505,
+      "sha256": "b28a8c96f3ce41c60687ac92217c421e7ba9681b273da0872d73e65ec9b1f0c6",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2018,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Thailand",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Thailand tentang Kerja Sama di Bidang Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Kingdom of Thailand on Cooperation in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 78647,
+      "pdf": "https://peraturan.bpk.go.id/Details/78647",
+      "versi": 1,
+      "berkas": "uu-3-2018-v1.json.gz",
+      "ukuran": 2474,
+      "ukuran_asli": 7262,
+      "sha256": "015b7f84aba1d432573f85ea5c42c20bbc8e25a2e2d6e5fcfc34a38b7d79edfc",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2018,
+      "singkatan": "UU AFAS Jasa Keuangan VI",
+      "judul": "Pengesahan Protocol to Implement the Sixth Package of Commitments on Financial Services under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Paket Komitmen Keenam Bidang Jasa Keuangan dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 82684,
+      "pdf": "https://peraturan.bpk.go.id/Details/82684",
+      "versi": 1,
+      "berkas": "uu-4-2018-v1.json.gz",
+      "ukuran": 5429,
+      "ukuran_asli": 17501,
+      "sha256": "626f051f13e59f06c16e2b5aaf962fc50a1ac091946eb4201ae9600343e621d6",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2018,
+      "singkatan": "UU Perubahan Pemberantasan Terorisme",
+      "judul": "Perubahan atas Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 35,
+      "angka": 21,
+      "bpk_id": 82689,
+      "pdf": "https://peraturan.bpk.go.id/Details/82689",
+      "versi": 1,
+      "berkas": "uu-5-2018-v1.json.gz",
+      "ukuran": 11982,
+      "ukuran_asli": 56254,
+      "sha256": "05a48a4be624a69ade92946b0bc346551f1780e47c8275963162013d9ad2fbc6",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2018,
+      "singkatan": "UU Kekarantinaan Kesehatan",
+      "judul": "Kekarantinaan Kesehatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 97,
+      "angka": 0,
+      "bpk_id": 90037,
+      "pdf": "https://peraturan.bpk.go.id/Details/90037",
+      "versi": 1,
+      "berkas": "uu-6-2018-v1.json.gz",
+      "ukuran": 17434,
+      "ukuran_asli": 91149,
+      "sha256": "197fda1480070d5a9d475c6b8686369865c7bb285eddbd79e8694a7a5e13eb78",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-7-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "7",
+      "tahun": 2018,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Korea",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Korea tentang Kerja Sama di Bidang Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Republic of Korea on Cooperation in the Field of Defense)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 90039,
+      "pdf": "https://peraturan.bpk.go.id/Details/90039",
+      "versi": 1,
+      "berkas": "uu-7-2018-v1.json.gz",
+      "ukuran": 2633,
+      "ukuran_asli": 7713,
+      "sha256": "120cd64fae30356cb619d7e0bf713cb43d31f70e655e149af29c2c66bafc14f4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2018,
+      "singkatan": "UU Pertanggungjawaban APBN 2017",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2017",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 14,
+      "angka": 0,
+      "bpk_id": 90040,
+      "pdf": "https://peraturan.bpk.go.id/Details/90040",
+      "versi": 1,
+      "berkas": "uu-8-2018-v1.json.gz",
+      "ukuran": 10179,
+      "ukuran_asli": 40947,
+      "sha256": "3892b6259a7767cb778966400c9ebcc11c7ef09e8c21b4bff8dd51e850332a49",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2018,
+      "singkatan": "UU PNBP",
+      "judul": "Penerimaan Negara Bukan Pajak",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 72,
+      "angka": 0,
+      "bpk_id": 90041,
+      "pdf": "https://peraturan.bpk.go.id/Details/90041",
+      "versi": 1,
+      "berkas": "uu-9-2018-v1.json.gz",
+      "ukuran": 17006,
+      "ukuran_asli": 88043,
+      "sha256": "d7167f54bbec473b55b5ec9ad72ac8c202f373d97d7ec0f47af8ce48e010590b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2018,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Arab Saudi",
+      "judul": "Pengesahan Persetujuan Kerja Sama Pertahanan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Arab Saudi (Defense Cooperation Agreement Between the Government of the Republic of Indonesia and the Government of the Kingdom of Saudi Arabia)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 99207,
+      "pdf": "https://peraturan.bpk.go.id/Details/99207",
+      "versi": 1,
+      "berkas": "uu-10-2018-v1.json.gz",
+      "ukuran": 2501,
+      "ukuran_asli": 7338,
+      "sha256": "886db8c05de6bab50672199daf7a0b1a39eaa01f96dc3fc9063fb407ba3659bc",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2018,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Belanda",
+      "judul": "Pengesahan Nota Kesepahaman antara Kementerian Pertahanan Republik Indonesia dan Kementerian Pertahanan Kerajaan Belanda tentang Kerja Sama Terkait Pertahanan (Memorandum of Understanding Between the Ministry of Defence of the Republic of Indonesia and the Ministry of Defence of the Kingdom of the Netherlands on Defence-Related Cooperation)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 3,
+      "angka": 0,
+      "bpk_id": 99210,
+      "pdf": "https://peraturan.bpk.go.id/Details/99210",
+      "versi": 1,
+      "berkas": "uu-11-2018-v1.json.gz",
+      "ukuran": 2529,
+      "ukuran_asli": 7841,
+      "sha256": "9bae31ada29a758302b09d06b2b57973062083a021c1fcda16867152d34b7a31",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2018,
+      "singkatan": "UU APBN 2019",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2019",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 47,
+      "angka": 0,
+      "bpk_id": 99211,
+      "pdf": "https://peraturan.bpk.go.id/Details/99211",
+      "versi": 1,
+      "berkas": "uu-12-2018-v1.json.gz",
+      "ukuran": 24996,
+      "ukuran_asli": 119197,
+      "sha256": "23b11c30c59966f62b8ef92cf912929c54e8b0ebfe35374a8ac78da24c64b579",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2018",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2018,
+      "singkatan": "UU Serah Simpan Karya Cetak dan Karya Rekam",
+      "judul": "Serah Simpan Karya Cetak dan Karya Rekam",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 36,
+      "angka": 0,
+      "bpk_id": 99857,
+      "pdf": "https://peraturan.bpk.go.id/Details/99857",
+      "versi": 1,
+      "berkas": "uu-13-2018-v1.json.gz",
+      "ukuran": 7034,
+      "ukuran_asli": 34796,
+      "sha256": "6b89c50d4ab15d815e53f489c98f5388afca5b3af5a2e7b2e8055f94c4b9734f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2017,
+      "singkatan": "UU Batas Laut RI-Singapura",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Republik Singapura tentang Penetapan Garis Batas Laut Wilayah Kedua Negara di Bagian Timur Selat Singapura, 2014 (Treaty Between the Republic of Indonesia and the Republic of Singapore Relating to the Delimitation of the Territorial Seas of the Two Countries in the Eastern Part of the Strait of Singapore, 2014)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 11963,
+      "pdf": "https://peraturan.bpk.go.id/Details/11963",
+      "versi": 1,
+      "berkas": "uu-1-2017-v1.json.gz",
+      "ukuran": 3318,
+      "ukuran_asli": 10720,
+      "sha256": "8a13d6a39c4c9c6422ba8f0e1eab256b5dbaaa0ae98c7b2fb80e4b5ed17e874e",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2017,
+      "singkatan": "UU Sistem Perbukuan",
+      "judul": "Sistem Perbukuan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 69,
+      "angka": 0,
+      "bpk_id": 37640,
+      "pdf": "https://peraturan.bpk.go.id/Details/37640",
+      "versi": 1,
+      "berkas": "uu-3-2017-v1.json.gz",
+      "ukuran": 10687,
+      "ukuran_asli": 55039,
+      "sha256": "4fbd7da3532cedd35b6ca576b294cfc18a118c5b08b18e4a2502a6ef64fe7f64",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2017,
+      "singkatan": "UU Batas ZEE RI-Filipina",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Filipina mengenai Penetapan Batas Zona Ekonomi Eksklusif, 2014 (Agreement Between the Government of the Republic of Indonesia and the Government of the Republic of the Philippines Concerning the Delimitation of the Exclusive Economic Zone Boundary, 2014)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37641,
+      "pdf": "https://peraturan.bpk.go.id/Details/37641",
+      "versi": 1,
+      "berkas": "uu-4-2017-v1.json.gz",
+      "ukuran": 3577,
+      "ukuran_asli": 10710,
+      "sha256": "3799ec474e8df97e1b23e942a7f97554a6384d0055f269e3b0ea4a359fbd8e08",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2017,
+      "singkatan": "UU Perubahan APBN 2017",
+      "judul": "Perubahan atas Undang-Undang Nomor 18 Tahun 2016 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2017",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 17,
+      "angka": 16,
+      "bpk_id": 53602,
+      "pdf": "https://peraturan.bpk.go.id/Details/53602",
+      "versi": 1,
+      "berkas": "uu-8-2017-v1.json.gz",
+      "ukuran": 10554,
+      "ukuran_asli": 52288,
+      "sha256": "860016a0a0704a538096221bb05759faa57d9ba4bc5ac840f9dabd61f53f1aa4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2017,
+      "singkatan": "UU Akses Informasi Keuangan Perpajakan",
+      "judul": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2017 tentang Akses Informasi Keuangan untuk Kepentingan Perpajakan Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 53607,
+      "pdf": "https://peraturan.bpk.go.id/Details/53607",
+      "versi": 1,
+      "berkas": "uu-9-2017-v1.json.gz",
+      "ukuran": 1655,
+      "ukuran_asli": 4334,
+      "sha256": "4d3db49eb30c21e829368b3fffa61a95f74bccfb7b803c67b9cac4830b7947a7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2017,
+      "singkatan": "UU Pertanggungjawaban APBN 2016",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 13,
+      "angka": 0,
+      "bpk_id": 53609,
+      "pdf": "https://peraturan.bpk.go.id/Details/53609",
+      "versi": 1,
+      "berkas": "uu-10-2017-v1.json.gz",
+      "ukuran": 4360,
+      "ukuran_asli": 20970,
+      "sha256": "57b61be3428d4e171c9b211514616f29725c9c8adf3998a6310ea2ef5deca2f0",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2017,
+      "singkatan": "UU Konvensi Minamata Merkuri",
+      "judul": "Pengesahan Minamata Convention on Mercury (Konvensi Minamata mengenai Merkuri)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 53614,
+      "pdf": "https://peraturan.bpk.go.id/Details/53614",
+      "versi": 1,
+      "berkas": "uu-11-2017-v1.json.gz",
+      "ukuran": 5592,
+      "ukuran_asli": 15846,
+      "sha256": "3a8a6308557f87fa50faeddcef61349aa3a48bfcca05f8872f65328f2858e344",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2017,
+      "singkatan": "UU Konvensi ASEAN Anti-TPPO",
+      "judul": "Pengesahan ASEAN Convention Against Trafficking in Persons, Especially Women and Children (Konvensi ASEAN Menentang Perdagangan Orang, Terutama Perempuan dan Anak)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 64495,
+      "pdf": "https://peraturan.bpk.go.id/Details/64495",
+      "versi": 1,
+      "berkas": "uu-12-2017-v1.json.gz",
+      "ukuran": 2960,
+      "ukuran_asli": 9055,
+      "sha256": "dd4fb5a3880e8a467f146086ab411e4b1e9b1488106e4411a6eeaf3ec8b9ae18",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2017,
+      "singkatan": "UU Ekstradisi RI-RRT",
+      "judul": "Pengesahan Persetujuan antara Republik Indonesia dan Republik Rakyat China tentang Ekstradisi (Treaty Between the Republic of Indonesia and the People's Republic of China on Extradition)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 64497,
+      "pdf": "https://peraturan.bpk.go.id/Details/64497",
+      "versi": 1,
+      "berkas": "uu-13-2017-v1.json.gz",
+      "ukuran": 2928,
+      "ukuran_asli": 8815,
+      "sha256": "8e338c60ebdf597f0bcbb5983fd485b01177cfe0033fe59095666365d43592f1",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2017,
+      "singkatan": "UU Kerja Sama Pertahanan RI-PNG",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Negara Merdeka Papua Nugini tentang Kegiatan Kerja Sama di Bidang Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Independent State of Papua New Guinea Concerning Cooperation Activities in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 64499,
+      "pdf": "https://peraturan.bpk.go.id/Details/64499",
+      "versi": 1,
+      "berkas": "uu-14-2017-v1.json.gz",
+      "ukuran": 2653,
+      "ukuran_asli": 8011,
+      "sha256": "bddbc2d2894786d3550723577cfdcab1061aed41374254d15526b78bde51f942",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-15-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "15",
+      "tahun": 2017,
+      "singkatan": "UU APBN 2018",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 46,
+      "angka": 0,
+      "bpk_id": 64502,
+      "pdf": "https://peraturan.bpk.go.id/Details/64502",
+      "versi": 1,
+      "berkas": "uu-15-2017-v1.json.gz",
+      "ukuran": 24396,
+      "ukuran_asli": 115279,
+      "sha256": "27e4d2330ba4ed7f28847c803265bc77a25c65c3638526e28b231e3ded5486f1",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-17-2017",
+      "jenis": "Undang-Undang",
+      "nomor": "17",
+      "tahun": 2017,
+      "singkatan": "UU Protokol Perubahan Marrakesh (WTO)",
+      "judul": "Pengesahan Protocol Amending the Marrakesh Agreement Establishing the World Trade Organization (Protokol Perubahan Persetujuan Marrakesh mengenai Pembentukan Organisasi Perdagangan Dunia)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 64507,
+      "pdf": "https://peraturan.bpk.go.id/Details/64507",
+      "versi": 1,
+      "berkas": "uu-17-2017-v1.json.gz",
+      "ukuran": 4316,
+      "ukuran_asli": 12045,
+      "sha256": "eeb6fd4472fb2770d3ad2757488caf429ef1000fd421d8927039be64fdbc827b",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
