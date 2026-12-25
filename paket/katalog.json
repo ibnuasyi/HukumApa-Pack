@@ -48,7 +48,11 @@
         "uu-6-2019",
         "uu-10-2019",
         "uu-5-2018",
-        "uu-12-2017"
+        "uu-12-2017",
+        "uu-13-2015",
+        "uu-8-2014",
+        "uu-9-2014",
+        "uu-10-2014"
       ]
     },
     {
@@ -87,7 +91,8 @@
         "uu-3-2026",
         "uu-8-2021",
         "uu-9-2021",
-        "uu-10-2021"
+        "uu-10-2021",
+        "uu-31-2014"
       ]
     },
     {
@@ -207,7 +212,8 @@
         "uu-2-2004",
         "uu-7-1981",
         "uu-2-2026",
-        "uu-14-2019"
+        "uu-14-2019",
+        "uu-15-2016"
       ]
     },
     {
@@ -269,7 +275,8 @@
         "pp-93-2021",
         "pp-9-2022",
         "uu-10-2020",
-        "uu-9-2017"
+        "uu-9-2017",
+        "uu-11-2016"
       ]
     },
     {
@@ -328,7 +335,10 @@
         "uu-4-2019",
         "uu-1-2018",
         "uu-6-2018",
-        "uu-3-2017"
+        "uu-3-2017",
+        "uu-18-2014",
+        "uu-36-2014",
+        "uu-38-2014"
       ]
     },
     {
@@ -422,7 +432,13 @@
         "uu-3-2022",
         "uu-6-2020",
         "uu-13-2019",
-        "uu-2-2018"
+        "uu-2-2018",
+        "uu-10-2016",
+        "uu-1-2015",
+        "uu-8-2015",
+        "uu-5-2014",
+        "uu-22-2014",
+        "uu-42-2014"
       ]
     },
     {
@@ -509,7 +525,9 @@
         "uu-1-2021",
         "uu-1-2020",
         "uu-24-2019",
-        "uu-17-2017"
+        "uu-17-2017",
+        "uu-11-2014",
+        "uu-20-2014"
       ]
     },
     {
@@ -555,7 +573,8 @@
         "pp-88-2014",
         "pp-83-2015",
         "pp-14-2016",
-        "pp-13-2017"
+        "pp-13-2017",
+        "uu-4-2016"
       ]
     },
     {
@@ -624,7 +643,10 @@
         "uu-5-1990",
         "uu-32-2024",
         "uu-16-2023",
-        "uu-11-2017"
+        "uu-11-2017",
+        "uu-16-2016",
+        "uu-26-2014",
+        "uu-37-2014"
       ]
     },
     {
@@ -855,7 +877,12 @@
         "uu-2-2020",
         "uu-13-2020",
         "uu-4-2018",
-        "uu-9-2018"
+        "uu-9-2018",
+        "uu-1-2016",
+        "uu-9-2016",
+        "uu-11-2015",
+        "uu-34-2014",
+        "uu-40-2014"
       ]
     },
     {
@@ -885,7 +912,16 @@
         "uu-11-2018",
         "uu-1-2017",
         "uu-4-2017",
-        "uu-14-2017"
+        "uu-14-2017",
+        "uu-2-2016",
+        "uu-3-2016",
+        "uu-5-2016",
+        "uu-6-2016",
+        "uu-4-2015",
+        "uu-7-2015",
+        "uu-19-2014",
+        "uu-25-2014",
+        "uu-29-2014"
       ]
     },
     {
@@ -1061,7 +1097,10 @@
         "uu-20-2022",
         "uu-21-2022",
         "uu-29-2022",
-        "uu-2-2021"
+        "uu-2-2021",
+        "uu-14-2014",
+        "uu-15-2014",
+        "uu-16-2014"
       ]
     },
     {
@@ -1088,7 +1127,16 @@
         "uu-12-2018",
         "uu-8-2017",
         "uu-10-2017",
-        "uu-15-2017"
+        "uu-15-2017",
+        "uu-12-2016",
+        "uu-14-2016",
+        "uu-18-2016",
+        "uu-3-2015",
+        "uu-12-2015",
+        "uu-14-2015",
+        "uu-12-2014",
+        "uu-24-2014",
+        "uu-27-2014"
       ]
     },
     {
@@ -1100,7 +1148,10 @@
         "uu-5-2023",
         "uu-1-2019",
         "uu-9-2019",
-        "uu-13-2017"
+        "uu-13-2017",
+        "uu-5-2015",
+        "uu-6-2015",
+        "uu-13-2014"
       ]
     }
   ],
@@ -1260,14 +1311,14 @@
       "angka": "1.161 butir perubahan atas 66 UU",
       "bpk_id": 246523,
       "pdf": "https://peraturan.bpk.go.id/Details/246523",
-      "versi": 2,
-      "berkas": "uu-6-2023-v2.json.gz",
-      "ukuran": 273594,
-      "ukuran_asli": 2074975,
-      "sha256": "a111c68d2087df653d17120c5ad9017fbb74fdbb87f5b8a4e8ffbd7ed42f3057",
+      "versi": 3,
+      "berkas": "uu-6-2023-v3.json.gz",
+      "ukuran": 275466,
+      "ukuran_asli": 2081034,
+      "sha256": "efad06ae1214922e0a8e9b9c40c0524577b526025456a53c8423f84fd8f185ca",
       "bukti": {
         "tingkat": "otomatis",
-        "tanggal": "2026-12-23"
+        "tanggal": "2026-12-25"
       }
     },
     {
@@ -1736,14 +1787,14 @@
       "angka": "+2 pasal sisipan",
       "bpk_id": 39908,
       "pdf": "https://peraturan.bpk.go.id/Details/39908",
-      "versi": 2,
-      "berkas": "uu-26-2007-v2.json.gz",
-      "ukuran": 35777,
-      "ukuran_asli": 283329,
-      "sha256": "32859eadb8c6b1b2a3102ba2d18197f72c535f1b4a9370abf31fd2c0769e902d",
+      "versi": 3,
+      "berkas": "uu-26-2007-v3.json.gz",
+      "ukuran": 36098,
+      "ukuran_asli": 284167,
+      "sha256": "58f799c69e8686ff389cf3010faf9eb8f8a6fb023209a7f62ac8169b6e75036c",
       "bukti": {
         "tingkat": "otomatis",
-        "tanggal": "2026-12-23"
+        "tanggal": "2026-12-25"
       }
     },
     {
@@ -1782,14 +1833,14 @@
       "angka": "+15 pasal sisipan",
       "bpk_id": 39911,
       "pdf": "https://peraturan.bpk.go.id/Details/39911",
-      "versi": 2,
-      "berkas": "uu-27-2007-v2.json.gz",
-      "ukuran": 33710,
-      "ukuran_asli": 232992,
-      "sha256": "775bf78e2b05be60e59210d82c139533e0d9f1f1bf3bce186a5058217af535eb",
+      "versi": 3,
+      "berkas": "uu-27-2007-v3.json.gz",
+      "ukuran": 34026,
+      "ukuran_asli": 233729,
+      "sha256": "a8519baef2b0a5e3611316c8801b666852077355a4b920be91ede2740e5f92f8",
       "bukti": {
         "tingkat": "belum",
-        "tanggal": "2026-12-23",
+        "tanggal": "2026-12-25",
         "temuan": [
           "Pasal 35 huruf f lalu i"
         ]
@@ -2017,14 +2068,14 @@
       "angka": null,
       "bpk_id": 123688,
       "pdf": "https://peraturan.bpk.go.id/Details/123688",
-      "versi": 2,
-      "berkas": "uu-22-2019-v2.json.gz",
-      "ukuran": 19490,
-      "ukuran_asli": 127064,
-      "sha256": "4868d7f6d83147ebcc1ea7ee33f175994b7afc8569b64eb47d08a19f732ec1b6",
+      "versi": 3,
+      "berkas": "uu-22-2019-v3.json.gz",
+      "ukuran": 19808,
+      "ukuran_asli": 127889,
+      "sha256": "3334cb0b500d6a38357088edc24b21419c8607b385df2c243101e5a08e9027fe",
       "bukti": {
         "tingkat": "belum",
-        "tanggal": "2026-12-23",
+        "tanggal": "2026-12-25",
         "temuan": [
           "Pasal 2 huruf a lalu c",
           "Pasal 6 huruf b lalu e"
@@ -2117,14 +2168,14 @@
       "angka": "+5 pasal sisipan",
       "bpk_id": 45373,
       "pdf": "https://peraturan.bpk.go.id/Details/45373",
-      "versi": 1,
-      "berkas": "uu-41-1999-v1.json.gz",
-      "ukuran": 30657,
-      "ukuran_asli": 170526,
-      "sha256": "f9c013ef4a2f2b995d762f61279f862817b527c74764ddf92fe5751fb0b26464",
+      "versi": 2,
+      "berkas": "uu-41-1999-v2.json.gz",
+      "ukuran": 30900,
+      "ukuran_asli": 171059,
+      "sha256": "7cf8ff069a4bcbb3f0d18d16565657f67dbb8aff57d0f2d100b742953db626e6",
       "bukti": {
         "tingkat": "otomatis",
-        "tanggal": "2026-12-23"
+        "tanggal": "2026-12-25"
       }
     },
     {
@@ -2558,14 +2609,14 @@
       "angka": "+3 pasal sisipan",
       "bpk_id": 39012,
       "pdf": "https://peraturan.bpk.go.id/Details/39012",
-      "versi": 2,
-      "berkas": "uu-2-2012-v2.json.gz",
-      "ukuran": 15072,
-      "ukuran_asli": 101012,
-      "sha256": "0a6138210f6799b9b4586f89666458d187fc2e89919df26416e3ec0d48d7a869",
+      "versi": 3,
+      "berkas": "uu-2-2012-v3.json.gz",
+      "ukuran": 15329,
+      "ukuran_asli": 101650,
+      "sha256": "927904c637c92a367fbfc8a0389541c31ca0e799c334dd77e4cedc74b95158eb",
       "bukti": {
         "tingkat": "otomatis",
-        "tanggal": "2026-12-23"
+        "tanggal": "2026-12-25"
       }
     },
     {
@@ -2581,14 +2632,14 @@
       "angka": null,
       "bpk_id": 38786,
       "pdf": "https://peraturan.bpk.go.id/Details/38786",
-      "versi": 2,
-      "berkas": "uu-41-2009-v2.json.gz",
-      "ukuran": 20011,
-      "ukuran_asli": 104719,
-      "sha256": "97f108fa3bd595dc5f897c72f20f7ebed532c9beafdece5800bd19c9c33ecd9a",
+      "versi": 3,
+      "berkas": "uu-41-2009-v3.json.gz",
+      "ukuran": 20330,
+      "ukuran_asli": 105545,
+      "sha256": "4d7c57dc7d1c76642ee6bdfcf3d5a015ae3c3e6d25b06422e7cac29928002d33",
       "bukti": {
         "tingkat": "belum",
-        "tanggal": "2026-12-23",
+        "tanggal": "2026-12-25",
         "temuan": [
           "Pasal 28 huruf b lalu d",
           "Pasal 63 huruf b lalu e",
@@ -21373,6 +21424,1179 @@
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
       }
+    },
+    {
+      "slug": "uu-1-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2016,
+      "singkatan": "UU Penjaminan",
+      "judul": "Penjaminan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 65,
+      "angka": 0,
+      "bpk_id": 37162,
+      "pdf": "https://peraturan.bpk.go.id/Details/37162",
+      "versi": 1,
+      "berkas": "uu-1-2016-v1.json.gz",
+      "ukuran": 13753,
+      "ukuran_asli": 74268,
+      "sha256": "9d7d7410d3e1721af829d33938fc819ea6c6d94a204c810e1126b905967b0d5f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-2-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "2",
+      "tahun": 2016,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Polandia",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Polandia tentang Kerja Sama di Bidang Pertahanan (Agreement Between the Government of the Republic of Indonesia and the Government of the Republic of Poland Concerning Co-Operation in the Field of Defence)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37172,
+      "pdf": "https://peraturan.bpk.go.id/Details/37172",
+      "versi": 1,
+      "berkas": "uu-2-2016-v1.json.gz",
+      "ukuran": 1638,
+      "ukuran_asli": 4593,
+      "sha256": "25a348f5c2ad906f50c5cfeae35aef78dbc60622f0c93810f61ee27b21693709",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2016,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Vietnam",
+      "judul": "Pengesahan Memorandum Saling Pengertian antara Pemerintah Republik Indonesia dan Pemerintah Republik Sosialis Vietnam tentang Peningkatan Kerja Sama antara Pejabat Pertahanan dan Kegiatan Bidang Pertahanan Terkait",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37173,
+      "pdf": "https://peraturan.bpk.go.id/Details/37173",
+      "versi": 1,
+      "berkas": "uu-3-2016-v1.json.gz",
+      "ukuran": 2567,
+      "ukuran_asli": 7831,
+      "sha256": "122f077786ceba77c4d88e5df9887ac558350c0effa14e10db1af8135b48b57b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2016,
+      "singkatan": "UU Tapera",
+      "judul": "Tabungan Perumahan Rakyat",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 80,
+      "angka": 0,
+      "bpk_id": 37214,
+      "pdf": "https://peraturan.bpk.go.id/Details/37214",
+      "versi": 1,
+      "berkas": "uu-4-2016-v1.json.gz",
+      "ukuran": 13986,
+      "ukuran_asli": 69530,
+      "sha256": "03637632115486d5dcd31818c0f5a4686f65631ffaaa2b29541abbc95b3778e3",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2016,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Jerman",
+      "judul": "Pengesahan Nota Kesepahaman (MoU) antara Kementerian Pertahanan Republik Indonesia dan Kementerian Pertahanan Republik Federasi Jerman mengenai Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37221,
+      "pdf": "https://peraturan.bpk.go.id/Details/37221",
+      "versi": 1,
+      "berkas": "uu-5-2016-v1.json.gz",
+      "ukuran": 2391,
+      "ukuran_asli": 7607,
+      "sha256": "a4d7153f1dc7b5990724a0dccb3194ca8dd7400e802fd2dc69649fb819fdbbd0",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2016,
+      "singkatan": "UU Kerja Sama Pertahanan RI-RRT",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Rakyat China tentang Kerja Sama Aktivitas dalam Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37231,
+      "pdf": "https://peraturan.bpk.go.id/Details/37231",
+      "versi": 1,
+      "berkas": "uu-6-2016-v1.json.gz",
+      "ukuran": 2607,
+      "ukuran_asli": 7872,
+      "sha256": "9db077852427ea536a09082e3a8e8e9e3a5f3bb0babdff09c63014626a2600b6",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2016,
+      "singkatan": "UU PPKSK",
+      "judul": "Pencegahan dan Penanganan Krisis Sistem Keuangan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 55,
+      "angka": 0,
+      "bpk_id": 37298,
+      "pdf": "https://peraturan.bpk.go.id/Details/37298",
+      "versi": 1,
+      "berkas": "uu-9-2016-v1.json.gz",
+      "ukuran": 17243,
+      "ukuran_asli": 96330,
+      "sha256": "ba3968e6c8be354f8e2f2d706e5b7497bcba4487826fddb9297572403bda8878",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2016,
+      "singkatan": "UU Perubahan Kedua Pilkada",
+      "judul": "Perubahan Kedua atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 84,
+      "angka": 67,
+      "bpk_id": 37311,
+      "pdf": "https://peraturan.bpk.go.id/Details/37311",
+      "versi": 1,
+      "berkas": "uu-10-2016-v1.json.gz",
+      "ukuran": 22281,
+      "ukuran_asli": 147163,
+      "sha256": "a13d0f4174d771cd3c0b1105be61f1776dc15a3809791403d523576e56cb511d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2016,
+      "singkatan": "UU Pengampunan Pajak",
+      "judul": "Pengampunan Pajak",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 25,
+      "angka": 0,
+      "bpk_id": 37480,
+      "pdf": "https://peraturan.bpk.go.id/Details/37480",
+      "versi": 1,
+      "berkas": "uu-11-2016-v1.json.gz",
+      "ukuran": 13341,
+      "ukuran_asli": 72452,
+      "sha256": "812b969d02a492a57a9f49e0382d1fef356aecfddd0fe2cd06c5c2f37b2f62cf",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2016,
+      "singkatan": "UU Perubahan APBN 2016",
+      "judul": "Perubahan atas Undang-Undang Nomor 14 Tahun 2015 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 19,
+      "angka": 16,
+      "bpk_id": 37487,
+      "pdf": "https://peraturan.bpk.go.id/Details/37487",
+      "versi": 1,
+      "berkas": "uu-12-2016-v1.json.gz",
+      "ukuran": 15702,
+      "ukuran_asli": 67872,
+      "sha256": "3e0f97298a876e0760e148837252232469a96673377cdf80c7010f2d77279bf3",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2016,
+      "singkatan": "UU Pertanggungjawaban APBN 2015",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 14,
+      "angka": 0,
+      "bpk_id": 38359,
+      "pdf": "https://peraturan.bpk.go.id/Details/38359",
+      "versi": 1,
+      "berkas": "uu-14-2016-v1.json.gz",
+      "ukuran": 4825,
+      "ukuran_asli": 22243,
+      "sha256": "b8009da5d3ee57b07178f8a13ace04275f86e354990724c7764be72e98420555",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-15-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "15",
+      "tahun": 2016,
+      "singkatan": "UU Konvensi Ketenagakerjaan Maritim",
+      "judul": "Pengesahan Maritime Labour Convention, 2006 (Konvensi Ketenagakerjaan Maritim, 2006)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37570,
+      "pdf": "https://peraturan.bpk.go.id/Details/37570",
+      "versi": 1,
+      "berkas": "uu-15-2016-v1.json.gz",
+      "ukuran": 4554,
+      "ukuran_asli": 13649,
+      "sha256": "073981234cbf0ac15bc961dfab2bb4f03aed2ae0c5acf4eef0d51d999bdfafda",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-16-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "16",
+      "tahun": 2016,
+      "singkatan": "UU Persetujuan Paris (Iklim)",
+      "judul": "Pengesahan Paris Agreement to the United Nations Framework Convention on Climate Change (Persetujuan Paris atas Konvensi Kerangka Kerja Perserikatan Bangsa-Bangsa mengenai Perubahan Iklim)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37573,
+      "pdf": "https://peraturan.bpk.go.id/Details/37573",
+      "versi": 1,
+      "berkas": "uu-16-2016-v1.json.gz",
+      "ukuran": 6291,
+      "ukuran_asli": 18293,
+      "sha256": "c2d16d340a70938dc9f9b1b44aecd8e1c3355c1ff3fdf88025b0a6b54669bf24",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-18-2016",
+      "jenis": "Undang-Undang",
+      "nomor": "18",
+      "tahun": 2016,
+      "singkatan": "UU APBN 2017",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2017",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 44,
+      "angka": 0,
+      "bpk_id": 37580,
+      "pdf": "https://peraturan.bpk.go.id/Details/37580",
+      "versi": 1,
+      "berkas": "uu-18-2016-v1.json.gz",
+      "ukuran": 23879,
+      "ukuran_asli": 108356,
+      "sha256": "3674568a25225dea3cd338f5965486804e4cb986b0ea796b970a200b074b911a",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-1-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "1",
+      "tahun": 2015,
+      "singkatan": "UU Pilkada (Penetapan Perppu 1/2014)",
+      "judul": "Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37341,
+      "pdf": "https://peraturan.bpk.go.id/Details/37341",
+      "versi": 1,
+      "berkas": "uu-1-2015-v1.json.gz",
+      "ukuran": 2420,
+      "ukuran_asli": 7871,
+      "sha256": "517f83151a5af2afc35ff8f0d33421ce579c4137f5d1cd2e0f34e042fc75848d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-3-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "3",
+      "tahun": 2015,
+      "singkatan": "UU Perubahan APBN 2015",
+      "judul": "Perubahan atas Undang-Undang Nomor 27 Tahun 2014 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 16,
+      "angka": 17,
+      "bpk_id": 37679,
+      "pdf": "https://peraturan.bpk.go.id/Details/37679",
+      "versi": 1,
+      "berkas": "uu-3-2015-v1.json.gz",
+      "ukuran": 11234,
+      "ukuran_asli": 49534,
+      "sha256": "6ef627ea8b530b5fa0add5ab76e98ea8472bcf30c114d9caf62afffe532d86d6",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-4-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "4",
+      "tahun": 2015,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Timor-Leste",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Demokratik Timor-Leste tentang Kegiatan Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37688,
+      "pdf": "https://peraturan.bpk.go.id/Details/37688",
+      "versi": 1,
+      "berkas": "uu-4-2015-v1.json.gz",
+      "ukuran": 1660,
+      "ukuran_asli": 4746,
+      "sha256": "7a433f247aa5e5f321650c2a03fb1eceb26769cc3c070cbdd26999f2b47250eb",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2015,
+      "singkatan": "UU Ekstradisi RI-Vietnam",
+      "judul": "Pengesahan Perjanjian Ekstradisi antara Republik Indonesia dan Republik Sosialis Viet Nam",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37689,
+      "pdf": "https://peraturan.bpk.go.id/Details/37689",
+      "versi": 1,
+      "berkas": "uu-5-2015-v1.json.gz",
+      "ukuran": 3215,
+      "ukuran_asli": 10670,
+      "sha256": "6cc59a90dbaf0583fb0b0f24e20831604d473d50eabb9813478aeb4ccd0ff419",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-6-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "6",
+      "tahun": 2015,
+      "singkatan": "UU Ekstradisi RI-PNG",
+      "judul": "Pengesahan Perjanjian Ekstradisi antara Republik Indonesia dan Papua Nugini",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 37690,
+      "pdf": "https://peraturan.bpk.go.id/Details/37690",
+      "versi": 1,
+      "berkas": "uu-6-2015-v1.json.gz",
+      "ukuran": 3291,
+      "ukuran_asli": 10626,
+      "sha256": "b5854bc78168363fbdf2bf169b40ae7301d94fc776463f4c5602501cdfc5c7e4",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-7-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "7",
+      "tahun": 2015,
+      "singkatan": "UU Kerja Sama Pertahanan RI-Pakistan",
+      "judul": "Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Islam Pakistan tentang Kegiatan Kerja Sama di Bidang Pertahanan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38207,
+      "pdf": "https://peraturan.bpk.go.id/Details/38207",
+      "versi": 1,
+      "berkas": "uu-7-2015-v1.json.gz",
+      "ukuran": 2435,
+      "ukuran_asli": 7337,
+      "sha256": "6435ad5ebf93294f41ae7df6dd9d414eb3a336d3e15f015869c013bfd8c990ab",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2015,
+      "singkatan": "UU Perubahan Pertama Pilkada",
+      "judul": "Perubahan atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota Menjadi Undang-Undang",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 100,
+      "angka": 110,
+      "bpk_id": 38208,
+      "pdf": "https://peraturan.bpk.go.id/Details/38208",
+      "versi": 1,
+      "berkas": "uu-8-2015-v1.json.gz",
+      "ukuran": 26651,
+      "ukuran_asli": 173784,
+      "sha256": "dd184e0d58e0eaf2f80fbccc2fc62be1e9bbe71c36a8e4612127dea4fefe3888",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2015,
+      "singkatan": "UU Pencabutan Perppu JPSK",
+      "judul": "Pencabutan Peraturan Pemerintah Pengganti Undang-Undang Nomor 4 Tahun 2008 tentang Jaring Pengaman Sistem Keuangan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 3,
+      "angka": 0,
+      "bpk_id": 38534,
+      "pdf": "https://peraturan.bpk.go.id/Details/38534",
+      "versi": 1,
+      "berkas": "uu-11-2015-v1.json.gz",
+      "ukuran": 1652,
+      "ukuran_asli": 5799,
+      "sha256": "cc633afdbc077d7fde8d44d97792eef37687651cabff2086f2cda86e702122ea",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2015,
+      "singkatan": "UU Pertanggungjawaban APBN 2014",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 11,
+      "angka": 0,
+      "bpk_id": 53670,
+      "pdf": "https://peraturan.bpk.go.id/Details/53670",
+      "versi": 1,
+      "berkas": "uu-12-2015-v1.json.gz",
+      "ukuran": 4190,
+      "ukuran_asli": 16595,
+      "sha256": "e795cbaf5131ae736174299f6433cc344b2b364d4848d4591e6837fc9622550c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2015,
+      "singkatan": "UU MLA Pidana RI-Vietnam",
+      "judul": "Pengesahan Perjanjian Bantuan Timbal Balik dalam Masalah Pidana antara Republik Indonesia dan Republik Sosialis Viet Nam",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38535,
+      "pdf": "https://peraturan.bpk.go.id/Details/38535",
+      "versi": 1,
+      "berkas": "uu-13-2015-v1.json.gz",
+      "ukuran": 4284,
+      "ukuran_asli": 13976,
+      "sha256": "4d1bdefd56b37f0024c9feae4b9f41363f4374fdc3d02e33390dcd4c26ec5ef7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2015",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2015,
+      "singkatan": "UU APBN 2016",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 43,
+      "angka": 0,
+      "bpk_id": 37505,
+      "pdf": "https://peraturan.bpk.go.id/Details/37505",
+      "versi": 1,
+      "berkas": "uu-14-2015-v1.json.gz",
+      "ukuran": 21162,
+      "ukuran_asli": 99720,
+      "sha256": "e289ff3f7a07bd0eb8a1171cd396421807dd8a8331720d772e9fc105a32e72f8",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-5-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "5",
+      "tahun": 2014,
+      "singkatan": "UU ASN 2014",
+      "judul": "Aparatur Sipil Negara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 140,
+      "angka": 0,
+      "bpk_id": 38580,
+      "pdf": "https://peraturan.bpk.go.id/Details/38580",
+      "versi": 1,
+      "berkas": "uu-5-2014-v1.json.gz",
+      "ukuran": 22840,
+      "ukuran_asli": 131258,
+      "sha256": "cbb49022cc347d63b307e32cd223be2ca37db91439d641a09abcf0900b2e533f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-8-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "8",
+      "tahun": 2014,
+      "singkatan": "UU MLA Pidana RI-Korea",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Republik Korea tentang Bantuan Hukum Timbal Balik dalam Masalah Pidana",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38594,
+      "pdf": "https://peraturan.bpk.go.id/Details/38594",
+      "versi": 1,
+      "berkas": "uu-8-2014-v1.json.gz",
+      "ukuran": 3589,
+      "ukuran_asli": 11377,
+      "sha256": "c81c9eed2eb594b98bd461e3fa6d8dbecf26a1094d8509d8293d4d2bc8a3a3d1",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-9-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "9",
+      "tahun": 2014,
+      "singkatan": "UU MLA Pidana RI-India",
+      "judul": "Pengesahan Perjanjian antara Republik Indonesia dan Republik India tentang Bantuan Hukum Timbal Balik dalam Masalah Pidana",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38591,
+      "pdf": "https://peraturan.bpk.go.id/Details/38591",
+      "versi": 1,
+      "berkas": "uu-9-2014-v1.json.gz",
+      "ukuran": 4365,
+      "ukuran_asli": 14160,
+      "sha256": "34876c35ec4b2ee3e744b6739679a7080092e635be596d3dc888872d7639c00d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-10-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "10",
+      "tahun": 2014,
+      "singkatan": "UU Konvensi Terorisme Nuklir",
+      "judul": "Pengesahan International Convention for the Suppression of Acts of Nuclear Terrorism (Konvensi Internasional Penanggulangan Tindakan Terorisme Nuklir)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38599,
+      "pdf": "https://peraturan.bpk.go.id/Details/38599",
+      "versi": 1,
+      "berkas": "uu-10-2014-v1.json.gz",
+      "ukuran": 4298,
+      "ukuran_asli": 13036,
+      "sha256": "a032735fd9c5da38ea5bbba70cd43af4280ddfacbfdc6cc9fa3e18433e193cac",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-11-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "11",
+      "tahun": 2014,
+      "singkatan": "UU Keinsinyuran",
+      "judul": "Keinsinyuran",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 56,
+      "angka": 0,
+      "bpk_id": 38602,
+      "pdf": "https://peraturan.bpk.go.id/Details/38602",
+      "versi": 1,
+      "berkas": "uu-11-2014-v1.json.gz",
+      "ukuran": 10369,
+      "ukuran_asli": 52733,
+      "sha256": "c2b80d45a77aad562836d91db4b4138ac0551d987222532f353f23a9caa371f2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-12-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "12",
+      "tahun": 2014,
+      "singkatan": "UU Perubahan APBN 2014",
+      "judul": "Perubahan atas Undang-Undang Nomor 23 Tahun 2013 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 17,
+      "angka": 10,
+      "bpk_id": 38604,
+      "pdf": "https://peraturan.bpk.go.id/Details/38604",
+      "versi": 1,
+      "berkas": "uu-12-2014-v1.json.gz",
+      "ukuran": 15571,
+      "ukuran_asli": 65547,
+      "sha256": "1b618d6230576a20e5627a4736716dc67a6118b88732794e3807c662dc5207b8",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-13-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "13",
+      "tahun": 2014,
+      "singkatan": "UU Ekstradisi RI-India",
+      "judul": "Pengesahan Perjanjian Ekstradisi antara Republik Indonesia dan Republik India",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38605,
+      "pdf": "https://peraturan.bpk.go.id/Details/38605",
+      "versi": 1,
+      "berkas": "uu-13-2014-v1.json.gz",
+      "ukuran": 2889,
+      "ukuran_asli": 9140,
+      "sha256": "1f3cd9074336e01127ffc7e21a238882d570aba6951daa88c76b53c40ff9869a",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-14-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "14",
+      "tahun": 2014,
+      "singkatan": "UU Kab. Muna Barat",
+      "judul": "Pembentukan Kabupaten Muna Barat di Provinsi Sulawesi Tenggara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 21,
+      "angka": 0,
+      "bpk_id": 38606,
+      "pdf": "https://peraturan.bpk.go.id/Details/38606",
+      "versi": 1,
+      "berkas": "uu-14-2014-v1.json.gz",
+      "ukuran": 8790,
+      "ukuran_asli": 40526,
+      "sha256": "47cc3c471094305ec387b0dbc5af00d4ccb6fffb90c2240f5440d659bef231a1",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-15-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "15",
+      "tahun": 2014,
+      "singkatan": "UU Kab. Buton Tengah",
+      "judul": "Pembentukan Kabupaten Buton Tengah di Provinsi Sulawesi Tenggara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 21,
+      "angka": 0,
+      "bpk_id": 38609,
+      "pdf": "https://peraturan.bpk.go.id/Details/38609",
+      "versi": 1,
+      "berkas": "uu-15-2014-v1.json.gz",
+      "ukuran": 9171,
+      "ukuran_asli": 42022,
+      "sha256": "20f043d07fc59e9dc6f7be48e6640c683c83000f2c874c3da29b82c97bee5446",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-16-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "16",
+      "tahun": 2014,
+      "singkatan": "UU Kab. Buton Selatan",
+      "judul": "Pembentukan Kabupaten Buton Selatan di Provinsi Sulawesi Tenggara",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 21,
+      "angka": 0,
+      "bpk_id": 38628,
+      "pdf": "https://peraturan.bpk.go.id/Details/38628",
+      "versi": 1,
+      "berkas": "uu-16-2014-v1.json.gz",
+      "ukuran": 8579,
+      "ukuran_asli": 40247,
+      "sha256": "b5b353196291bc5f7d4545d0d6b1b33cd49453d6f112fc5a2516a650a3341b0f",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-18-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "18",
+      "tahun": 2014,
+      "singkatan": "UU Kesehatan Jiwa",
+      "judul": "Kesehatan Jiwa",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 91,
+      "angka": 0,
+      "bpk_id": 38646,
+      "pdf": "https://peraturan.bpk.go.id/Details/38646",
+      "versi": 1,
+      "berkas": "uu-18-2014-v1.json.gz",
+      "ukuran": 14876,
+      "ukuran_asli": 81427,
+      "sha256": "6521289a970f4f93454a4def5c85dadfd5f4ad73dfdebbe563758d306a812aa2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-19-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "19",
+      "tahun": 2014,
+      "singkatan": "UU Kerja Sama Industri Pertahanan RI-Turki",
+      "judul": "Pengesahan Persetujuan tentang Kerja Sama Industri Pertahanan antara Pemerintah Republik Indonesia dan Pemerintah Republik Turki",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38660,
+      "pdf": "https://peraturan.bpk.go.id/Details/38660",
+      "versi": 1,
+      "berkas": "uu-19-2014-v1.json.gz",
+      "ukuran": 2328,
+      "ukuran_asli": 6629,
+      "sha256": "ac30f57cbd1fceb8a9a2e42d7b41d099c223d0527ae0190eb93c57c29277ccf7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-20-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "20",
+      "tahun": 2014,
+      "singkatan": "UU Standardisasi dan Penilaian Kesesuaian",
+      "judul": "Standardisasi dan Penilaian Kesesuaian",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 76,
+      "angka": 0,
+      "bpk_id": 38663,
+      "pdf": "https://peraturan.bpk.go.id/Details/38663",
+      "versi": 1,
+      "berkas": "uu-20-2014-v1.json.gz",
+      "ukuran": 10502,
+      "ukuran_asli": 57249,
+      "sha256": "136714a98a8b820526c154bac24932820d3ffaa6134cf9dbcef4fcd9e488702b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-22-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "22",
+      "tahun": 2014,
+      "singkatan": "UU Pilkada 2014",
+      "judul": "Pemilihan Gubernur, Bupati, dan Walikota",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 71,
+      "angka": 0,
+      "bpk_id": 37675,
+      "pdf": "https://peraturan.bpk.go.id/Details/37675",
+      "versi": 1,
+      "berkas": "uu-22-2014-v1.json.gz",
+      "ukuran": 16221,
+      "ukuran_asli": 95877,
+      "sha256": "ab469816f3bf37196b51c683976232c074ac7eb18a6ab995994fd408a78ed9b7",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-24-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "24",
+      "tahun": 2014,
+      "singkatan": "UU Pertanggungjawaban APBN 2013",
+      "judul": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2013",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 11,
+      "angka": 0,
+      "bpk_id": 38687,
+      "pdf": "https://peraturan.bpk.go.id/Details/38687",
+      "versi": 1,
+      "berkas": "uu-24-2014-v1.json.gz",
+      "ukuran": 11041,
+      "ukuran_asli": 41473,
+      "sha256": "d96121e6052732d66634f708a24d820ed563615b66e77179a74caf7143a29a8b",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-25-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "25",
+      "tahun": 2014,
+      "singkatan": "UU Hukum Disiplin Militer",
+      "judul": "Hukum Disiplin Militer",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 62,
+      "angka": 0,
+      "bpk_id": 38688,
+      "pdf": "https://peraturan.bpk.go.id/Details/38688",
+      "versi": 1,
+      "berkas": "uu-25-2014-v1.json.gz",
+      "ukuran": 11508,
+      "ukuran_asli": 56688,
+      "sha256": "fa52ae7e107ef2b081099124e7def1da70ac5b892b02b7d559e259d495f71097",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-26-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "26",
+      "tahun": 2014,
+      "singkatan": "UU Konvensi ASEAN Asap Lintas Batas",
+      "judul": "Pengesahan ASEAN Agreement on Transboundary Haze Pollution (Persetujuan ASEAN tentang Pencemaran Asap Lintas Batas)",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 2,
+      "angka": 0,
+      "bpk_id": 38689,
+      "pdf": "https://peraturan.bpk.go.id/Details/38689",
+      "versi": 1,
+      "berkas": "uu-26-2014-v1.json.gz",
+      "ukuran": 1566,
+      "ukuran_asli": 3972,
+      "sha256": "e30e87b6c6d426f499a43d145ac95bd5cbdfbe621f91488ae811881760b4cd4c",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-27-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "27",
+      "tahun": 2014,
+      "singkatan": "UU APBN 2015",
+      "judul": "Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 33,
+      "angka": 0,
+      "bpk_id": 37687,
+      "pdf": "https://peraturan.bpk.go.id/Details/37687",
+      "versi": 1,
+      "berkas": "uu-27-2014-v1.json.gz",
+      "ukuran": 18842,
+      "ukuran_asli": 84755,
+      "sha256": "077c7d98a12115f35de4d05c9df74d7e9df2d3cbaf84e5be304b13bbfb535d93",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-29-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "29",
+      "tahun": 2014,
+      "singkatan": "UU Pencarian dan Pertolongan",
+      "judul": "Pencarian dan Pertolongan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 88,
+      "angka": 0,
+      "bpk_id": 38691,
+      "pdf": "https://peraturan.bpk.go.id/Details/38691",
+      "versi": 1,
+      "berkas": "uu-29-2014-v1.json.gz",
+      "ukuran": 16028,
+      "ukuran_asli": 87271,
+      "sha256": "f45d5a2b23a8b9b53a52d6499140693305761f6ed01db6019bcb7b3072855325",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-31-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "31",
+      "tahun": 2014,
+      "singkatan": "UU Perubahan Perlindungan Saksi & Korban",
+      "judul": "Perubahan atas Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 32,
+      "angka": 27,
+      "bpk_id": 38701,
+      "pdf": "https://peraturan.bpk.go.id/Details/38701",
+      "versi": 1,
+      "berkas": "uu-31-2014-v1.json.gz",
+      "ukuran": 9603,
+      "ukuran_asli": 44403,
+      "sha256": "d950179c9f8f3ea8a39028cf0aba57689b46427c987449231560c87e6c2de8cd",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-34-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "34",
+      "tahun": 2014,
+      "singkatan": "UU Pengelolaan Keuangan Haji",
+      "judul": "Pengelolaan Keuangan Haji",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 60,
+      "angka": 0,
+      "bpk_id": 38717,
+      "pdf": "https://peraturan.bpk.go.id/Details/38717",
+      "versi": 1,
+      "berkas": "uu-34-2014-v1.json.gz",
+      "ukuran": 10814,
+      "ukuran_asli": 55816,
+      "sha256": "29221a95617d8c940cebdfcf25f3c952f039140d964c17454020138ffdece971",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-36-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "36",
+      "tahun": 2014,
+      "singkatan": "UU Tenaga Kesehatan",
+      "judul": "Tenaga Kesehatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 93,
+      "angka": 0,
+      "bpk_id": 38770,
+      "pdf": "https://peraturan.bpk.go.id/Details/38770",
+      "versi": 1,
+      "berkas": "uu-36-2014-v1.json.gz",
+      "ukuran": 17316,
+      "ukuran_asli": 93793,
+      "sha256": "85c36ea096c8692dbb50d421da89f86a2c1bf41380516aeb5e27e93946e61faa",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-37-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "37",
+      "tahun": 2014,
+      "singkatan": "UU Konservasi Tanah dan Air",
+      "judul": "Konservasi Tanah dan Air",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 65,
+      "angka": 0,
+      "bpk_id": 38775,
+      "pdf": "https://peraturan.bpk.go.id/Details/38775",
+      "versi": 1,
+      "berkas": "uu-37-2014-v1.json.gz",
+      "ukuran": 22987,
+      "ukuran_asli": 105333,
+      "sha256": "8b9ff3f3c87d50dc344b029fce8e0ab3cf52817931ac37840b8a70ff383b5afd",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-38-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "38",
+      "tahun": 2014,
+      "singkatan": "UU Keperawatan",
+      "judul": "Keperawatan",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 65,
+      "angka": 0,
+      "bpk_id": 38782,
+      "pdf": "https://peraturan.bpk.go.id/Details/38782",
+      "versi": 1,
+      "berkas": "uu-38-2014-v1.json.gz",
+      "ukuran": 11818,
+      "ukuran_asli": 60187,
+      "sha256": "2d868e9b5793fb9d624613d5bb5dfd897ce603bbc6f32edc6e44d046a3f51a4d",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-40-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "40",
+      "tahun": 2014,
+      "singkatan": "UU Perasuransian",
+      "judul": "Perasuransian",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 88,
+      "angka": 0,
+      "bpk_id": 38785,
+      "pdf": "https://peraturan.bpk.go.id/Details/38785",
+      "versi": 1,
+      "berkas": "uu-40-2014-v1.json.gz",
+      "ukuran": 23559,
+      "ukuran_asli": 135943,
+      "sha256": "bb19790d52a24a16b72c5cd342b16a76bf018d5d7b6d970182301e2f1e45bad2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uu-42-2014",
+      "jenis": "Undang-Undang",
+      "nomor": "42",
+      "tahun": 2014,
+      "singkatan": "UU Perubahan Pertama MD3",
+      "judul": "Perubahan atas Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah",
+      "status": "berlaku",
+      "perubahan": 0,
+      "pasal": 9,
+      "angka": 9,
+      "bpk_id": 38805,
+      "pdf": "https://peraturan.bpk.go.id/Details/38805",
+      "versi": 1,
+      "berkas": "uu-42-2014-v1.json.gz",
+      "ukuran": 4410,
+      "ukuran_asli": 22976,
+      "sha256": "4c1ab9f3fa13330fc0884b8fd6b59a30b850dee82e8a1d17e5aaccd039f37fb2",
+      "bukti": {
+        "tingkat": "otomatis",
+        "tanggal": "2026-12-25"
+      }
     }
   ],
   "putusan": [
@@ -23517,6 +24741,24 @@
       "ukuran": 159980,
       "ukuran_asli": 629252,
       "sha256": "335ade1599f74fea63ba1fcc7f7ee8673dba25549c233a2be471c50851ca8d7c"
+    },
+    {
+      "slug": "mk-112-puu-xxiii-2025",
+      "jenis_dokumen": "putusan-mk",
+      "jenis": "Putusan Mahkamah Konstitusi",
+      "nomor": "112/PUU-XXIII/2025",
+      "tahun": 2026,
+      "tanggal": "22 Desember 2026",
+      "singkatan": "Putusan MK 112/PUU-XXIII/2025",
+      "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+      "hasil": "Dikabulkan sebagian",
+      "pokok": "Proyek strategis nasional (PSN) dalam UU Cipta Kerja: kemudahan dan percepatan PSN, pengadaan tanah, alih fungsi lahan pertanian, kawasan hutan, dan tata ruang. Yang diuji Pasal 3, Pasal 17, Pasal 18, Pasal 31, Pasal 36, Pasal 123, Pasal 124, dan Pasal 173 UU 6/2023.",
+      "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15463_1797908718.pdf",
+      "versi": 1,
+      "berkas": "mk-112-puu-xxiii-2025-v1.json.gz",
+      "ukuran": 449518,
+      "ukuran_asli": 1786680,
+      "sha256": "7c38201280daed361e3fee84a1e0d9d9dd39c5d487255f2b64b79ccaf48b8eaa"
     }
   ]
 }

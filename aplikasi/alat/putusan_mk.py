@@ -103,6 +103,9 @@ def blok_dari(halaman):
             # "… Pasal 47 ayat" lalu "(2) UU TNI" di baris berikutnya: itu rujukan, bukan label.
             if b["label"] and penuh and RUJUKAN.search(lalu["teks"]) and b["label"][-1] in ")." and b["x0"] - lalu["x"] < 14:
                 b = {**b, "teks": b["label"] + " " + b["teks"], "label": "", "x": b["x0"]}
+            # Daftar nama: "… Alghifari, S.H.," lalu "M. Nabil Hafizhurrahman, S.H." itu inisial, bukan label.
+            elif penuh and re.match(r"[A-Z]\.$", b["label"]) and lalu["teks"].endswith(("S.H.,", "M.H.,")) and abs(b["x0"] - lalu["x"]) < 14:
+                b = {**b, "teks": b["label"] + " " + b["teks"], "label": "", "x": b["x0"]}
             loncat = 0 if pertama or lalu is None else b["y"] - lalu["y"]
             baru = bool(kini is None or b["label"] or nomor or b["tebal"] != lalu["tebal"] or tengah != lalu["tengah"]
                         or not penuh
@@ -164,6 +167,13 @@ def main():
             kini = sisa[kena][0]; sisa = sisa[kena + 1:]
             continue
         bab[kini].append(b)
+
+    # Tanpa pendapat berbeda, putusan tidak memakai "***": penutup langsung menyusul amar.
+    if not bab["penutup"] and not bab["berbeda"]:
+        i = next((i for i, b in enumerate(bab["amar"]) if b.get("teks", "").startswith("Demikian diputus")), None)
+        if i is None:
+            sys.exit("Penutup (Demikian diputus …) tidak ditemukan sesudah amar; periksa batas bagian.")
+        bab["amar"], bab["penutup"] = bab["amar"][:i], bab["amar"][i:]
 
     isi, dipakai = [], {}
     def butir(nomor, id_, blok_):

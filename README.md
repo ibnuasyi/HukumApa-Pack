@@ -20,7 +20,7 @@ Mulai versi 0.3.0, aplikasi memeriksa versi baru sendiri dan menawarkan tombol *
 
 Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
 
-Putusan MK ada di bagian **Putusan MK** di halaman awal. Yang sudah dimuat: Nomor 197/PUU-XXIII/2025 dan Nomor 238/PUU-XXIII/2025, keduanya tentang UU TNI.
+Putusan MK ada di bagian **Putusan MK** di halaman awal. Yang sudah dimuat: Nomor 112/PUU-XXIII/2025 tentang proyek strategis nasional dalam UU Cipta Kerja, serta Nomor 197/PUU-XXIII/2025 dan Nomor 238/PUU-XXIII/2025 tentang UU TNI.
 
 Peraturan yang sedang dibaca bisa disimpan sebagai PDF atau dicetak lewat **Unduh / Cetak**, seluruhnya atau satu pasal saja. Tiap halamannya diberi label kecil berisi asal unduhan dan tautan ke PDF resmi.
 
