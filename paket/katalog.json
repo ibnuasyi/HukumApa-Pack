@@ -24084,9 +24084,9 @@
       "pdf": "https://peraturan.bpk.go.id/Details/39187",
       "versi": 1,
       "berkas": "uu-11-2011-v1.json.gz",
-      "ukuran": 30670,
+      "ukuran": 30666,
       "ukuran_asli": 131933,
-      "sha256": "f1cddaefb045088e81fd7ae07ad4d9a6229ddba822d982bb5f57717054ff3ca5",
+      "sha256": "a270bb12595335d8205903cf4757c8a9c8c817f945f6488670d375b8ff5bb975",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
@@ -24337,9 +24337,9 @@
       "pdf": "https://peraturan.bpk.go.id/Details/38537",
       "versi": 1,
       "berkas": "uu-2-2010-v1.json.gz",
-      "ukuran": 28894,
+      "ukuran": 28889,
       "ukuran_asli": 123828,
-      "sha256": "613457f40cd2beda3b329713fb4c75b7749bb5c6784ebc3a0a4c218b0d4661f6",
+      "sha256": "f59d481e1910758f5a6f15ed6bb5f79dd0c4ffd615ee0e477af8919ad7a092a4",
       "bukti": {
         "tingkat": "otomatis",
         "tanggal": "2026-12-25"
@@ -31484,9 +31484,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14956_1789549708.pdf",
       "versi": 1,
       "berkas": "mk-100-puu-xxiv-2026-v1.json.gz",
-      "ukuran": 66175,
+      "ukuran": 66168,
       "ukuran_asli": 277923,
-      "sha256": "4832afafe9ca570115d2f5a60c80d7bc38130c05553237e8670a76a516353fe5"
+      "sha256": "35f99135698f1a9093fbd889f7b2eb95dc4310c3de1403eee0593c5ecff62dc9"
     },
     {
       "slug": "mk-110-puu-xxiv-2026",
@@ -31628,9 +31628,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14745_1785399940.pdf",
       "versi": 1,
       "berkas": "mk-40-puu-xxiv-2026-v1.json.gz",
-      "ukuran": 339020,
-      "ukuran_asli": 1254622,
-      "sha256": "a311d31b7ea012eb2a7342ba45deb715b15ade272d13c32f4c864b15d31f1aea"
+      "ukuran": 338982,
+      "ukuran_asli": 1254588,
+      "sha256": "b183650bfa453e6308f57511967b1523c3249508bb5d2a3d2856ba12c7e12f62"
     },
     {
       "slug": "mk-66-puu-xxiv-2026",
@@ -31718,9 +31718,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_12972_1753863124.pdf",
       "versi": 1,
       "berkas": "mk-104-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 30093,
+      "ukuran": 30083,
       "ukuran_asli": 126659,
-      "sha256": "5b85d3961f6c7f29f018f894c60070aea3d510207dfd5cf4bb757cc68ff8ae3b"
+      "sha256": "5edd21cc1d7e3755eb08728a5b26ebecd914380fc6e36d13c41c8c821ad13c9a"
     },
     {
       "slug": "mk-114-puu-xxiii-2025",
@@ -31754,9 +31754,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13093_1756369870.pdf",
       "versi": 1,
       "berkas": "mk-119-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 66454,
-      "ukuran_asli": 259108,
-      "sha256": "d7d52f1876b9fd4d9d42b871dfaafd3bc4672aceb6ef3d6b5c7b49980c3818f3"
+      "ukuran": 66452,
+      "ukuran_asli": 259105,
+      "sha256": "cff41380a7502aadb075ec7ad81ed22581f43462e56f55e51828f4eea359d185"
     },
     {
       "slug": "mk-123-puu-xxiii-2025",
@@ -31808,9 +31808,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13932_1772424990.pdf",
       "versi": 1,
       "berkas": "mk-130-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 150364,
-      "ukuran_asli": 564689,
-      "sha256": "ce57c7bbef42304ef09320321286835a7b17941be5b8840b3c32a5d671ddf02a"
+      "ukuran": 150328,
+      "ukuran_asli": 564687,
+      "sha256": "e1ca6f868c8eae9164f51be8ba9d2fd93391362c542a2a319084d68b0d16d50f"
     },
     {
       "slug": "mk-132-puu-xxiii-2025",
@@ -31844,9 +31844,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14530_1782724757.pdf",
       "versi": 1,
       "berkas": "mk-139-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 137145,
-      "ukuran_asli": 576247,
-      "sha256": "46ce86dcae8e8a2d5269056937edcf552e990e589646bf42d2103ec6e4488b66"
+      "ukuran": 137102,
+      "ukuran_asli": 576229,
+      "sha256": "866c5084c6b2fdd6aaca582fb0661f66614a6b89543cf35d522f59a29219747b"
     },
     {
       "slug": "mk-145-puu-xxiii-2025",
@@ -31898,9 +31898,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14640_1784189021.pdf",
       "versi": 1,
       "berkas": "mk-160-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 193234,
-      "ukuran_asli": 813231,
-      "sha256": "5dacf4853a6a71c858ff9262b43df6650f24ffbf9f5b21186cd7d1785e9c98d7"
+      "ukuran": 193227,
+      "ukuran_asli": 813225,
+      "sha256": "333aad58ab09897b7af249d3f4de335c24b3f5dde18d21c4d373b413fe72af3b"
     },
     {
       "slug": "mk-164-puu-xxiii-2025",
@@ -31916,9 +31916,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14520_1782725120.pdf",
       "versi": 1,
       "berkas": "mk-164-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 118780,
-      "ukuran_asli": 503282,
-      "sha256": "0daeada81a4513493454d27508b43a43ffa4a0c6d07b5b978c83f5af7e1ebb0a"
+      "ukuran": 118735,
+      "ukuran_asli": 503264,
+      "sha256": "aaf13759d80b9f010e9753100256ab6c739eaad68c77373adca7f1e562e9bbb5"
     },
     {
       "slug": "mk-180-puu-xxiii-2025",
@@ -31970,9 +31970,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13991_1773632709.pdf",
       "versi": 1,
       "berkas": "mk-191-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 88402,
-      "ukuran_asli": 347632,
-      "sha256": "4752f881db9a75941639bb13087c202b88f8932c4ad5893f497cc5411ec34f56"
+      "ukuran": 88195,
+      "ukuran_asli": 347439,
+      "sha256": "2ab134052fa7900816934086951a8e07a3b79127091b8ff5f60b68140269955b"
     },
     {
       "slug": "mk-198-puu-xxiii-2025",
@@ -32006,9 +32006,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14641_1784191288.pdf",
       "versi": 1,
       "berkas": "mk-202-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 147134,
-      "ukuran_asli": 575140,
-      "sha256": "a6d5735365034d84e60da42e6460c529e40374a97f2b19d4f4ed62b68c27b0a4"
+      "ukuran": 147129,
+      "ukuran_asli": 575134,
+      "sha256": "faa4dac597188da15d24234084ff2ea9ce282b8cfc61fa62128cf9585ac32e84"
     },
     {
       "slug": "mk-231-puu-xxiii-2025",
@@ -32096,9 +32096,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14690_1784793855.pdf",
       "versi": 1,
       "berkas": "mk-273-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 244464,
+      "ukuran": 244458,
       "ukuran_asli": 969194,
-      "sha256": "fcfc2dd1fd10c1722107a63f73f749bd471161d887e4177328982c78c83346b9"
+      "sha256": "1878e9d0ac47ab756e6a7705da7f9c807919336d6d7cb6a9d0b16382a71c6d17"
     },
     {
       "slug": "mk-275-puu-xxiii-2025",
@@ -32114,9 +32114,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14808_1786522688.pdf",
       "versi": 1,
       "berkas": "mk-275-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 77850,
+      "ukuran": 77838,
       "ukuran_asli": 276298,
-      "sha256": "1a9a721d57c6bdd7c347d456fbed703fb80e94c2d7f48cf59b3a9cadb9416a7c"
+      "sha256": "a19f295f894b477cf19656c6344bb3d6728821ad3b1cc126dbc98b2b8d174dc1"
     },
     {
       "slug": "mk-28-puu-xxiii-2025",
@@ -32132,9 +32132,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13540_1765961557.pdf",
       "versi": 1,
       "berkas": "mk-28-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 337108,
+      "ukuran": 337107,
       "ukuran_asli": 1325412,
-      "sha256": "5ad48d7e8665754f4c240fcc98cb45f34dfead5ef80ed864aaa951f8adf37cf1"
+      "sha256": "a58359a91c3105c72854fdb0575566b5ab71e3ae94367051cabd7f08e1fc37ca"
     },
     {
       "slug": "mk-282-puu-xxiii-2025",
@@ -32204,9 +32204,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13649_1768796654.pdf",
       "versi": 1,
       "berkas": "mk-60-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 351038,
+      "ukuran": 351030,
       "ukuran_asli": 1340571,
-      "sha256": "8d3a8a7c2a21ef8fbfd71ede99c02fb3f575cf22134dc5ddb6ff272d6cadf9da"
+      "sha256": "569a57eeb753377891ff8603413360cff527fd35cdd93af37a4399f0e88afab9"
     },
     {
       "slug": "mk-71-puu-xxiii-2025",
@@ -32294,9 +32294,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_12530_1745894606.pdf",
       "versi": 1,
       "berkas": "mk-105-puu-xxii-2024-v1.json.gz",
-      "ukuran": 242828,
+      "ukuran": 242825,
       "ukuran_asli": 946829,
-      "sha256": "a6c642e814f6a86fe92e48a736c8e6d016d2c7f54b43f64a1e97f8e9a40112cb"
+      "sha256": "0706e062f6d4191f5fc276df952b7c3f9baa3f7beb3c502b919ac093db953819"
     },
     {
       "slug": "mk-105-puu-xxiii-2025",
@@ -32384,9 +32384,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13743_1769743020.pdf",
       "versi": 1,
       "berkas": "mk-111-puu-xxii-2024-v1.json.gz",
-      "ukuran": 272331,
-      "ukuran_asli": 1068995,
-      "sha256": "3dd2be2f7196a8695ce6d707755f6a81636daabddb6ceb39c8ab951ef5ad2e29"
+      "ukuran": 272323,
+      "ukuran_asli": 1068989,
+      "sha256": "4373ab0fe2afd0a9557ce4c5636fddc9cc610e69082a924e741802efc017b941"
     },
     {
       "slug": "mk-115-puu-xxii-2024",
@@ -32402,9 +32402,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_12531_1745895641.pdf",
       "versi": 1,
       "berkas": "mk-115-puu-xxii-2024-v1.json.gz",
-      "ukuran": 147392,
+      "ukuran": 147389,
       "ukuran_asli": 619564,
-      "sha256": "488c916c416d4c3450282b2abf7e98ce103d1ec296b13e43aa9af8baa08ce556"
+      "sha256": "e6dcdf0a463716b4575b12f6aab6426584d5f10b788cdbc8c253cfdd52be4e14"
     },
     {
       "slug": "mk-121-puu-xxii-2024",
@@ -32420,9 +32420,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13295_1760600232.pdf",
       "versi": 1,
       "berkas": "mk-121-puu-xxii-2024-v1.json.gz",
-      "ukuran": 162373,
-      "ukuran_asli": 596224,
-      "sha256": "4c43fd69ede5b109ddf236d663dd864427f48de215a9f63eb1183ecc4f132d86"
+      "ukuran": 162363,
+      "ukuran_asli": 596216,
+      "sha256": "46058c657bc477ae88f7a2d3ed8b20d4f70f74b1de2562918099c31c51b4f99b"
     },
     {
       "slug": "mk-125-puu-xxii-2024",
@@ -32672,9 +32672,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_12970_1753859809.pdf",
       "versi": 1,
       "berkas": "mk-151-puu-xxii-2024-v1.json.gz",
-      "ukuran": 74671,
+      "ukuran": 74662,
       "ukuran_asli": 328966,
-      "sha256": "cb81111e96ae67781f721dfb6daef8951da26d41104c7fefa75288877b8ae604"
+      "sha256": "320c3299ed8460f2c85b856b02978a12e1e794f62571bd913a07bb71932bc702"
     },
     {
       "slug": "mk-152-puu-xxii-2024",
@@ -32690,9 +32690,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13037_1755155750.pdf",
       "versi": 1,
       "berkas": "mk-152-puu-xxii-2024-v1.json.gz",
-      "ukuran": 150246,
+      "ukuran": 150245,
       "ukuran_asli": 617552,
-      "sha256": "b20f1d05ac05f4f49070bb3fe06616e4d8c036fc58ac32d54844c931cc500d53"
+      "sha256": "c0fb1d9e5bfd361fc6affc8e84c7ce05bd34662d3d622fd7592edad2e4e63671"
     },
     {
       "slug": "mk-154-puu-xxii-2024",
@@ -32762,9 +32762,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13345_1761797859.pdf",
       "versi": 1,
       "berkas": "mk-169-puu-xxii-2024-v1.json.gz",
-      "ukuran": 121113,
+      "ukuran": 121112,
       "ukuran_asli": 471846,
-      "sha256": "96f3726a3c5b505a872c1dfcd8f401bc99f8b665f9a47738d9136977537753d6"
+      "sha256": "63093daf8a5fdade0f3a7b281ccbd65af4842481f597bc3cb416e69d960e866e"
     },
     {
       "slug": "mk-176-puu-xxii-2024",
@@ -32816,9 +32816,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13294_1760600866.pdf",
       "versi": 1,
       "berkas": "mk-181-puu-xxii-2024-v1.json.gz",
-      "ukuran": 98968,
+      "ukuran": 98952,
       "ukuran_asli": 454877,
-      "sha256": "9d369733d887480d581fc5176070d64f100481cf85629d7de6d5d9299264f7ea"
+      "sha256": "a847d92b78424fe16bab3358be113e731d93f2fcf147b3a87f798a4ea1f897cc"
     },
     {
       "slug": "mk-182-puu-xxii-2024",
@@ -32852,9 +32852,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_12971_1753861608.pdf",
       "versi": 1,
       "berkas": "mk-183-puu-xxii-2024-v1.json.gz",
-      "ukuran": 177094,
+      "ukuran": 177089,
       "ukuran_asli": 817455,
-      "sha256": "be8e26982daead757cedc1864769061c5fbeadca18871f7184886af043f31181"
+      "sha256": "79828843b569b1760c34631a75028cb707b20ca8cee378744a963994a1656373"
     },
     {
       "slug": "mk-184-puu-xxiii-2025",
@@ -32870,9 +32870,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14642_1784189307.pdf",
       "versi": 1,
       "berkas": "mk-184-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 244772,
+      "ukuran": 244753,
       "ukuran_asli": 913315,
-      "sha256": "9cf8733a66c2ff44fcd14c9bb57a8ab383347157fa18a36784b57589753c0de7"
+      "sha256": "1f8c6425347016bf3443f94b8edfd3b101d391f6967372223b0b13bc90a7c0d6"
     },
     {
       "slug": "mk-185-puu-xxii-2024",
@@ -32906,9 +32906,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_11372_1735890864.pdf",
       "versi": 1,
       "berkas": "mk-19-puu-xxii-2024-v1.json.gz",
-      "ukuran": 223087,
-      "ukuran_asli": 877704,
-      "sha256": "dd1b6abda0e2f8694b0c9f908e8cbf107d97302dfcb3ad55ca175e3445c21f28"
+      "ukuran": 223032,
+      "ukuran_asli": 877576,
+      "sha256": "c8b3f595e41817029601fd7098a44e2333ebf3e2015c5d03e628ea30a05ca41d"
     },
     {
       "slug": "mk-21-puu-xxii-2024",
@@ -33050,9 +33050,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9705_1710923346.pdf",
       "versi": 1,
       "berkas": "mk-27-puu-xxii-2024-v1.json.gz",
-      "ukuran": 49815,
+      "ukuran": 49808,
       "ukuran_asli": 231139,
-      "sha256": "685cafec3e555e13bc4eed63044e3cb882ed27319230833a665300ab837b9713"
+      "sha256": "3238e3fd749306d62aeacf9f06e5f4f0b6c43da41613308a6a50b5f180087411"
     },
     {
       "slug": "mk-284-puu-xxiv-2026",
@@ -33194,9 +33194,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13541_1765959924.pdf",
       "versi": 1,
       "berkas": "mk-37-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 208681,
+      "ukuran": 208680,
       "ukuran_asli": 771445,
-      "sha256": "41bb586d2c3a5dae739db43f8c858d47469898754bc94c1a1c105082b928860c"
+      "sha256": "8369a216d0df6ca833605278652e51094e45ef66212f1c95325f2354607c5716"
     },
     {
       "slug": "mk-42-puu-xxiii-2025",
@@ -33230,9 +33230,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_11369_1735879055.pdf",
       "versi": 1,
       "berkas": "mk-49-puu-xxii-2024-v1.json.gz",
-      "ukuran": 84273,
+      "ukuran": 84269,
       "ukuran_asli": 357332,
-      "sha256": "64e5a75dab893dfa7df65978111ff91786a4167bf15b8b2c552287e590592474"
+      "sha256": "b85735708a6404fc36810e04e2c1ed6cbcd3ac6b9ba200f767a63da2f54f7221"
     },
     {
       "slug": "mk-52-puu-xxii-2024",
@@ -33266,9 +33266,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14746_1785400080.pdf",
       "versi": 1,
       "berkas": "mk-52-puu-xxiv-2026-v1.json.gz",
-      "ukuran": 268347,
-      "ukuran_asli": 995580,
-      "sha256": "c6e69755a1a618e071a29132ee98f007b5584daab4d29659984e749815bced3d"
+      "ukuran": 268277,
+      "ukuran_asli": 995550,
+      "sha256": "38ee4e9bf667e0b7b25d7bcedf1a4ff231b5874e75946d661292a8439f317f17"
     },
     {
       "slug": "mk-53-puu-xxiii-2025",
@@ -33302,9 +33302,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13096_1756366763.pdf",
       "versi": 1,
       "berkas": "mk-54-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 144664,
+      "ukuran": 144651,
       "ukuran_asli": 579354,
-      "sha256": "4fb9a3cdaf54fddf253a2d46c9eaebca5899efefa05c67979850191aa09ff4e4"
+      "sha256": "6d5041a2760f077f3ebc59ae8f42dc6d75b0aaaa7eaaf3bdb066bbc0dbb8c2dc"
     },
     {
       "slug": "mk-55-puu-xxiv-2026",
@@ -33320,9 +33320,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_14747_1785400186.pdf",
       "versi": 1,
       "berkas": "mk-55-puu-xxiv-2026-v1.json.gz",
-      "ukuran": 318546,
-      "ukuran_asli": 1164732,
-      "sha256": "2b053694842388cac03afae1c4ba7cfb9f18c590f6765a6c3bd193c45b15a14f"
+      "ukuran": 318512,
+      "ukuran_asli": 1164714,
+      "sha256": "3b4738891d298b779c58cd3196c91241c18c52b2598709265dd2c4b35fc2421c"
     },
     {
       "slug": "mk-6-puu-xxii-2024",
@@ -33446,9 +33446,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_10991_1724140653.pdf",
       "versi": 1,
       "berkas": "mk-69-puu-xxii-2024-v1.json.gz",
-      "ukuran": 29155,
+      "ukuran": 29154,
       "ukuran_asli": 110421,
-      "sha256": "07a08cad6ad112c10c73a5084d0ab255c6e0634241e85ba74d4757d77df141ce"
+      "sha256": "d86180efb871c14e05ce4f277aaa8ef5c4b8cbdd6b56d30a6746bfd8d6a82a8e"
     },
     {
       "slug": "mk-81-puu-xxiii-2025",
@@ -33464,9 +33464,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13171_1758096908.pdf",
       "versi": 1,
       "berkas": "mk-81-puu-xxiii-2025-v1.json.gz",
-      "ukuran": 291807,
+      "ukuran": 291796,
       "ukuran_asli": 1138709,
-      "sha256": "ef7ca313fc74af86bf92300e75732207680bf592e46911aff2f97b967dc9f08b"
+      "sha256": "c9f18fac17d748d470f13533dedf6b85ce69a862b91f22b16db24240144a3175"
     },
     {
       "slug": "mk-83-puu-xxii-2024",
@@ -33518,9 +33518,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_11382_1735895792.pdf",
       "versi": 1,
       "berkas": "mk-85-puu-xxii-2024-v1.json.gz",
-      "ukuran": 239478,
+      "ukuran": 239474,
       "ukuran_asli": 933266,
-      "sha256": "b36e0c2a7d8d13a1490022a715b08f155f74423bd28fdc05dd3084611d2fae01"
+      "sha256": "06ff37bffa03d7fa7b33af0cdc1f0132b1e13f1510080206ce2a98d792b4ba51"
     },
     {
       "slug": "mk-85-puu-xxiv-2026",
@@ -33572,9 +33572,9 @@
       "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_13219_1759133131.pdf",
       "versi": 1,
       "berkas": "mk-96-puu-xxii-2024-v1.json.gz",
-      "ukuran": 159980,
+      "ukuran": 159971,
       "ukuran_asli": 629252,
-      "sha256": "335ade1599f74fea63ba1fcc7f7ee8673dba25549c233a2be471c50851ca8d7c"
+      "sha256": "e1dfc222d33871969fb580e85b8f48cdb2a22014cd22d3234cd66ab9c363f9e1"
     },
     {
       "slug": "mk-112-puu-xxiii-2025",
