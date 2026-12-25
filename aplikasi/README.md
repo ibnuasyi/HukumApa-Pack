@@ -1,7 +1,7 @@
 # HukumApa desktop
 
 Aplikasi Tauri 2: `ui/` (tampilan, tanpa framework), `src-tauri/` (Rust, SQLite FTS5), `alat/` (pembuat paket).
-Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, AGAM, dan Novalino. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
+Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
 
 - Buat paket: `python3 alat/buat_paket.py <folder prototipe>/data src-tauri/paket [--sebelum katalog-lama.json] [--satu-berkas semua.hukumapa]`. Paket tidak ikut disimpan di folder ini. Di klon HukumApa-Pack, cukup salin yang sudah terbit sebelum membangun: `mkdir -p src-tauri/paket && cp ../paket/* src-tauri/paket/`. Peraturan baru harus dimasukkan ke daftar `PAKET`.
 - Tes: `cargo test` di `src-tauri`.

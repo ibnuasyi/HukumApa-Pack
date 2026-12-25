@@ -24,7 +24,7 @@ cat > "$app/Info.plist" <<P
 <key>CFBundleDevelopmentRegion</key><string>id</string>
 <key>LSMinimumSystemVersion</key><string>11.0</string>
 <key>LSApplicationCategoryType</key><string>public.app-category.reference</string>
-<key>NSHumanReadableCopyright</key><string>© 2026 KP-Alternatif, AKL Aby, AGAM, dan Novalino</string>
+<key>NSHumanReadableCopyright</key><string>© 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
 P

@@ -97,7 +97,11 @@
           <div class="rb-view" role="group" aria-label="Jenis tampilan">
             <button type="button" data-v="galeri" title="Tampilan galeri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><span>Galeri</span></button>
             <button type="button" data-v="daftar" title="Tampilan daftar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2"/><circle cx="3.5" cy="12" r="1.2"/><circle cx="3.5" cy="18" r="1.2"/></svg><span>Daftar</span></button>
+            <button type="button" data-v="uu" title="Kelompokkan menurut UU yang diuji"><span>Per UU</span></button>
           </div>
+          <label class="rb-sel mk-th-wrap">Tahun
+            <select class="mk-tahun"><option value="">Semua</option></select>
+          </label>
         </div>
       </div>
     </div>
@@ -134,7 +138,7 @@
   </section>
 </div>
 
-<footer class="hak" id="hak" hidden>© 2026 KP-Alternatif, AKL Aby, AGAM, dan Novalino. <a href="#setelan">Kredit</a></footer>
+<footer class="hak" id="hak" hidden>© 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino. <a href="#setelan">Kredit</a></footer>
 
 <div id="mk" class="home" hidden></div>
 
@@ -146,7 +150,15 @@
       <input type="search" id="hq" placeholder="Cari di semua pasal, misalnya: pencurian, atau pasal 28E" autocomplete="off" aria-label="Cari di semua pasal">
       <button type="submit">Cari</button>
     </form>
-    <label class="hanya"><input type="checkbox" id="hBerlaku"> Hanya yang masih berlaku</label>
+    <div class="h-filter">
+      <label class="hanya"><input type="checkbox" id="hBerlaku"> Hanya yang masih berlaku</label>
+      <label class="h-sel">Jenis
+        <select id="hJenis"><option value="">Semua</option><option value="UUD">UUD</option><option value="UU">UU</option><option value="Perppu">Perppu</option><option value="PP">PP</option><option value="Perpres">Perpres</option></select>
+      </label>
+      <label class="h-sel">Tahun
+        <input type="number" id="hTahun" min="1945" max="2100" placeholder="Semua" aria-label="Saring tahun peraturan">
+      </label>
+    </div>
     <p class="lain"><a href="#catatan">Catatan dan sorotanku</a><a href="#kontribusi">Minta peraturan atau ikut berkontribusi</a></p>
   </section>
   <section class="h-results" id="hResults" hidden></section>
@@ -211,10 +223,11 @@
     <div class="pk-atas st-apl"><span>HukumApa versi <span id="versiApl"></span></span><button class="tb" id="aplPeriksa" type="button">Periksa versi baru</button></div>
     <div class="pk-atas st-apl"><span>Riwayat baca dipakai untuk urutan “Sedang hangat dibaca” dan “Paling sering dibaca”. Riwayat ini hanya ada di komputer ini.</span><button class="tb" id="stRiwayat" type="button">Hapus riwayat baca</button></div>
     <div class="pk-atas st-apl"><span>Catatan dan sorotan yang kamu buat di pasal. Hanya ada di komputer ini.</span><a class="tb" href="#catatan">Buka catatan</a></div>
+    <div class="pk-atas st-apl"><span>Sambungkan perpustakaan lokal ini ke aplikasi AI (Claude Desktop, Cursor, Antigravity) lewat MCP (baca-saja, tanpa internet).</span><button class="tb" id="stMcp" type="button">Salin konfigurasi MCP</button></div>
     <div class="pk-atas st-apl"><span>Ada peraturan yang belum ada, atau ingin membantu?</span><a class="tb" href="#kontribusi">Minta atau berkontribusi</a></div>
     <div class="st-kredit" id="kredit">
       <h3>Kredit dan hak cipta</h3>
-      <p><b>© 2026 KP-Alternatif, AKL Aby, AGAM, dan Novalino</b></p>
+      <p><b>© 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino</b></p>
       <p>Hak cipta ini untuk aplikasi HukumApa: program, rancangan tampilan, dan ringkasan yang kami tulis. Naskah peraturan dan putusan adalah dokumen resmi negara dan bukan milik HukumApa.</p>
       <p>HukumApa open source: kode programnya berlisensi GPL-3.0 dan bisa dilihat, dipakai, dan diubah siapa saja. <a href="https://github.com/bulabul14/HukumApa-Pack/tree/main/aplikasi">Lihat kodenya di GitHub</a>.</p>
       <p>Naskah bersumber dari JDIH BPK, JDIH Kementerian Sekretariat Negara, dan Mahkamah Konstitusi. Huruf: Newsreader, DM Sans, dan Noto Serif, berlisensi SIL Open Font License.</p>
@@ -251,6 +264,7 @@
     <h2>Catatan dan sorotan</h2>
     <p class="band-sub">Hanya tersimpan di komputer ini dan tidak dikirim ke mana pun. Untuk menambah, buka sebuah pasal, lalu tekan Catatan, atau blok kalimatnya dan tekan Sorot.</p>
     <div class="pk-atas" id="ctAtas"><button class="ai-go" id="ctEkspor" type="button">Ekspor ke berkas teks</button><button class="tb" id="ctHapus" type="button">Hapus semua</button></div>
+    <div class="rb-chips ct-labels" id="ctLabels" role="group" aria-label="Saring label catatan" hidden></div>
     <div id="ctIsi"></div>
   </section>
 </div>
@@ -326,6 +340,7 @@
 </main>
 
 <div id="sorotBar" class="sorot-bar" hidden role="toolbar" aria-label="Sorotan"><button type="button" id="sorotBtn">Sorot</button></div>
+<div id="xrefPop" class="xref-pop" hidden role="dialog" aria-label="Pratinjau rujukan pasal"></div>
 <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
 </div>
 

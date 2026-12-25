@@ -429,3 +429,44 @@ details.asli p{margin:6px 0;font-family:var(--serif)}
   .rb-opts{width:100%;justify-content:space-between}
 }
 /* /baca-daftar */
+
+/* Saringan pencarian lintas pasal */
+.h-filter{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px;margin-top:10px;font:13.5px var(--sans);color:var(--muted)}
+.h-filter .hanya{margin:0}
+.h-sel{display:inline-flex;align-items:center;gap:6px}
+.h-sel select,.h-sel input{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:4px 8px;font:13.5px var(--sans);min-height:32px}
+.h-sel input[type=number]{width:84px}
+
+/* Tautan silang halus + pratinjau melayang */
+a.xref{color:inherit;text-decoration:underline dotted color-mix(in srgb,var(--accent) 55%,transparent);text-underline-offset:3px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+a.xref:hover{text-decoration:underline solid var(--accent);color:var(--accent)}
+.xref-pop{position:fixed;z-index:60;max-width:420px;max-height:280px;overflow-y:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 15px;box-shadow:0 10px 30px rgba(0,0,0,.16);font:14px/1.55 var(--serif)}
+.xref-pop .xp-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font:600 12.5px/1.3 var(--sans);color:var(--accent);margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.xref-pop .xp-h a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.xref-pop .xp-h a:hover{text-decoration:underline}
+.xref-pop p{margin:0;color:var(--ink)}
+
+/* Tombol bandingkan kata (diff opsional) */
+.ver-diff{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:3px 10px;font:500 12px var(--sans);margin-left:4px;white-space:nowrap}
+.ver-diff:hover{border-color:var(--accent);color:var(--ink)}
+.ver-diff[aria-pressed=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent);font-weight:600}
+del.df-del{background:var(--st-cabut-bg);color:var(--st-cabut);text-decoration:line-through;padding:0 2px;border-radius:3px}
+ins.df-ins{background:var(--st-ok-bg);color:var(--st-ok);text-decoration:none;padding:0 2px;border-radius:3px}
+
+/* Label catatan riset lokal */
+.ct-labels{margin:12px 0 4px}
+.ct-lbl{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:var(--accent-bg);border:1px solid var(--accent-line);color:var(--accent);font:500 12px var(--sans);vertical-align:middle}
+.cttn .ct-lbl{margin-left:6px}
+
+/* Tampilan Putusan MK per UU terdampak */
+.mk-uu-g{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin-bottom:12px}
+.mk-uu-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.mk-uu-h b{font:700 15.5px/1.3 var(--sans);color:var(--head)}
+.mk-uu-h a{color:var(--accent);text-decoration:none}
+.mk-uu-h a:hover{text-decoration:underline}
+.mk-uu-h small{font:500 12.5px var(--sans);color:var(--muted)}
+.mk-uu-list{margin:0;padding-left:18px;font:14px/1.55 var(--sans)}
+.mk-uu-list li{margin:4px 0}
+.mk-uu-list li a{color:var(--ink);text-decoration:none;font-weight:600}
+.mk-uu-list li a:hover{color:var(--accent);text-decoration:underline}
+.mk-uu-list li span{color:var(--muted);margin-left:6px;font-size:12.5px}

@@ -125,10 +125,7 @@ fn rapikan(s: &str) -> String {
     for c in s.chars() {
         match c {
             '‟' => out.push('“'),
-            '→' | '➢' | '➔' => out.push('»'),
-            '●' | '○' | '❖' | '✔' => out.push('•'),
-            '≻' => out.push('>'),
-            '₹' => out.push_str("INR "),
+            '→' | '➢' => out.push('»'),
             '\u{37e}' => out.push(';'),
             '\u{a0}' | '\t' => out.push(' '),
             '√' => out.push_str("akar "),
@@ -1074,18 +1071,10 @@ mod uji {
             for b in &p.blok {
                 let sel: String = b.tabel.iter().flat_map(|t| &t.baris).flatten().map(|c| c.teks.as_str()).collect();
                 for c in rapikan(&format!("{}{}{sel}", b.label, b.teks)).chars().filter(|c| !c.is_whitespace()) {
-                    // Beberapa kutipan aksara Korea, CJK, dan Arab di putusan MK belum ada di fon: di PDF tampil sebagai kotak.
-                    let aksara_asing = e.slug.starts_with("mk-")
-                        && matches!(
-                            c,
-                            '\u{ac00}'..='\u{d7a3}'
-                                | '\u{4e00}'..='\u{9fff}'
-                                | '\u{0600}'..='\u{06ff}'
-                                | '\u{fb50}'..='\u{fdff}'
-                                | '\u{fe70}'..='\u{feff}'
-                        );
+                    // Beberapa kata Korea di kutipan putusan belum ada di fon: di PDF tampil sebagai kotak.
+                    let korea = e.slug.starts_with("mk-") && matches!(c, '\u{ac00}'..='\u{d7a3}');
                     let h = &huruf[b.gaya.huruf];
-                    assert!(aksara_asing || h.muka.glyph_index(c).is_some() || h.perlu_cadangan(c), "{}: {c:?} tidak ada di fon", e.slug);
+                    assert!(korea || h.muka.glyph_index(c).is_some() || h.perlu_cadangan(c), "{}: {c:?} tidak ada di fon", e.slug);
                 }
             }
             let (b, n) = pdf(&d, &pilihan(None)).unwrap();

@@ -28,7 +28,7 @@ pub struct Temuan {
 #[derive(Serialize)]
 pub struct HasilCari {
     pub jumlah: i64,
-    temuan: Vec<Temuan>,
+    pub temuan: Vec<Temuan>,
 }
 
 /// Pencarian lintas pasal hanya untuk peraturan; putusan dicari di dalam pembacanya.
@@ -257,11 +257,45 @@ impl Perpus {
     /// Cari di semua pasal yang terpasang. Tanda [[ dan ]] di kutipan mengapit kata yang cocok.
     /// `berlaku`: lewati peraturan dan pasal yang tidak berlaku lagi.
     pub fn cari(&self, teks: &str, batas: u32, berlaku: bool) -> Hasil<HasilCari> {
-        let saring = if berlaku {
+        self.cari_saring(teks, batas, berlaku, None, None)
+    }
+
+    /// Pencarian lintas pasal dengan saringan tambahan `jenis` ("UUD", "UU", "Perppu", "PP", "Perpres", atau nama lengkap)
+    /// dan `tahun` (tahun pengundangan).
+    pub fn cari_saring(
+        &self,
+        teks: &str,
+        batas: u32,
+        berlaku: bool,
+        jenis: Option<&str>,
+        tahun: Option<i64>,
+    ) -> Hasil<HasilCari> {
+        let mut saring = if berlaku {
             format!("AND NOT {MATI} AND NOT {PENGUBAH} AND p.status NOT IN ('dihapus','dicabut') AND p.mk <> 'batal'")
         } else {
             String::new()
         };
+        if let Some(j) = jenis.map(str::trim).filter(|s| !s.is_empty() && !s.eq_ignore_ascii_case("semua")) {
+            let klausa = match j {
+                "UUD" => "json_extract(u.info,'$.jenis') IN ('Undang-Undang Dasar','Perubahan UUD')".to_string(),
+                "UU" => "json_extract(u.info,'$.jenis') = 'Undang-Undang'".to_string(),
+                "Perppu" | "Perpu" => {
+                    "json_extract(u.info,'$.jenis') = 'Peraturan Pemerintah Pengganti Undang-Undang'".to_string()
+                }
+                "PP" => "json_extract(u.info,'$.jenis') = 'Peraturan Pemerintah'".to_string(),
+                "Perpres" => "json_extract(u.info,'$.jenis') = 'Peraturan Presiden'".to_string(),
+                lain => {
+                    let aman = lain.replace('\'', "''");
+                    format!("json_extract(u.info,'$.jenis') = '{aman}'")
+                }
+            };
+            saring.push_str(" AND ");
+            saring.push_str(&klausa);
+        }
+        if let Some(th) = tahun.filter(|&t| t > 1900 && t < 2200) {
+            saring.push_str(&format!(" AND CAST(json_extract(u.info,'$.tahun') AS INTEGER) = {th}"));
+        }
+
         let (nomor, sisa) = pisah_nomor(teks);
         let fts = kueri_fts(&sisa);
         if fts.is_empty() && nomor.is_none() {
@@ -300,7 +334,8 @@ impl Perpus {
                 .prepare(&format!(
                     "SELECT {kolom}, substr(c.teks,1,240) FROM pasal p JOIN peraturan u USING(slug)
                      JOIN pasal_cari c ON c.rowid=p.id WHERE {syarat}
-                     ORDER BY {MATI} OR {PENGUBAH}, CAST(json_extract(u.info,'$.tahun') AS INTEGER) DESC, p.id LIMIT ?3"
+                     ORDER BY {MATI} OR {PENGUBAH}, (p.status IN ('dihapus','dicabut') OR p.mk = 'batal'),
+                       CAST(json_extract(u.info,'$.tahun') AS INTEGER) DESC, p.id LIMIT ?3"
                 ))
                 .map_err(e)?;
             let temuan = q
@@ -326,7 +361,10 @@ impl Perpus {
             .prepare(&format!(
                 "SELECT {kolom}, snippet(pasal_cari,-1,'[[',']]','…',32)
                  FROM pasal_cari JOIN pasal p ON p.id=pasal_cari.rowid JOIN peraturan u USING(slug)
-                 WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN} {saring} ORDER BY bm25(pasal_cari,4.0,6.0,1.0) * (CASE WHEN {PENGUBAH} OR {MATI} THEN 0.5 ELSE 1 END) LIMIT ?"
+                 WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN} {saring}
+                 ORDER BY bm25(pasal_cari,4.0,6.0,1.0)
+                   * (CASE WHEN {PENGUBAH} OR {MATI} THEN 0.45 WHEN p.status IN ('dihapus','dicabut') OR p.mk = 'batal' THEN 0.65 ELSE 1.0 END)
+                 LIMIT ?"
             ))
             .map_err(e)?;
         let temuan = q
@@ -663,6 +701,23 @@ mod uji {
         assert!(s.berkas(&rusak).is_err());
         assert!(p.pasang(e, b"{\"slug\":\"uu-27-2022\",\"isi\":[]}").is_err());
         assert!(p.baca(&e.slug).is_ok());
+    }
+
+    #[test]
+    fn cari_dengan_saringan_jenis_dan_tahun() {
+        let (s, k, mut p) = siap();
+        for slug in ["uud-1945", "kuhp", "uu-27-2022", "perpres-116-2026"] {
+            let e = k.cari(slug).unwrap();
+            p.pasang(e, &s.berkas(e).unwrap()).unwrap();
+        }
+        let h_uu = p.cari_saring("negara", 50, false, Some("UU"), None).unwrap();
+        assert!(h_uu.jumlah > 0);
+        assert!(h_uu.temuan.iter().all(|t| t.slug != "uud-1945" && t.slug != "perpres-116-2026"));
+        let h_th = p.cari_saring("data pribadi", 20, false, Some("UU"), Some(2022)).unwrap();
+        assert!(h_th.jumlah > 0);
+        assert!(h_th.temuan.iter().all(|t| t.slug == "uu-27-2022"));
+        let h_kosong = p.cari_saring("data pribadi", 20, false, Some("UU"), Some(2026)).unwrap();
+        assert_eq!(h_kosong.jumlah, 0);
     }
 
     #[test]

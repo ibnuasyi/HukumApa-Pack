@@ -2,6 +2,7 @@
 //! HukumApa: perpustakaan hukum Indonesia yang bekerja tanpa internet.
 mod cetak;
 mod katalog;
+mod mcp;
 mod pembaruan;
 mod perpus;
 
@@ -232,8 +233,39 @@ fn baca(a: State<Aplikasi>, slug: String) -> Hasil<tauri::ipc::Response> {
 }
 
 #[tauri::command(async)]
-fn cari(a: State<Aplikasi>, teks: String, batas: u32, berlaku: bool) -> Hasil<HasilCari> {
-    a.perpus().cari(&teks, batas.min(200), berlaku)
+fn cari(
+    a: State<Aplikasi>,
+    teks: String,
+    batas: u32,
+    berlaku: bool,
+    jenis: Option<String>,
+    tahun: Option<i64>,
+) -> Hasil<HasilCari> {
+    a.perpus().cari_saring(&teks, batas.min(200), berlaku, jenis.as_deref(), tahun)
+}
+
+#[derive(Serialize)]
+struct InfoMcp {
+    perintah: String,
+    konfigurasi: String,
+}
+
+/// Kembalikan jalur biner HukumApa dan contoh konfigurasi JSON MCP yang siap disalin.
+#[tauri::command]
+fn info_mcp() -> InfoMcp {
+    let perintah = std::env::current_exe()
+        .map(|p| p.display().to_string())
+        .unwrap_or_else(|_| "hukumapa".to_string());
+    let konfigurasi = serde_json::to_string_pretty(&serde_json::json!({
+        "mcpServers": {
+            "hukumapa": {
+                "command": perintah,
+                "args": ["--mcp"]
+            }
+        }
+    }))
+    .unwrap_or_default();
+    InfoMcp { perintah, konfigurasi }
 }
 
 /// Buka PDF resmi di peramban pengguna. Hanya alamat situs resmi yang diterima.
@@ -372,6 +404,19 @@ fn simpan_baru(folder: &std::path::Path, nama: &str, isi: &[u8]) -> std::io::Res
 }
 
 fn main() {
+    let args: Vec<String> = std::env::args().collect();
+    if args.iter().any(|a| a == "--mcp") {
+        let db_path = args
+            .windows(2)
+            .find(|w| w[0] == "--db")
+            .map(|w| PathBuf::from(&w[1]));
+        if let Err(err) = mcp::jalankan_stdio(db_path.as_deref()) {
+            eprintln!("HukumApa MCP gagal dijalankan: {err}");
+            std::process::exit(1);
+        }
+        return;
+    }
+
     tauri::Builder::default()
         .plugin(tauri_plugin_updater::Builder::new().build())
         .manage(pembaruan::Tersedia::default())
@@ -388,7 +433,7 @@ fn main() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            muat, segarkan, atur_sumber, unduh, batal_unduh, hapus, pasang_berkas, baca, cari, buka_resmi, perbesar, buat_pdf,
+            muat, segarkan, atur_sumber, unduh, batal_unduh, hapus, pasang_berkas, baca, cari, info_mcp, buka_resmi, perbesar, buat_pdf,
             buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
             pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])
