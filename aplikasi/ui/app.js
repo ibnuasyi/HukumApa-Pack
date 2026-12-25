@@ -1242,7 +1242,14 @@
   function renderRiwayat(x) {
     let h = '<div class="riwayat' + (x.efek ? mkCls(x.usang ? 'usang' : x.efek) : '') + '"><b>' + esc(x.efek ? MK[x.usang ? 'usang' : x.efek] : x.jenis) + '</b> ' + (x.efek ? 'lewat ' : 'oleh ') + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '');
     if (x.usang) h += '<p>Pasal ini diubah sesudah putusan itu. Bunyi sekarang bisa berbeda dari yang diuji MK.</p>';
-    if (x.efek) h += '<small>' + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
+    if (x.efek) {
+      const mNo = String(x.oleh || '').match(/\b\d+\/[A-Z0-9-]+\/\d{4}\b/);
+      const mkDok = mNo && PUTUSAN.find(r => r.nomor === mNo[0]);
+      const links = [];
+      if (mkDok) links.push('<a href="' + esc(link(mkDok.slug)) + '">Baca putusan di aplikasi</a>');
+      if (x.tautan) links.push('<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a>');
+      h += '<small>' + (links.length ? links.join(' · ') + ' ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
+    }
     return h + '</div>';
   }
   function renderPasal(p) {
