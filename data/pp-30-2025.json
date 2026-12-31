@@ -1,0 +1,4892 @@
+{
+ "id": "pp-30-2025",
+ "slug": "pp-30-2025",
+ "format": 1,
+ "jenis": "Peraturan Pemerintah",
+ "nomor": "30",
+ "tahun": 2025,
+ "judul": "Pencegahan Tindak Pidana Kekerasan Seksual serta Penanganan, Pelindungan, dan Pemulihan Korban Tindak Pidana Kekerasan Seksual",
+ "singkatan": "PP Pencegahan dan Penanganan TPKS",
+ "bpk_id": 338353,
+ "lembaran_negara": "Lembaran Negara Republik Indonesia Tahun 2025 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 7117",
+ "sumber": "Diolah dari salinan resmi PP Nomor 30 Tahun 2025 (PDF pindaian JDIH BPK) dengan pengenalan huruf otomatis (Tesseract OCR) yang dicocokkan dengan lapisan teks PDF dan gambar halaman. Teks wajib dicek ulang terhadap salinan resmi.",
+ "pdf_resmi": [
+  {
+   "judul": "PP Nomor 30 Tahun 2025",
+   "peran": "naskah",
+   "url": "https://peraturan.bpk.go.id/Details/338353"
+  }
+ ],
+ "status": {
+  "berlaku": true,
+  "catatan": "Berlaku sejak 18 Juni 2025.",
+  "perubahan": []
+ },
+ "konsideran": {
+  "pembuka": [
+   "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+   "PRESIDEN REPUBLIK INDONESIA,"
+  ],
+  "menimbang": [
+   "bahwa untuk melaksanakan ketentuan Pasal 46 ayat (2), Pasal 66 ayat (3), dan Pasal 80 Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual, perlu menetapkan Peraturan Pemerintah tentang Pencegahan Tindak Pidana Kekerasan Seksual serta Penanganan, Pelindungan, dan Pemulihan Korban Tindak Pidana Kekerasan Seksual;"
+  ],
+  "mengingat": [
+   "Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+   "Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 120, Tambahan Lembaran Negara Republik Indonesia Nomor 6792);"
+  ],
+  "persetujuan": [],
+  "memutuskan": "PERATURAN PEMERINTAH TENTANG PENCEGAHAN TINDAK PIDANA KEKERASAN SEKSUAL SERTA PENANGANAN, PELINDUNGAN, DAN PEMULIHAN KORBAN TINDAK PIDANA KEKERASAN SEKSUAL."
+ },
+ "isi": [
+  {
+   "jenis": "bab",
+   "nomor": "I",
+   "judul": "KETENTUAN UMUM",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "1",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "1",
+         "teks": "Tindak Pidana Kekerasan Seksual adalah segala perbuatan yang memenuhi unsur tindak pidana sebagaimana diatur dalam Undang-Undang mengenai Tindak Pidana Kekerasan Seksual dan perbuatan kekerasan seksual lainnya sebagaimana diatur dalam Undang-Undang sepanjang ditentukan dalam Undang: Undang mengenai Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "label": "2",
+         "teks": "Korban adalah orang yang mengalami penderitaan fisik, mental, kerugian ekonomi, dan/atau kerugian sosial yang diakibatkan Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "label": "3",
+         "teks": "Hak Korban adalah hak atas penanganan, pelindungan, dan pemulihan yang didapatkan, digunakan, dan dinikmati oleh Korban."
+        },
+        {
+         "label": "4",
+         "teks": "Saksi adalah orang yang dapat memberikan keterangan guna kepentingan penyidikan, penuntutan, dan peradilan tentang suatu perkara Tindak Pidana Kekerasan Seksual yang ia dengar sendiri, ia lihat sendiri, dan ia alami sendiri, termasuk pula orang yang dapat memberikan keterangan yang berhubungan dengan suatu perkara Tindak Pidana Kekerasan Seksual meskipun tidak ia dengar sendiri, tidak ia lihat sendiri, dan tidak ia alami sendiri sepanjang keterangan orang itu berhubungan dengan Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "label": "5",
+         "teks": "Keluarga adalah orang yang mempunyai hubungan darah dalam garis lurus ke atas atau ke bawah dan garis menyamping sampai derajat ketiga, orang yang mempunyai hubungan perkawinan, atau orang yang menjadi tanggungan Saksi dan/atau Korban."
+        },
+        {
+         "label": "6",
+         "teks": "Penyandang Disabilitas adalah setiap orang yang mengalami Keterbatasan fisik, intelektual, mental, dan/atau sensorik dalam jangka waktu lama yang dalam berinteraksi (dengan lingkungan dapat mengalami hambatan dan kesulitan untuk berpartisipasi secara penuh dan efektif dengan warga negara lainnya berdasarkan kesamaan hak."
+        },
+        {
+         "label": "7",
+         "teks": "Pencegahan adalah segala tindakan atau usaha yang dilakukan untuk menghilangkan berbagai faktor yang menyebabkan terjadinya Tindak Pidana Kekerasan Seksual dan keberulangan Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "label": "8",
+         "teks": "Pendamping adalah orang yang dipercaya dan memiliki kompetensi mendampingi Korban dalam mengakses hak atas penanganan, pelindungan, dan pemulihan."
+        },
+        {
+         "label": "9",
+         "teks": "Penanganan adalah tindakan yang dilakukan untuk memberikan layanan pengaduan, layanan kesehatan, rehabilitasi sosial, penegakan hukum, layanan hukum, pemulangan, dan reintegrasi sosial."
+        },
+        {
+         "label": "10",
+         "teks": "Pelindungan adalah segala upaya pemenuhan hak dan pemberian bantuan untuk memberikan rasa aman kepada Saksi dan/atau Korban yang wajib dilaksanakan oleh LPSK atau lembaga lainnya sesuai dengan ketentuan peraturan perundang-undangan;"
+        },
+        {
+         "label": "11",
+         "teks": "Pemulihan adalah segala upaya untuk mengembalikan kondisi fisik, mental, spiritual, dan sosial Korban."
+        },
+        {
+         "label": "12",
+         "teks": "Restitusi adalah pembayaran ganti kerugian yang dibebankan kepada pelaku atau pihak ketiga berdasarkan penetapan atau putusan pengadilan yang berkekuatan hukum tetap, atas kerugian materiel dan/atau imateriel yang diderita Korban atau ahli warisnya."
+        },
+        {
+         "label": "13",
+         "teks": "Rehabilitasi adalah upaya yang ditujukan terhadap Korban dan pelaku untuk memulihkan dari gangguan terhadap kondisi fisik, mental, dan sosial agar dapat melaksanakan perannya kembali secara wajar, baik sebagai individu, anggota Keluarga, maupun masyarakat."
+        },
+        {
+         "label": "14",
+         "teks": "Masyarakat adalah perseorangan, Keluarga, kelompok organisasi sosial, dan/atau organisasi kemasyarakatan, termasuk lembaga penyedia layanan berbasis masyarakat."
+        },
+        {
+         "label": "15",
+         "teks": "Lembaga Penyedia Layanan Berbasis Masyarakat adalah lembaga Masyarakat berbadan hukum yang memberikan pelayanan untuk Korban, Keluarga Korban, dan/atau Saksi Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "label": "16",
+         "teks": "Pelayanan Terpadu adalah penyelenggaraan layanan yang terintegrasi, multiaspek, lintas fungsi dan sektor bagi Korban, Keluarga Korban, dan/atau Saksi Tindak Pidana Kekerasan Seksual;"
+        },
+        {
+         "label": "17",
+         "teks": "Lembaga Perlindungan Saksi dan Korban yang selanjutnya disingkat LPSK adalah lembaga yang bertugas dan berwenang untuk memberikan Pelindungan dan hak-hak lain kepada Saksi dan/atau Korban sebagaimana diatur dalam Undang-Undang tentang Perlindungan Saksi dan Korban."
+        },
+        {
+         "label": "18",
+         "teks": "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+        },
+        {
+         "label": "19",
+         "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+        },
+        {
+         "label": "20",
+         "teks": "Pemerintah Daerah adalah kepala daerah sebagai unsur penyelenggara pemerintahan daerah yang memimpin pelaksanaan urusan pemerintahan yang menjadi kewenangan daerah otonom. 21, Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak yang selanjutnya disingkat UPTD PPA adalah unit pelaksana teknis operasional pada satuan kerja yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan perlindungan anak, yang berfungsi sebagai penyelenggara Pelayanan Terpadu bagi perempuan dan anak yang mengalami kekerasan, diskriminasi, dan masalah lainnya."
+        }
+       ],
+       "teks": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "II",
+   "judul": "PENCEGAHAN TINDAK PIDANA KEKERASAN SEKSUAL",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Kesatu",
+     "judul": "Umum",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "2",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “cepat\" adalah fase Pencegahan Tindak Pidana Kekerasan Seksual yang dilakukan secara terencana dengan target waktu dan sasaran yang tepat. Yang dimaksud dengan “terpadu” adalah Pencegahan Tindak Pidana Kekerasan Seksual yang dilakukan oleh Pemerintah Pusat dan Pemerintah Daerah melalui koordinasi dan pelibatan sektor. Yang dimaksud dengan “terintegrasi” adalah Pencegahan Tindak Pidana Kekerasan Seksual yang dilakukan dengan sinkronisasi dan/atau penggabungan terhadap program, kegiatan, strategi, dan/atau metode mengenai Pencegahan Tindak Pidana Kekerasan Seksual."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya wajib menyelenggarakan Pencegahan Tindak Pidana Kekerasan Seksual secara cepat, terpadu, dan terintegrasi."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "3",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual oleh Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2 dilakukan oleh kementerian/lembaga sesuai dengan tugas dan fungsinya."
+        },
+        {
+         "nomor": 2,
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud pada ayat (1) dilaksanakan di bawah koordinasi Menteri. SK Na 271790 A Ma"
+        },
+        {
+         "nomor": 3,
+         "teks": "Koordinasi penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual dilaksanakan sesuai “dengan ketentuan peraturan perundang-undangan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "4",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual oleh Pemerintah Daerah sebagaimana dimaksud dalam Pasal 2 meliputi Pemerintah Daerah provinsi dan Pemerintah Daerah kabupaten/kota dilaksanakan oleh satuan kerja perangkat daerah sesuai dengan fungsi dan kewenangan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "5",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual harus memenuhi aksesibilitas bagi anak, Penyandang Disabilitas, dan lanjut usia."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kedua",
+     "judul": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual yang Dilakukan Berdasarkan Bidang",
+     "isi": [
+      {
+       "jenis": "paragraf",
+       "nomor": "1",
+       "judul": "Umum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "6",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pendidikan;"
+            },
+            {
+             "label": "b",
+             "teks": "sarana dan prasarana publik;"
+            },
+            {
+             "label": "c",
+             "teks": "pemerintahan dan tata kelola kelembagaan;"
+            },
+            {
+             "label": "d",
+             "teks": "ekonomi dan ketenagakerjaan;"
+            },
+            {
+             "label": "e",
+             "teks": "kesejahteraan sosial;"
+            },
+            {
+             "label": "f",
+             "teks": "budaya;"
+            },
+            {
+             "label": "g",
+             "teks": "teknologi informatika;"
+            },
+            {
+             "label": "h",
+             "teks": "keagamaan; dan"
+            },
+            {
+             "label": "i",
+             "teks": "/ Keluarga."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dilakukan dalam bidang:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "2",
+       "judul": "Bidang Pendidikan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "7",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (l)"
+            }
+           ]
+          },
+          {
+           "label": "Huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “satuan pendidikan” adalah kelompok layanan pendidikan yang menyelenggarakan pendidikan pada jalur formal, nonformal, dan informal pada setiap jenjang dan jenis pendidikan."
+            }
+           ]
+          },
+          {
+           "label": "Huruf b",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf d",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf e",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “sarana dan prasarana” antara lain pemisahan toilet sesuai dengan jenis kelamin."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menyusun kebijakan Pencegahan Tindak Pidana Kekerasan Seksual di lingkungan satuan pendidikan;"
+            },
+            {
+             "label": "b",
+             "teks": "menguatkan pengetahuan, pemahaman, dan keterampilan pendidik, tenaga kependidikan, dan peserta didik mengenai materi Pencegahan Tindak Pidana Kekerasan Seksual;"
+            },
+            {
+             "label": "c",
+             "teks": "membentuk dan/atau memaksimalkan satuan tugas yang memiliki fungsi melaksanakan Pencegahan Tindak Pidana Kekerasan Seksual di satuan pendidikan;"
+            },
+            {
+             "label": "d",
+             "teks": "melakukan penelitian dan kajian mengenai Pencegahan Tindak Pidana Kekerasan Seksual; dan/atau"
+            },
+            {
+             "label": "e",
+             "teks": "/ menyediakan sarana dan prasarana dalam upaya Pencegahan Tindak Pidana Kekerasan Seksual."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang pendidikan sebagaimana dimaksud dalam Pasal & huruf a terdiri atas:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan;"
+            },
+            {
+             "label": "b",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang agama;"
+            },
+            {
+             "label": "c",
+             "teks": "lembaga yang menyelenggarakan penelitian, pengembangan, pengkajian, penerapan, serta invensi dan inovasi, penyelenggaraan ketenaganukliran, dan penyelenggaraan keantariksaan yang terintegrasi; dan/atau"
+            },
+            {
+             "label": "d",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang pendidikan dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "3",
+       "judul": "Bidang Sarana dan Prasarana Publik s",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "8",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf b",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf d",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “kegiatan peningkatan lain\" adalah kegiatan peningkatan sarana dan prasarana sesuai dengan standar operasional prosedur,"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "membangun fasilitas publik yang aman dari Tindak Pidana Kekerasan Seksual;"
+            },
+            {
+             "label": "b",
+             "teks": "meningkatkan standar pengamanan bagi perempuan dan anak di lingkungan dan fasilitas publik;"
+            },
+            {
+             "label": "c",
+             "teks": "membangun sistem keamanan terpadu di lingkungan permukiman dan fasilitas publik yang mencegah Tindak Pidana Kekerasan Seksual;"
+            },
+            {
+             "label": "d",
+             "teks": "menciptakan lingkungan, bangunan, dan fasilitas publik yang responsif gender;"
+            },
+            {
+             "label": "e",
+             "teks": "menyediakan informasi layanan pengaduan dan penjangkauan Korban di fasilitas publik; dan/atau"
+            },
+            {
+             "label": "f",
+             "teks": "menguatkan pengetahuan, pemahaman, dan keterampilan penyelenggara pelayanan publik mengenai materi Pencegahan Tindak Pidana Kekerasan Seksual,"
+            }
+           ],
+           "teks": "(ll Penyelenggaraan Pencegahan di bidang sarana dan prasarana publik sebagaimana dimaksud dalam Pasal & huruf b meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pengembangan dan peningkatan sistem teknologi informasi;"
+            },
+            {
+             "label": "b",
+             "teks": "penyediaan perlengkapan pendukung operasional;"
+            },
+            {
+             "label": "c",
+             "teks": "pengembangan dan penyelenggaraan sistem pengamanan internal; dan"
+            },
+            {
+             "label": "d",
+             "teks": "kegiatan peningkatan lain sesuai dengan kebutuhan."
+            }
+           ],
+           "teks": "Kementerian/lembaga dan Pemerintah Daerah dapat meningkatkan sarana dan prasarana publik sebagaimana dimaksud pada ayat (1) sesuai dengan kewenangannya masing-masing berupa:"
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum;"
+            },
+            {
+             "label": "b",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang perhubungan; dan"
+            },
+            {
+             "label": "c",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang sarana dan prasarana publik sebagaimana dimaksud pada ayat (1) dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Bidang Pemerintahan dan Tata Kelola Kelembagaan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "9",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “akselerasi penguatan tata kelola” antara lain upaya penerapan nilai dan budaya organisasi dalam mendukung Pencegahan Tindak Pidana Kekerasan Seksual di lingkungan instansi pemerintah."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “komitmen instansi pemerintah” antara lain upaya penyusunan kebijakan internal."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf c",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan \"peningkatan kapasitas dan Kompetensi” antara lain dengan pendidikan, pelatihan, bimbingan teknis, dan sosialisasi."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "akselerasi penguatan tata kelola di lingkungan instansi pemerintah;"
+            },
+            {
+             "label": "b",
+             "teks": "mendorong komitmen instansi pemerintah untuk mencegah terjadinya Tindak Pidana Kekerasan Seksual di lingkungannya; dan/atau"
+            },
+            {
+             "label": "c",
+             "teks": "peningkatan kapasitas dan kompetensi sumber daya manusia aparatur terhadap pemahaman Tindak Pidana Kekerasan Seksual."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang pemerintahan dan tata kelola kelembagaan sebagaimana dimaksud dalam Pasal 6 huruf c meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang aparatur negara,"
+            },
+            {
+             "label": "b",
+             "teks": "kementerian/lembaga sesuai dengan ketentuan peraturan perundang-undangan; dan"
+            },
+            {
+             "label": "c",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Penyelenggaraan Pencegahan di bidang pemerintahan dan tata kelola kelembagaan sebagaimana dimaksud pada ayat (1) dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "5",
+       "judul": "Bidang Ekonomi dan Ketenagakerjaan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "10",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “menetapkan kebijakan Pencegahan Tindak Pidana Kekerasan Seksual dalam bidang ekonomi dan ketenagakerjaan” antara lain kebijakan pada kementerian/ lembaga, korporasi atau perusahaan, serikat pekerja, serikat buruh, asosiasi pengusaha, dan/atau pihak lain terkait bidang ekonomi dan ketenagakerjaan."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf d",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf e",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “sarana dan prasarana dalam upaya Pencegahan Tindak Pidana Kekerasan Seksual di korporasi atau perusahaan” antara lain kamera pemantau, aplikasi pengaduan, serta sarana keamanan dan keselamatan kerja."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf f",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (8)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menetapkan kebijakan Pencegahan Tindak Pidana Kekerasan Seksual dalam bidang ekonomi dan ketenagakerjaan;"
+            },
+            {
+             "label": "b",
+             "teks": "mengintegrasikan pemahaman Tindak Pidana Kekerasan Seksual dalam kegiatan literasi ekonomi;"
+            },
+            {
+             "label": "c",
+             "teks": "memberikan edukasi Tindak Pidana Kekerasan Seksual;"
+            },
+            {
+             "label": "d",
+             "teks": "pembentukan satuan tugas di korporasi atau perusahaan;"
+            },
+            {
+             "label": "e",
+             "teks": "penyediaan sarana dan prasarana dalam upaya Pencegahan Tindak Pidana Kekerasan Seksual di korporasi atau perusahaan; dan/atau"
+            },
+            {
+             "label": "f",
+             "teks": "mengintegrasikan Pencegahan Tindak Pidana Kekerasan Seksual dalam pembinaan dan pengawasan ketenagakerjaan."
+            }
+           ],
+           "teks": "(ll Penyelenggaraan Pencegahan di bidang ekonomi dan ketenagakerjaan sebagaimana dimaksud dalam Pasal & huruf d meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak;"
+            },
+            {
+             "label": "b",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan; dan"
+            },
+            {
+             "label": "c",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang ekonomi dan ketenagakerjaan sebagaimana dimaksud pada ayat (1)j dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "6",
+       "judul": "Bidang Kesejahteraan Sosial",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "11",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat il)"
+            }
+           ]
+          },
+          {
+           "label": "Huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “pemerlu pelayanan kesejahteraan sosial\" adalah perseorangan, Keluarga, kelompok, dan/atau Masyarakat yang karena suatu hambatan, kesulitan, atau gangguan tidak dapat melaksanakan fungsi sosialnya, sehingga memerlukan pelayanan sosial untuk memenuhi kebutuhan hidupnya baik jasmani dan rohani maupun sosial secara memadai dan wajar. Yang dimaksud dengan “penyuluhan sosial” adalah suatu proses pengubahan perilaku yang dilakukan melalui penyebarluasan informasi, komunikasi, motivasi, dan edukasi oleh penyuluh sosial baik secara lisan, tulisan maupun peragaan kepada kelompok sasaran sehingga muncul pemahaman yang sama, pengetahuan, dan kemauan guna berpartisipasi secara aktif dalam penyelenggaraan kesejahteraan sosial."
+            }
+           ]
+          },
+          {
+           "label": "Huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf d",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “lembaga kesejahteraan sosial\" adalah organisasi sosial atau perkumpulan sosial yang melaksanakan penyelenggaraan kesejahteraan sosial yang dibentuk oleh Masyarakat, baik yang berbadan hukum maupun tidak berbadan hukum."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menyusun kebijakan Pencegahan Tindak Pidana Kekerasan Seksual di bidang kesejahteraan sosial;"
+            },
+            {
+             "label": "b",
+             "teks": "meningkatkan pengetahuan pemerlu pelayanan kesejahteraan sosial mengenai Tindak Pidana Kekerasan Seksual melalui penyuluhan sosial;"
+            },
+            {
+             "label": "c",
+             "teks": "meningkatkan pengetahuan, pemahaman, dan Keterampilan sumber daya manusia kesejahteraan sosial mengenai Tindak Pidana Kekerasan Seksual; dan"
+            },
+            {
+             "label": "d",
+             "teks": "menguatkan kapasitas unit pelaksana teknis di bidang sosial, panti sosial, dan lembaga kesejahteraan sosial untuk mencegah Tindak Pidana Kekerasan Seksual."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang kesejahteraan sosial sebagaimana dimaksud dalam Pasal & huruf e meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial; dan"
+            },
+            {
+             "label": "b",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang kesejahteraan sosial sebagaimana dimaksud pada ayat (1) dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "7",
+       "judul": "Bidang Budaya",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "12",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “sumber daya manusia kebudayaan” adalah orang yang bergiat, bekerja, dan/atau berkarya dalam bidang yang berkaitan dengan objek pemajuan kebudayaan. Yang dimaksud dengan “embaga kebudayaan” adalah organisasi yang bertujuan mengembangkan dan membina kebudayaan."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf d",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Huruf « Yang dimaksud dengan “materi muatan lainnya” antara lain seni performa, tari, komedi, stand up comedy, sirkus, atau opera."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf f",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menyusun kebijakan Pencegahan Tindak Pidana Kekerasan Seksual di bidang kebudayaan;"
+            },
+            {
+             "label": "b",
+             "teks": "/menyebarluaskan informasi terkait Tindak Pidana Kekerasan Seksual kepada sumber daya manusia kebudayaan dan lembaga kebudayaan;"
+            },
+            {
+             "label": "c",
+             "teks": "/ menyelenggarakan penguatan kapasitas dengan pengembangan pengetahuan, pemahaman, dan keterampilan mengenai Pencegahan Tindak Pidana Kekerasan Seksual bagi sumber daya manusia kebudayaan dan lembaga kebudayaan;"
+            },
+            {
+             "label": "d",
+             "teks": "mengintegrasikan materi Tindak Pidana Kekerasan Seksual dalam pembinaan terkait sumber daya manusia kebudayaan dan lembaga kebudayaan;"
+            },
+            {
+             "label": "e",
+             "teks": "mendorong sumber daya manusia kebudayaan dan lembaga kebudayaan untuk memasukkan konten terkait dengan Pencegahan Tindak Pidana Kekerasan Seksual dalam materi muatan film, musik, teater, prosa, dan materi muatan lainnya; dan"
+            },
+            {
+             "label": "f",
+             "teks": "mendorong setiap profesi di bidang kebudayaan untuk membangun standar dan prosedur dalam upaya Pencegahan Tindak Pidana Kekerasan Seksual."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang budaya sebagaimana dimaksud dalam Pasal 6 huruf f meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan; dan"
+            },
+            {
+             "label": "b",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang budaya sebagaimana dimaksud pada ayat (1) dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "8",
+       "judul": "Bidang Teknologi Informatika",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "13",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “media untuk mencegah Tindak Pidana Kekerasan Seksual adalah media cetak dan media elektronik."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “diseminasi informasi\" antara lain literasi digital terkait dengan upaya Pencegahan Tindak Pidana Kekerasan Seksual. Ayat is) Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menetapkan kebijakan di bidang teknologi informasi dan media untuk mencegah Tindak Pidana Kekerasan Seksual; dan"
+            },
+            {
+             "label": "b",
+             "teks": "melakukan diseminasi informasi dan edukasi publik tentang Pencegahan Tindak Pidana Kekerasan Seksual melalui media elektronik dan saluran komunikasi yang tersedia."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang teknologi informatika sebagaimana dimaksud dalam Pasal 6 huruf g meliputi:"
+          },
+          {
+           "nomor": 2,
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang teknologi informatika sebagaimana dimaksud pada ayat (1) dilakukan oleh: a kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi, dan b. Pemerintah Daerah,"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "9",
+       "judul": "Bidang Keagamaan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "14",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "Menyebarluaskan informasi tentang Pencegahan Tindak Pidana Kekerasan Seksual bagi lembaga keagamaan dan organisasi kemasyarakatan bidang Keagamaan;"
+            },
+            {
+             "label": "b",
+             "teks": "mengintegrasikan materi Pencegahan Tindak Pidana Kekerasan Seksual dalam pelatihan pranikah: dan Cc, (menyelenggarakan penguatan kapasitas dengan pengembangan pengetahuan, pemahaman, dan keterampilan bagi lembaga keagamaan dan Organisasi kemasyarakatan bidang keagamaan serta tokoh agama mengenai Pencegahan Tindak Pidana Kekerasan Seksual."
+            }
+           ],
+           "teks": "(ll Penyelenggaraan Pencegahan di bidang keagamaan sebagaimana dimaksud dalam Pasal & huruf h meliputi:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Upaya Pencegahan di bidang keagamaan sebagaimana dimaksud pada ayat (1) dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang agama."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "10",
+       "judul": "Bidang Keluarga",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "15",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "e",
+             "teks": "meningkatkan akses Keluarga rentan terhadap layanan pemberdayaan ekonomi untuk mencegah terjadinya Tindak Pidana Kekerasan Seksual; dan"
+            },
+            {
+             "label": "f",
+             "teks": "menyelenggarakan penguatan kapasitas tentang Pencegahan Tindak Pidana Kekerasan Seksual bagi Keluarga."
+            }
+           ],
+           "teks": "Penyelenggaraan Pencegahan di bidang Keluarga sebagaimana dimaksud dalam Pasal 6 huruf i meliputi: a menyebarluaskan informasi dan edukasi tentang Pencegahan Tindak Pidana Kekerasan Seksual kepada Keluarga, b. meningkatkan kualitas Keluarga untuk berperan aktif dalam Pencegahan Tindak Pidana Kekerasan Seksual, c. meningkatkan kualitas pengasuhan melalui pemahaman, kemampuan, dan perilaku orang tua/pengasuh tentang pengasuhan berkualitas dan Pencegahan Tindak Pidana Kekerasan Seksual di lingkungan Keluarga dan Keluarga pengganti, d. mengembangkan pengetahuan, pemahaman, dan keterampilan Keluarga dalam Pencegahan Tindak Pidana Kekerasan Seksual:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak,"
+            },
+            {
+             "label": "b",
+             "teks": "Kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial;"
+            },
+            {
+             "label": "c",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang kesehatan,"
+            },
+            {
+             "label": "d",
+             "teks": "lembaga pemerintah nonkementerian yang menyelenggarakan urusan pemerintahan di bidang pengendalian penduduk dan keluarga berencana; dan"
+            },
+            {
+             "label": "e",
+             "teks": "Pemerintah Daerah,"
+            }
+           ],
+           "penutup": "sesuai dengan urusan dan kewenangannya.",
+           "teks": "Upaya Pencegahan di bidang Keluarga sebagaimana dimaksud pada ayat (1) dilakukan oleh:"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Ketiga",
+     "judul": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual dalam Situasi Khusus",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "16",
+       "penjelasan": [
+        {
+         "label": "Ayat (1) huruf a",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (1) huruf b",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (1) huruf c",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (1) huruf d",
+         "isi": [
+          {
+           "teks": "Yang termasuk “situasi khusus lainnya” antara lain adalah karantina atau keadaan luar biasa."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (3)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "situasi konflik;"
+          },
+          {
+           "label": "b",
+           "teks": "bencana;"
+          },
+          {
+           "label": "c",
+           "teks": "letak geografis wilayah; dan"
+          },
+          {
+           "label": "d",
+           "teks": "situasi khusus lainnya."
+          }
+         ],
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud dalam Pasal 3 dan Pasal 4 dilakukan dengan memperhatikan situasi khusus yang meliputi:"
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "pengintegrasian materi Pencegahan Tindak Pidana Kekerasan Seksual dalam kebijakan dan program penanganan konflik, penanggulangan bencana, penguatan Pencegahan Tindak Pidana Kekerasan Seksual berbasis desa, serta kebijakan dan program dalam situasi khusus lainnya;"
+          },
+          {
+           "label": "b",
+           "teks": "pemetaan, pendataan, dan pengkajian kondisi dan wilayah terhadap kerentanan terjadinya Tindak Pidana Kekerasan Seksual;"
+          },
+          {
+           "label": "c",
+           "teks": "pelaksanaan Penanganan pada situasi konflik, penanganan pada saat bencana, penguatan Pencegahan Tindak Pidana Kekerasan Seksual berbasis desa, serta Penanganan pada situasi khusus lainnya berdasarkan pemetaan, pendataan, dan pengkajian sebagaimana dimaksud pada huruf b; dan"
+          },
+          {
+           "label": "d",
+           "teks": "pengupayaan pemenuhan kebutuhan dasar termasuk kebutuhan spesifik perempuan, kebutuhan khusus anak, Penyandang Disabilitas, dan lanjut usia untuk mencegah Tindak Pidana Kekerasan Seksual secara cepat, tepat, dan mudah diakses."
+          }
+         ],
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual berdasarkan situasi khusus sebagaimana dimaksud pada ayat (1) dilaksanakan melalui tahapan:"
+        },
+        {
+         "nomor": 3,
+         "teks": "Penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual berdasarkan situasi khusus sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Keempat",
+     "judul": "Pencegahan Tindak Pidana Kekerasan Seksual Berdasarkan Tempat",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "17",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Ayat (lj"
+          }
+         ]
+        },
+        {
+         "label": "Huruf a",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “panti sosial” termasuk panti Penyandang Disabilitas."
+          }
+         ]
+        },
+        {
+         "label": "Huruf b",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “satuan pendidikan” termasuk satuan pendidikan berbasis agama."
+          }
+         ]
+        },
+        {
+         "label": "Huruf c",
+         "isi": [
+          {
+           "teks": "Yang termasuk “tempat lain yang berpotensi terjadi Tindak Pidana Kekerasan Seksual antara lain rumah tahanan negara dan lembaga pemasyarakatan, tempat rekreasi dan hiburan, penginapan dan hotel, shelter, dan rumah detensi Imigrasi."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2) huruf a",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “menyiapkan sarana dan prasarana” antara lain pemisahan asrama, pemisahan toilet, kamera pengawas, dan penerangan sesuai dengan tujuan pengamanan dan Pencegahan Tindak Pidana Kekerasan Seksual."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2) huruf b",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “sistem pengaduan” antara lain menyiapkan aplikasi atau pembentukan satuan tugas pada satuan pendidikan atau panti sosial,"
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2) huruf c",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “media tertentu\" antara lain brosur, pamflet, maklumat, poster, media elektronik, dan short message service gateway."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2) huruf d",
+         "isi": [
+          {
+           "teks": "Cukup jelas. Avat (3) Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "panti sosial;"
+          },
+          {
+           "label": "b",
+           "teks": "satuan pendidikan; dan"
+          },
+          {
+           "label": "c",
+           "teks": "tempat lain yang berpotensi terjadi Tindak Pidana Kekerasan Seksual."
+          }
+         ],
+         "teks": "Pencegahan Tindak Pidana Kekerasan Seksual dilakukan pada:"
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "menyiapkan sarana dan prasarana sebagai upaya untuk menjamin keamanan dari Tindak Pidana Kekerasan Seksual;"
+          },
+          {
+           "label": "b",
+           "teks": "menyiapkan sistem pengaduan Tindak Pidana Kekerasan Seksual;"
+          },
+          {
+           "label": "c",
+           "teks": "penyebaran informasi melalui media tertentu terkait dengan Pencegahan Tindak Pidana Kekerasan Seksual; dan"
+          },
+          {
+           "label": "d",
+           "teks": "sosialisasi Pencegahan Tindak Pidana Kekerasan Seksual,"
+          }
+         ],
+         "teks": "Pencegahan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud pada ayat (1) paling sedikit dilakukan dengan:"
+        },
+        {
+         "nomor": 3,
+         "teks": "Pelaksanaan Pencegahan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud pada ayat (8) dilaksanakan oleh kementerian/lembaga dan Pemerintah Daerah sesuai dengan urusan dan kewenangannya. BAE III PEMENUHAN HAK KORBAN"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "III",
+   "judul": "PEMENUHAN HAK KORBAN",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Kesatu",
+     "judul": "Umum",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "18",
+       "penjelasan": [
+        {
+         "label": "Ayat (1)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (3)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (4)",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “reviktimisasi\" adalah kondisi dimana korban menjadi Korban kembali. Ayat (S) Cukup jelas. Ayat (bj Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "Penanganan;"
+          },
+          {
+           "label": "b",
+           "teks": "Pelindungan; dan"
+          },
+          {
+           "label": "c",
+           "teks": "Pemulihan."
+          }
+         ],
+         "teks": "Ill Pemenuhan Hak Korban meliputi:"
+        },
+        {
+         "nomor": 2,
+         "teks": "Pemenuhan Hak Korban sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pernerintah Pusat, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten/kota sesuai dengan kondisi dan kebutuhan Korban."
+        },
+        {
+         "nomor": 3,
+         "teks": "Pemenuhan Hak Korban sebagaimana dimaksud pada ayat (1) dilakukan sejak terjadinya Tindak Pidana Kekerasan Seksual."
+        },
+        {
+         "nomor": 4,
+         "teks": "Pemenuhan Hak Korban sebagaimana dimaksud pada ayat (2) dilakukan dengan memperhatikan penghormatan, Pelindungan, dan penegakan hak asasi manusia, martabat, dan privasi Korban, serta mencegah reviktimisasi terhadap Korban."
+        },
+        {
+         "nomor": 5,
+         "teks": "Dalam hal Korban merupakan anak, termasuk anak yang membutuhkan perlindungan khusus, korban berhak atas Penanganan, Pelindungan, dan Pemulihan sebagaimana dimaksud pada ayat (1) dengan memperhatikan kepentingan terbaik bagi anak sesuai dengan ketentuan peraturan perundang-undangan."
+        },
+        {
+         "nomor": 6,
+         "teks": "Dalam hal Korban merupakan Penyandang Disabilitas, selain berhak atas Penanganan, Pelindungan, dan Pemulihan sebagaimana dimaksud pada ayat (1)j juga berhak atas aksesibilitas dan akomodasi yang layak guna pemenuhan haknya sesuai dengan ketentuan peraturan perundang-undangan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "19",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Dalam hal Korban berada di luar negeri, pemenuhan Hak Korban sebagaimana dimaksud dalam Pasal 18 dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri berkoordinasi dengan kementerian/lembaga terkait serta otoritas setempat."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pemenuhan Hak Korban di luar negeri sebagaimana dimaksud pada ayat (1) harus memperhatikan hukum yang berlaku di negara setempat."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "20",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “unit pelaksana teknis di bidang sosial\" adalah unit pelaksana teknis yang berada di bawah kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemenuhan Hak Korban sebagaimana dimaksud dalam Pasal 18 dilaksanakan berdasarkan hasil asesmen oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, atau Kepolisian Negara Republik Indonesia sesuai dengan kewenangannya, Bagan Kedua Penanganan"
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "1",
+       "judul": "Umum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "21",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penanganan Korban dilakukan melalui pemenuhan Hak Korban atas Penanganan."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "hak atas informasi terhadap seluruh proses dan hasil Penanganan, Pelindungan, dan Pemulihan;"
+            },
+            {
+             "label": "b",
+             "teks": "hak mendapatkan dokumen hasil Penanganan;"
+            },
+            {
+             "label": "c",
+             "teks": "hak atas layanan hukum;"
+            },
+            {
+             "label": "d",
+             "teks": "hak atas penguatan psikologis;"
+            },
+            {
+             "label": "e",
+             "teks": "hak atas pelayanan kesehatan: fl /hak atas layanan dan fasilitas sesuai dengan kebutuhan khusus Korban, dan g€. hak atas penghapusan konten bermuatan seksual untuk kasus kekerasan seksual dengan media elektronik."
+            }
+           ],
+           "teks": "Hak Korban atas Penanganan sebagaimana dimaksud pada ayat (1) meliputi:"
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "22",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "layanan pengaduan;"
+            },
+            {
+             "label": "b",
+             "teks": "/layanan kesehatan;"
+            },
+            {
+             "label": "c",
+             "teks": "Rehabilitasi sosial;"
+            },
+            {
+             "label": "d",
+             "teks": "penegakan hukum;"
+            },
+            {
+             "label": "e",
+             "teks": "layanan hukum: , pemulangan, dan & /— reintegrasi sosial."
+            }
+           ],
+           "teks": "Dalam melaksanakan pemenuhan hak sebagaimana dimaksud dalam Pasal 21 ayat (1) kementerian/lembaga dan/atau Pemerintah Daerah memberikan:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Pelaksanaan tindakan layanan pengaduan sebagaimana dimaksud pada ayat (1) huruf a dilaksanakan dengan menerima laporan dari Korban, Keluarga Korban, Pendamping, dan/atau pihak yang melihat atau mendengar Tindak Pidana Kekerasan Seksual, serta informasi yang disampaikan oleh tenaga medis atau tenaga kesehatan jika menemukan dugaan adanya Tindak Pidana Kekerasan Seksual,"
+          },
+          {
+           "nomor": 3,
+           "teks": "Pelaksanaan tindakan sebagaimana dimaksud pada ayat (1) huruf b dan huruf e dilaksanakan sesuai dengan ketentuan Peraturan Pemerintah ini."
+          },
+          {
+           "nomor": 4,
+           "teks": "Pelaksanaan tindakan sebagaimana dimaksud pada ayat (1) huruf d dilaksanakan oleh aparat penegak hukum sesuai dengan kewenangan berdasarkan ketentuan peraturan perundang-undangan dengan memperhatikan kepentingan terbaik bagi Korban."
+          },
+          {
+           "nomor": 5,
+           "teks": "Pelaksanaan tindakan sebagaimana dimaksud pada ayat (1) huruf f dilaksanakan bagi Korban yang berada di dalam negeri dan di luar negeri secara terkoordinasi."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "2",
+       "judul": "Hak atas Informasi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "23",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Pemenuhan hak atas informasi terhadap seluruh proses dan hasil Penanganan, Pelindungan, dan Pemulihan sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf a dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak, UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Kepolisian Negara Republik Indonesia, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat sesuai dengan tugas, fungsi, dan kewenangannya."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "24",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemenuhan sebagaimana dimaksud dalam Pasal 23 dilaksanakan berdasarkan informasi yang disediakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak, kementerian/lembaga terkait, UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Kepolisian Negara Republik Indonesia, Kejaksaan Republik Indonesia, pengadilan, LPSK, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "informasi tentang Hak Korban;"
+            },
+            {
+             "label": "b",
+             "teks": "informasi terhadap seluruh proses dan hasil Penanganan, Pelindungan, dan Pemulihan;"
+            },
+            {
+             "label": "c",
+             "teks": "informasi mengenai hak dan fasilitas Pelindungan;"
+            },
+            {
+             "label": "d",
+             "teks": "informasi penyelenggaraan Pelindungan;"
+            },
+            {
+             "label": "e",
+             "teks": "informasi tentang Restitusi dan kompensasi;"
+            },
+            {
+             "label": "f",
+             "teks": "informasi tentang proses peradilan;"
+            },
+            {
+             "label": "g",
+             "teks": "informasi tentang layanan Pemulihan bagi Korban;"
+            },
+            {
+             "label": "h",
+             "teks": "informasi tentang aksesibilitas dan akomodasi yang layak bagi Korban Penyandang Disabilitas; dan/atau"
+            },
+            {
+             "label": "i",
+             "teks": "/ informasi terkait dengan hak atas informasi dalam hal narapidana telah selesai menjalani hukuman."
+            }
+           ],
+           "teks": "Informasi sebagaimana dimaksud pada ayat (1) terdiri atas:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan informasi sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "3",
+       "judul": "Hak Mendapatkan Dokumen Hasil Penanganan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "25",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll (Penyediaan dokumen hasil Penanganan sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf b dilakukan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Kepolisian Negara Republik Indonesia, Kejaksaan Republik Indonesia, pengadilan, LPSK, penyelenggara Pelayanan Terpadu di pusat, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "dokumen yang berisi informasi dalam rekam medis;"
+            },
+            {
+             "label": "b",
+             "teks": "dokumen resume hasil asesmen;"
+            },
+            {
+             "label": "c",
+             "teks": "dokumen salinan putusan;"
+            },
+            {
+             "label": "d",
+             "teks": "dokumen penilaian personal;"
+            },
+            {
+             "label": "e",
+             "teks": "dokumen Restitusi; dan/atau"
+            },
+            {
+             "label": "f",
+             "teks": "dokumen lain yang tidak bersifat rahasia."
+            }
+           ],
+           "teks": "Dokumen hasil Penanganan sebagaimana dimaksud pada ayat (1) berupa:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Dokumen sebagaimana dimaksud pada ayat (2) dapat diminta oleh Pendamping berdasarkan permintaan Korban."
+          },
+          {
+           "nomor": 4,
+           "teks": "Penyediaan dokumen sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Hak atas Layanan Hukum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "26",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “penyediaan advokat, paralegal, dan ahli hukum\" antara lain dilakukan melalui penyediaan secara pro bono atau kerja sama."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll Penyediaan Layanan hukum sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf c yang diberikan kepada Korban dapat berupa bantuan hukum, konsultasi hukum, dan/atau pendampingan hukum."
+          },
+          {
+           "nomor": 2,
+           "teks": "Layanan hukum sebagaimana dimaksud pada ayat (1) diselenggarakan oleh UPTD PPA."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pemberian layanan hukum oleh UPTD PPA sebagaimana dimaksud pada ayat (2) dapat dilakukan dengan cara penyediaan advokat, paralegal, dan ahli hukum sesuai dengan ketentuan peraturan perundang-undangan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat dapat memfasilitasi pemberian layanan hukum kepada Korban."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "27",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf d",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf e",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “kebutuhan khusus\" antara lain kondisi disabilitas, kebutuhan penerjemah, keadaan hamil, dan kondisi khusus lainnya sesuai dengan kebutuhan."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf f",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf g",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf h",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Hurufi Cukup jelas. Hurufj Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf k",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Huruf Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "melakukan asesmen terkait kebutuhan layanan hukum;"
+            },
+            {
+             "label": "b",
+             "teks": "memberikan konseling hukum;"
+            },
+            {
+             "label": "c",
+             "teks": "memberikan informasi mengenai proses penegakan hukum, hak atas bantuan hukum, dan/atau layanan hukum;"
+            },
+            {
+             "label": "d",
+             "teks": "memfasilitasi proses pelaporan perkara Korban;"
+            },
+            {
+             "label": "e",
+             "teks": "memberikan informasi kepada aparat penegak hukum terkait kebutuhan khusus;"
+            },
+            {
+             "label": "f",
+             "teks": "melakukan pendampingan pada saat melakukan penyelidikan dan penyidikan serta memberikan laporan kasus untuk mendukung proses pembuatan berita acara pemeriksaan;"
+            },
+            {
+             "label": "g",
+             "teks": "melakukan komunikasi dengan penyidik untuk melibatkan ahli dan/atau penyediaan sum et repertum dan/atau visum et repertum psikiatrikum guna membantu proses pembuktian;"
+            },
+            {
+             "label": "h",
+             "teks": "melakukan koordinasi dengan LPSK berkaitan dengan pemenuhan Hak Korban dan/atau Saksi;"
+            },
+            {
+             "label": "i",
+             "teks": "melakukan komunikasi dengan penyidik dan penuntut Umum untuk memantau perkembangan Korban dalam menjalani proses peradilan;"
+            },
+            {
+             "label": "j",
+             "teks": "/ melakukan koordinasi dengan penyidik dan penuntut umum mengenai perkembangan proses peradilan;"
+            },
+            {
+             "label": "k",
+             "teks": "mendampingi Korban di persidangan; dan/atau"
+            },
+            {
+             "label": "l",
+             "teks": "melakukan koordinasi dengan jaksa terkait pelaksanaan penetapan hakim atau pelaksanaan putusan pengadilan."
+            }
+           ],
+           "teks": "/ Layanan hukum sebagaimana dimaksud dalam Pasal 26 dilakukan dengan cara:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "memberikan bantuan hukum dan pendampingan hukum yang dibutuhkan Korban;"
+            },
+            {
+             "label": "b",
+             "teks": "menyediakan hasil analisis risiko dan kerentanan terhadap Korban yang akan memengaruhi proses bantuan hukum;"
+            },
+            {
+             "label": "c",
+             "teks": "membantu Korban untuk mengajukan Pelindungan sementara kepada Kepolisian Negara Republik Indonesia;"
+            },
+            {
+             "label": "d",
+             "teks": "membantu Korban untuk mengajukan permohonan Pelindungan kepada LPSK;"
+            },
+            {
+             "label": "e",
+             "teks": "membantu Korban dalam pemenuhan kelengkapan permohonan Restitusi;"
+            },
+            {
+             "label": "f",
+             "teks": "memastikan tersedianya Pendamping hukum untuk membantu dan mendampingi Korban dalam setiap tahap proses hukum;"
+            },
+            {
+             "label": "g",
+             "teks": "melakukan fasilitasi dan membantu pemeriksaan Saksi dan/atau Korban di luar persidangan atas permintaan penuntut umum dan/atau hakim; dan/atau"
+            },
+            {
+             "label": "h",
+             "teks": "membantu Saksi dan/atau Korban dalam perekaman elektronik dan/atau pemeriksaan langsung jarak jauh dengan alat komunikasi audio visual dalam hal tidak dapat hadir di persidangan."
+            }
+           ],
+           "teks": "Layanan hukum sebagaimana dimaksud pada ayat (1) diperoleh oleh Korban melalui UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat dengan:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Layanan hukum sebagaimana dimaksud pada ayat (1) diberikan atas persetujuan Korban maksimal 2x24 (dua kali dua puluh empat) jam setelah UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat menerima pelaporan dan/atau informasi terjadinya Tindak Pidana Kekerasan seksual. it /Pelaksanaan layanan hukum sebagaimana dimaksud pada ayat (1) bagi Korban anak dan Korban Penyandang Disabilitas dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "5",
+       "judul": "Hak atas Penguatan Psikologis",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "28",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penguatan psikologis sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf d diberikan dalam hal Korban menyampaikan laporan dan/atau informasi melalui UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, dan/atau Kepolisian Negara Republik Indonesia."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penguatan psikologis sebagaimana dimaksud pada ayat (1) diberikan atas persetujuan Korban maksimal 1x24 (satu kali dua puluh empat) jam sejak Korban melakukan pengaduan kepada UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, dan/atau Kepolisian Negara Republik Indonesia."
+          },
+          {
+           "nomor": 3,
+           "teks": "Dalam hal Korban tidak dapat memberikan persetujuan karena faktor medis dan/atau faktor nonmedis, persetujuan dapat diberikan oleh Keluarga Korban atau Pendamping."
+          },
+          {
+           "nomor": 4,
+           "teks": "Dalam hal Keluarga Korban atau Pendamping sebagaimana dimaksud pada ayat (3) tidak ada, UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, dan/atau Kepolisian Negara Republik Indonesia dapat melakukan penguatan psikologis tanpa persetujuan Korban."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "6",
+       "judul": "Hak atas Pelayanan Kesehatan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "29",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pemeriksaan;"
+            },
+            {
+             "label": "b",
+             "teks": "tindakan; dan"
+            },
+            {
+             "label": "c",
+             "teks": "perawatan medis."
+            }
+           ],
+           "teks": "Penyediaan layanan kesehatan sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf e bagi Korban meliputi:"
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "30",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (l) Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “fasilitas pelayanan kesehatan” adalah tempat dan/atau alat yang digunakan untuk menyelenggarakan pelayanan kesehatan kepada perseorangan ataupun Masyarakat dengan pendekatan promotif, preventif, kuratif, rehabilitatif, dan/atau paliatif yang dilakukan oleh Pemerintah Pusat, Pemerintah Daerah, dan/atau Masyarakat."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Ayat (dj Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, dan/atau Kepolisian Negara Republik Indonesia melakukan fasilitasi penyediaan layanan kesehatan bagi Korban."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan layanan kesehatan sebagaimana dimaksud pada ayat (1) dilakukan pada fasilitas pelayanan kesehatan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Fasilitas pelayanan kesehatan sebagaimana dimaksud pada ayat (2) merupakan fasilitas pelayanan kesehatan yang mampu memberikan Pelayanan Terpadu bagi Korban. &M) Layanan kesehatan pada fasilitas pelayanan kesehatan diberikan kepada Korban oleh tenaga medis dan tenaga kesehatan sesuai dengan standar layanan kesehatan bagi Korban yang ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "31",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Pemerintah Daerah provinsi dan Pemerintah Daerah kabupaten/kota menunjuk paling sedikit 1 (satu) fasilitas pelayanan kesehatan sebagai pusat Pelayanan Terpadu bagi Korban dalam penyediaan layanan kesehatan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "7",
+       "judul": "Hak atas Layanan dan Fasilitas Sesuai dengan Kebutuhan Khusus Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "32",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (ll Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “kebutuhan dasar\" adalah kebutuhan dasar bagi perempuan, anak, lanjut usia, dan Penyandang Disabilitas. Yang dimaksud dengan “kebutuhan spesifik” adalah kebutuhan khusus bagi perempuan, anak, lanjut usia, dan Penyandang Disabilitas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll Penyediaan layanan dan fasilitas sesuai dengan kebutuhan khusus Korban sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf f dilaksanakan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial. Kepolisian Negara Republik Indonesia, dan Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Kebutuhan khusus bagi Korban sebagaimana dimaksud pada ayat (1) berupa kebutuhan dasar atau kebutuhan spesifik bagi Korban."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan layanan fasilitas bagi Korban disesuaikan dengan bentuk layanan yang diberikan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Kepolisian Negara Republik Indonesia, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 4,
+           "teks": "Permintaan penyediaan layanan dan fasilitas sesuai dengan kebutuhan khusus Korban dapat disampaikan oleh Korban, Keluarga Korban, atau Pendamping."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "8",
+       "judul": "Hak atas Penghapusan konten Bermuatan Seksual untuk Kasus Kekerasan dengan Media Elektronik",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "33",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "b",
+             "teks": "Kejaksaan Republik Indonesia; dan"
+            },
+            {
+             "label": "c",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+            }
+           ],
+           "teks": "Hak Korban atas penghapusan konten bermuatan seksual untuk kasus kekerasan seksual dengan media elektronik sebagaimana dimaksud dalam Pasal 21 ayat (2) huruf g dapat diajukan oleh Korban, Keluarga Korban, dan/atau Pendamping kepada: a Kepolisian Negara Republik Indonesia:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Selain pengajuan sebagaimana dimaksud pada ayat (1), pengajuan permintaan penghapusan konten dapat dilakukan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, dan unit pelaksana teknis daerah di bidang sosial berdasarkan permintaan Korban, Keluarga Korban, dan/atau Pendamping."
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "Kepolisian Negara Republik Indonesia;"
+            },
+            {
+             "label": "b",
+             "teks": "/ Kejaksaan Republik Indonesia; dan/atau"
+            },
+            {
+             "label": "c",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+            }
+           ],
+           "teks": "Dalam jangka waktu paling lama 1x24 (satu kali dua puluh empat) jam setelah permintaan diterima, UPTD PPA, unit pelaksana teknis di bidang sosial, dan/atau unit pelaksana teknis daerah di bidang sosial mengajukan penghapusan konten bermuatan seksual untuk kasus kekerasan dengan media elektronik kepada:"
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "34",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Ketentuan lebih lanjut mengenai teknis pemenuhan hak bagi Korban atas Penanganan diatur dengan Peraturan Menteri,"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Ketiga",
+     "judul": "Pelindungan",
+     "isi": [
+      {
+       "jenis": "paragraf",
+       "nomor": "1",
+       "judul": "Umum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "35",
+         "penjelasan": [
+          {
+           "label": "Huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf b",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf c",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf d",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “identitas” adalah data tentang orang perseorangan yang teridentifikasi atau dapat diidentifikasi secara tersendiri atau dikombinasi dengan informasi lainnya baik secara langsung maupun tidak langsung melalui sistem elektronik atau nonelektronik."
+            }
+           ]
+          },
+          {
+           "label": "Huruf e",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf f",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Huruf g",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "penyediaan informasi mengenai hak dan fasilitas Pelindungan;"
+            },
+            {
+             "label": "b",
+             "teks": "penyediaan akses terhadap informasi penyelenggaraan Pelindungan;"
+            },
+            {
+             "label": "c",
+             "teks": "Pelindungan dari ancaman atau kekerasan pelaku dan pihak lain serta berulangnya kekerasan;"
+            },
+            {
+             "label": "d",
+             "teks": "Pelindungan atas kerahasiaan identitas;"
+            },
+            {
+             "label": "e",
+             "teks": "Pelindungan dari sikap dan perilaku aparat penegak hukum yang merendahkan Korban;"
+            },
+            {
+             "label": "f",
+             "teks": "Pelindungan dari kehilangan pekerjaan, mutasi pekerjaan, pendidikan, atau akses politik; dan"
+            },
+            {
+             "label": "g",
+             "teks": "Pelindungan Korban dan/atau pelapor dari tuntutan pidana atau gugatan perdata atas Tindak Pidana Kekerasan Seksual yang telah dilaporkan."
+            }
+           ],
+           "teks": "Hak Korban atas Pelindungan meliputi:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "2",
+       "judul": "Penyediaan Informasi Mengenai Hak dan Fasilitas Pelindungan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "36",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “lembaga lainnya\" antara lain UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Kepolisian Negara Republik Indonesia."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "informasi Pelindungan fisik;"
+            },
+            {
+             "label": "b",
+             "teks": "informasi Pelindungan prosedur; dan"
+            },
+            {
+             "label": "c",
+             "teks": "informasi Pelindungan hukum."
+            }
+           ],
+           "teks": "(ll (Penyediaan informasi mengenai hak dan fasilitas Pelindungan sebagaimana dimaksud dalam Pasal 35 huruf a meliputi informasi terkait:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan informasi mengenai hak dan fasilitas Pelindungan sebagaimana dimaksud pada ayat (1) diberikan kepada Korban oleh LPSK dan/atau lembaga lainnya sesuai dengan ketentuan peraturan perundang-undangan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pelaksanaan penyediaan informasi mengenai hak dan fasilitas Pelindungan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "3",
+       "judul": "Penyediaan Akses Terhadap Informasi Penyelenggaraan Pelindungan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "37",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan akses terhadap informasi penyelenggaraan Pelindungan sebagaimana dimaksud dalam Pasal 35 huruf b dilaksanakan oleh LPSK dan lembaga lainnya terhadap informasi penyelenggaraan Pelindungan kepada Korban, Keluarga Korban, dan Pendamping baik secara langsung maupun tidak langsung."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan akses terhadap informasi penyelenggaraan Pelindungan kepada Korban, Keluarga Korban, dan Pendamping secara langsung dilaksanakan melalui ruang layanan khusus."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan akses terhadap informasi penyelenggaraan Pelindungan kepada Korban, Keluarga Korban, dan Pendamping secara tidak langsung dapat berupa media elektronik, pos, dan pusat panggilan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Pelindungan dari Ancaman atau Kekerasan Pelaku dan Pihak Lain serta Berulangnya Kekerasan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "38",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "Pelindungan sementara; dan/atau"
+            },
+            {
+             "label": "b",
+             "teks": "Pelindungan."
+            }
+           ],
+           "teks": "Pelindungan dari ancaman atau kekerasan pelaku dan pihak lain serta berulangnya kekerasan sebagaimana dimaksud dalam Pasal 35 huruf c diberikan kepada Korban dalam bentuk:"
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "39",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pelindungan sementara dari ancaman atau kekerasan pelaku dan pihak lain serta berulangnya kekerasan sebagaimana dimaksud dalam Pasal 38 huruf a dilakukan oleh Kepolisian Negara Republik Indonesia dengan memperhatikan hasil asesmen sebagaimana dimaksud dalam Pasal 20."
+          },
+          {
+           "nomor": 2,
+           "teks": "Ketentuan mengenai pemberian Pelindungan sementara sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepolisian Negara Republik Indonesia."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "40",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll Pelindungan dari ancaman atau kekerasan pelaku dan pihak lain serta berulangnya kekerasan sebagaimana dimaksud dalam Pasal 38 huruf b dilakukan oleh LPSK dengan memperhatikan permintaan Pelindungan dari Kepolisian Negara Republik Indonesia."
+          },
+          {
+           "nomor": 2,
+           "teks": "Dalam hal Korban tidak mendapatkan Pelindungan sementara dari Kepolisian Negara Republik Indonesia, maka UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat dapat meminta Pelindungan kepada LPSK berdasarkan hasil asesmen sebagaimana dimaksud dalam Pasal 20."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pemberian Pelindungan sebagaimana dimaksud pada ayat (2) dilakukan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "41",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas"
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Pemberian Pelindungan sementara dan Pelindungan dari ancaman alau kekerasan pelaku dan pihak lain serta berulangnya kekerasan sebagaimana dimaksud dalam Pasal 39 dan Pasal 40 dilaksanakan dengan tidak mengurangi hak lainnya dari Korban atas Penanganan, Pelindungan, dan Pemulihan sesuai dengan ketentuan peraturan perundang: undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Pelindungan atas Kerahasiaan Identitas",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "42",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pelindungan atas kerahasiaan identitas sebagaimana dimaksud dalam Pasal 35 huruf d dilakukan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, Lembaga Penyedia Layanan Berbasis Masyarakat, Pendamping, Kepolisian Negara Republik Indonesia, Kejaksaan Republik Indonesia, pengadilan, LPSK, perangkat daerah, dan kementerian / lembaga terkait lainnya."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "tidak menyebut dan/atau menampilkan identitas Korban, Keluarga Korban, Saksi, dan/atau Pendamping pada saat merilis dan mempublikasi informasi kasus;"
+            },
+            {
+             "label": "b",
+             "teks": "menyamarkan identitas Korban, keluarga Korban, dan Saksi dalam dokumen proses peradilan;"
+            },
+            {
+             "label": "c",
+             "teks": "tidak memberikan informasi identitas Korban, Keluarga Korban, Saksi, dan/atau Pendamping kepada pihak lain yang tidak berkepentingan dalam Penanganan kasus;"
+            },
+            {
+             "label": "d",
+             "teks": "tidak mempublikasikan informasi pemanggilan / pemeriksaan terhadap Korban, dan/atau e.. memberikan identitas baru."
+            }
+           ],
+           "teks": "Pelindungan atas kerahasiaan identitas Korban sebagaimana dimaksud pada ayat (1) dilakukan dengan cara:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "5",
+       "judul": "Pelindungan dari Sikap dan Perilaku Aparat Penegak Hukum yang Merendahkan Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "43",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menjunjung tinggi hak asasi manusia, kehormatan, dan martabat Korban;"
+            },
+            {
+             "label": "b",
+             "teks": "melakukan tindakan yang tidak yang menimbulkan trauma kepada Korban;"
+            },
+            {
+             "label": "c",
+             "teks": "tidak melakukan intimidasi, justifikasi, dan/atau tekanan terhadap kesalahan yang dilakukan oleh Korban;"
+            },
+            {
+             "label": "d",
+             "teks": "tidak melakukan viktimisasi atas cara hidup dan kesusilaan, termasuk pengalaman seksual Korban; dan/atau"
+            },
+            {
+             "label": "e",
+             "teks": "tidak memberikan pertanyaan mengarahkan, menjerat, yang menimbulkan trauma, atau yang tidak relevan dengan Tindak Pidana Kekerasan Seksual yang dialami oleh Korban."
+            }
+           ],
+           "teks": "(ll Pelindungan dari sikap dan perilaku aparat penegak hukum yang merendahkan korban sebagaimana dimaksud dalam Pasal 35 huruf ce dilakukan dengan:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Pelaksanaan Pelindungan dari sikap dan perilaku aparat penegak hukum yang merendahkan Korban sebagaimana dimaksud pada ayat (1) dilaksanakan dalam setiap tahapan penangan perkara sesuai dengan ketentuan peraturan perundang-undangan serta kode etik dan kode perilaku aparat penegak hukum."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "6",
+       "judul": "Pelindungan dari Kehilangan Pekerjaan, Mutasi Pekerjaan, Pendidikan, atau Akses Politik",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "44",
+         "penjelasan": [
+          {
+           "label": "Ayat (1) huruf a",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan \"hak sebagai pekerja” antara lain mendapatkan gaji, upah, tunjangan, cuti, dan/atau hak lain sesuai dengan perjanjian kerja atau berdasarkan ketentuan peraturan perundang-undangan. Yang dimaksud dengan “pekerja” antara lain aparatur sipil negara, prajurit Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, karyawan swasta, atau pekerja lepas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf c",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “jaminan memperoleh hak pendidikan” antara lain tidak diberhentikan dari sekolah, dapat terus melanjutkan pendidikan, dapat pindah sekolah baru, atau izin/cuti belajar selama proses peradilan."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (1) huruf d",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "jaminan untuk tetap bekerja;"
+            },
+            {
+             "label": "b",
+             "teks": "jaminan memperoleh hak sebagai pekerja;"
+            },
+            {
+             "label": "c",
+             "teks": "jaminan memperoleh hak pendidikan; atau"
+            },
+            {
+             "label": "d",
+             "teks": "jaminan akses politik untuk memilih dan dipilih sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+           ],
+           "teks": "Pelindungan dari kehilangan pekerjaan, mutasi pekerjaan, pendidikan, atau akses politik sebagaimana dimaksud dalam Pasal 35 huruf f dapat berupa:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "komunikasi dengan tempat Korban bekerja;"
+            },
+            {
+             "label": "b",
+             "teks": "advokasi dan pendampingan Korban kepada penyelenggara pendidikan; atau"
+            },
+            {
+             "label": "c",
+             "teks": "penyampaian informasi dan publikasi terkait kebijakan Tindak Pidana Kekerasan Seksual dalam upaya Pelindungan Korban, sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+           ],
+           "teks": "Pelindungan dari kehilangan pekerjaan, mutasi pekerjaan, pendidikan, atau akses politik sebagaimana dimaksud pada ayat (1) dilakukan melalui:"
+          },
+          {
+           "nomor": 3,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan Lembaga Penyedia Layanan Berbasis Masyarakat berdasarkan hasil asesmennya memfasilitasi Korban kepada unit pelaksana teknis kementerian/lembaga, unit pelaksana teknis daerah, atau kementerian/lembaga untuk memberikan Pelindungan dari kehilangan pekerjaan, mutasi pekerjaan, pendidikan, atau akses politik sebagaimana dimaksud pada ayat (1) dengan mempertimbangkan kepentingan terbaik bagi Korban."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "7",
+       "judul": "Pelindungan Korban dan/atau Pelapor dari Tuntutan Pidana atau Gugatan Perdata atas Tindak Pidana Kekerasan Seksual yang Telah Dilaporkan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "45",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Pelindungan Korban dan/atau pelapor dari tuntutan pidana atau gugatan perdata atas Tindak Pidana Kekerasan Seksual yang telah dilaporkan sebagaimana dimaksud dalam Pasal 35 huruf g dilaksanakan oleh aparat penegak hukum sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "46",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Ketentuan lebih lanjut mengenai teknis pemenuhan hak bagi Korban atas Pelindungan diatur dengan Peraturan Menteri,"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Keempat",
+     "judul": "Pemulihan",
+     "isi": [
+      {
+       "jenis": "paragraf",
+       "nomor": "1",
+       "judul": "Umum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "47",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “sebelum proses peradilan” adalah sebelum dilakukan Penanganan perkara pada tahap penyidikan,"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “setelah proses peradilan” adalah setelah dilakukan Penanganan perkara pada tahap persidangan tingkat pertama."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "c",
+             "teks": "Rehabilitasi medis;"
+            },
+            {
+             "label": "b",
+             "teks": "Rehabilitasi mental dan sosial;"
+            },
+            {
+             "label": "c",
+             "teks": "pemberdayaan sosial;"
+            },
+            {
+             "label": "d",
+             "teks": "Restitusi dan/atau kompensasi; dan"
+            },
+            {
+             "label": "e",
+             "teks": "reintegrasi sosial."
+            }
+           ],
+           "teks": "Pemulihan Korban Tindak Pidana Kekerasan Seksual meliputi:"
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "sebelum dan selama proses peradilan; dan"
+            },
+            {
+             "label": "b",
+             "teks": "setelah proses peradilan."
+            }
+           ],
+           "teks": "Pemulihan Korban Tindak Pidana Kekerasan Seksual dilakukan:"
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "penyediaan layanan kesehatan untuk Pemulihan fisik;"
+            },
+            {
+             "label": "b",
+             "teks": "penguatan psikologis;"
+            },
+            {
+             "label": "c",
+             "teks": "pemberian informasi tentang Hak Korban dan proses peradilan;"
+            },
+            {
+             "label": "d",
+             "teks": "pemberian informasi tentang layanan Pemulihan bagi Korban;"
+            },
+            {
+             "label": "e",
+             "teks": "pendampingan hukum;"
+            },
+            {
+             "label": "f",
+             "teks": "pemberian aksesibilitas dan akomodasi yang layak bagi Korban Penyandang Disabilitas;"
+            },
+            {
+             "label": "g",
+             "teks": "penyediaan bantuan transportasi, konsumsi, biaya hidup sementara, dan tempat kediaman sementara yang layak dan aman;"
+            },
+            {
+             "label": "h",
+             "teks": "penyediaan bimbingan rohani dan spiritual;"
+            },
+            {
+             "label": "i",
+             "teks": "penyediaan fasilitas pendidikan bagi Korban;"
+            },
+            {
+             "label": "j",
+             "teks": "penyediaan dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban;"
+            },
+            {
+             "label": "k",
+             "teks": "hak atas informasi dalam hal narapidana telah selesai menjalani hukuman; dan"
+            },
+            {
+             "label": "l",
+             "teks": "hak atas penghapusan konten bermuatan seksual untuk kasus kekerasan seksual dengan sarana elektronik."
+            }
+           ],
+           "teks": "Pemulihan sebelum dan selama proses peradilan sebagaimana dimaksud pada ayat (2) huruf a meliputi:"
+          },
+          {
+           "nomor": 4,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pemantauan, pemeriksaan, serta pelayanan kesehatan fisik dan psikologis Korban secara berkala dan berkelanjutan;"
+            },
+            {
+             "label": "b",
+             "teks": "penguatan dukungan komunitas untuk Pemulihan Korban;"
+            },
+            {
+             "label": "c",
+             "teks": "/ pendampingan penggunaan Restitusi dan/atau kompensasi;"
+            },
+            {
+             "label": "d",
+             "teks": "penyediaan dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban;"
+            },
+            {
+             "label": "e",
+             "teks": "penyediaan layanan jaminan sosial berupa jaminan kesehatan dan bantuan sosial lainnya sesuai dengan kebutuhan berdasarkan penilaian tim terpadu;"
+            },
+            {
+             "label": "f",
+             "teks": "pemberdayaan ekonomi; dan"
+            },
+            {
+             "label": "g",
+             "teks": "penyediaan kebutuhan lain berdasarkan hasil identifikasi UPTD PPA dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+            }
+           ],
+           "teks": "Pemulihan setelah proses peradilan sebagaimana dimaksud pada ayat (2) huruf b meliputi:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "2",
+       "judul": "Rehabilitasi Medis",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "48",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemulihan Korban terkait Rehabilitasi medis sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf a diberikan kepada Korban berdasarkan pemeriksaan oleh tenaga medis dan tenaga kesehatan."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pelayanan perawatan medis;"
+            },
+            {
+             "label": "b",
+             "teks": "pelayanan konseling; dan/atau"
+            },
+            {
+             "label": "c",
+             "teks": "/ pelayanan kesehatan lanjutan."
+            }
+           ],
+           "teks": "Rehabilitasi medis sebagaimana dimaksud pada ayat (1) paling sedikit meliputi:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan layanan kesehatan untuk Pemulihan Korban sebagaimana dimaksud pada ayat (1) diberikan kepada Korban berdasarkan pemeriksaan oleh tenaga medis dan tenaga kesehatan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Rehabilitasi medis sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "3",
+       "judul": "Rehabilitasi Mental dan Sosial",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "49",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemulihan Korban terkait Rehabilitasi mental sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf b diberikan kepada Korban sebagai tindakan lanjutan dari layanan kesehatan sebagaimana dimaksud dalam Pasal 29 berdasarkan pemeriksaan oleh psikolog klinis atau psikiater."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pelaksanaan Rehabilitasi mental sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "50",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial; dan/atau"
+            },
+            {
+             "label": "b",
+             "teks": "perangkat daerah provinsi atau kabupaten/kota yang membidangi urusan sosial,"
+            }
+           ],
+           "penutup": "sesuai dengan kewenangannya.",
+           "teks": "(ll Pemulihan Korban terkait Rehabilitasi sosial sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf b dilakukan oleh:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Pelaksanaan Rehabilitasi sosial sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Pemberdayaan Sosial",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "51",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial; dan/atau"
+            },
+            {
+             "label": "b",
+             "teks": "perangkat daerah provinsi atau kabupaten/kota yang membidangi urusan sosial,"
+            }
+           ],
+           "penutup": "sesuai dengan kewenangannya.",
+           "teks": "Pemulihan Korban terkait pemberdayaan sosial sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf c dilaksanakan oleh:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Pemberdayaan sosial sebagaimana dimaksud pada ayat (1) dapat dilakukan terhadap Korban berdasarkan hasil asesmen yang dilakukan oleh pekerja sosial."
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "peningkatan kemauan dan kemampuan;"
+            },
+            {
+             "label": "b",
+             "teks": "penggalian potensi dan sumber daya;"
+            },
+            {
+             "label": "c",
+             "teks": "penggalian nilai dasar;"
+            },
+            {
+             "label": "d",
+             "teks": "pemberian akses; dan/atau"
+            },
+            {
+             "label": "e",
+             "teks": "pemberian bantuan usaha."
+            }
+           ],
+           "teks": "Pemberdayaan sosial sebagaimana dimaksud pada ayat (1) melalui:"
+          },
+          {
+           "nomor": 4,
+           "teks": "Pemberdayaan sosial sebagaimana dimaksud pada ayat (2) dan ayat (3) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "5",
+       "judul": "Restitusi dan/atau Kompensasi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "52",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(lh Pemulihan Korban terkait Restitusi sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf d dilaksanakan oleh jaksa berdasarkan putusan pengadilan berkekuatan hukum tetap."
+          },
+          {
+           "nomor": 2,
+           "teks": "Korban mendapatkan informasi terkait dengan hak atas Restitusi dari penyidik, penuntut umum, dan hakim."
+          },
+          {
+           "nomor": 3,
+           "teks": "Informasi penghitungan kerugian yang dialami Korban dilakukan berdasarkan penghitungan Restitusi yang dilakukan oleh LPSK. KH) Pendamping, UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat memberikan asistensi kepada Korban dalam pengajuan permohonan Restitusi dan penyiapan dokumen kelengkapan permohonan Restitusi sesuai dengan kebutuhan Korban. ISI) Pemenuhan hak atas Restitusi kepada Korban sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "53",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Dalam hal Restitusi sebagaimana dimaksud dalam Pasal 52 yang dibayarkan terpidana kurang dari jumlah yang dicantumkan dalam putusan pengadilan, negara memberikan kompensasi sejumlah Restitusi yang kurang kepada Korban atau ahli warisnya."
+          },
+          {
+           "nomor": 2,
+           "teks": "Kompensasi sebagaimana dimaksud pada ayat (1) dibayarkan melalui dana bantuan Korban. (31 Pemberian kompensasi sebagaimana dimaksud pada ayat (1) dilaksanakan oleh jaksa berkoordinasi dengan LPSK. (d8) Pemberian kompensasi kepada Korban atau ahli warisnya sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "6",
+       "judul": "Reintegrasi Sosial",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "54",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “hasil asesmen\" adalah asesmen pada tahap Pemulihan yang dilaksanakan oleh pekerja sosial atau pejabat lain dari kementerian/ lembaga terkait."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemulihan Korban terkait reintegrasi sosial sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf e dilakukan berdasarkan hasil asesmen."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menyiapkan kondisi fisik, mental, medis, psikologis, dan spiritual Korban;"
+            },
+            {
+             "label": "b",
+             "teks": "melakukan penelusuran Keluarga dan/atau Keluarga pengganti; dan"
+            },
+            {
+             "label": "c",
+             "teks": "memastikan Korban diterima oleh Keluarga dan/atau Keluarga pengganti dan Masyarakat,"
+            }
+           ],
+           "teks": "Berdasarkan hasil asesmen sebagaimana dimaksud pada ayat (1), layanan reintegrasi sosial meliputi:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Reintegrasi sosial sebagaimana dimaksud pada ayat (1) dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial atau kementerian/lembaga terkait. (di Layanan reintegrasi sosial sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan,"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "7",
+       "judul": "Penyediaan Layanan Kesehatan untuk Pemulihan Fisik",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "55",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas,"
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll (Penyediaan layanan kesehatan untuk Pemulihan fisik sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf a merupakan bentuk Pemulihan Korban dalam bentuk Rehabilitasi medis."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pemulihan fisik sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 485."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "8",
+       "judul": "Penguatan Psikologis",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "56",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Tang dimaksud dengan \"dapat dilakukan oleh Pendamping” adalah penguatan psikologis dapat dilakukan langsung oleh Pendamping yang memiliki kompetensi psikologi. Ayat (al Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penguatan psikologis sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf b dilakukan oleh psikolog yang difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan Lembaga Penyedia Layanan Berbasis Masyarakat jika Korban menyampaikan laporan dan/atau informasi melalui UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Dalam hal Korban tidak menyampaikan laporan dan/atau informasi melalui UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat, penguatan psikologis dapat dilakukan atau difasilitasi oleh Pendamping."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penguatan psikologis sebagaimana dimaksud pada ayat (2) diberikan kepada Korban, sejak penerimaan laporan, penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "9",
+       "judul": "Pemberian Informasi tentang Hak Korban dan Proses Peradilan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "57",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll Pemberian Informasi tentang Hak Korban dan proses peradilan sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf c diberikan oleh Pendamping, penyidik, penuntut umum, dan/atau hakim."
+          },
+          {
+           "nomor": 2,
+           "teks": "Informasi tentang Hak Korban dan proses peradilan kepada Korban sebagaimana dimaksud pada ayat (1) diberikan pada setiap tahapan proses peradilan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Informasi sebagaimana dimaksud pada ayat (1) merupakan informasi yang disediakan oleh kementerian/lembaga sebagaimana dimaksud dalam Pasal 24 ayat (1)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "10",
+       "judul": "Pemberian Informasi tentang Layanan Pemulihan bagi Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "58",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemberian Informasi tentang layanan Pemulihan bagi Korban sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf d diberikan oleh Pendamping."
+          },
+          {
+           "nomor": 2,
+           "teks": "Informasi tentang layanan Pemulihan bagi Korban sebagaimana dimaksud pada ayat (1) diberikan sesuai dengan kebutuhan Korban."
+          },
+          {
+           "nomor": 3,
+           "teks": "Informasi sebagaimana dimaksud pada ayat (2) merupakan informasi yang disediakan oleh kementerian/lembaga sebagaimana dimaksud dalam Pasal 24 ayat (1)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "11",
+       "judul": "Pendampingan Hukum",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "59",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (8)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “pemberian bantuan hukum\" adalah pemberian bantuan hukum berdasarkan Undang-Undang mengenai bantuan hukum."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pendampingan hukum sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf e kepada Korban difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan Lembaga Penyedia Layanan Berbasis Masyarakat dalam memfasilitasi pendampingan hukum sebagaimana dimaksud pada ayat (1) menyediakan advokat dan paralegal."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan advokat dan paralegal sebagaimana dimaksud pada ayat (2) dapat melalui mekanisme pemberian bantuan hukum atau mekanisme lain sesuai dengan Ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "12",
+       "judul": "Pemberian Aksesibilitas dan Akomodasi yang Layak bagi Korban Penyandang Disabilitas",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "60",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (Jl) Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “Pendamping Penyandang Disabilitas” adalah orang yang memiliki pengetahuan tentang jenis, tingkat, dan hambatan disabilitas pada seseorang, serta mampu memberikan pendampingan terhadap Penyandang Disabilitas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Ayat (Sj Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (6)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemberian aksesibilitas dan akomodasi yang layak bagi Korban Penyandang Disabilitas sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf f diberikan kepada Korban Penyandang Disabilitas berdasarkan ragam disabilitas."
+          },
+          {
+           "nomor": 2,
+           "teks": "Aksesibilitas dan akomodasi yang layak bagi Korban Penyandang Disabilitas sebagaimana dimaksud pada ayat (1) merupakan kemudahan yang diberikan untuk Korban Penyandang Disabilitas guna mewujudkan kesamaan kesempatan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pemberian aksesibilitas dan akomodasi yang layak bagi Korban Penyandang Disabilitas dilakukan melalui penilaian personal dan penyediaan Pendamping Penyandang Disabilitas dan penerjemah."
+          },
+          {
+           "nomor": 4,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat memfasilitasi Korban Penyandang Disabilitas untuk memperoleh penilaian personal."
+          },
+          {
+           "nomor": 5,
+           "teks": "Penilaian personal sebagaimana dimaksud pada ayat (3) dilakukan oleh dokter atau tenaga kesehatan lainnya dan/atau psikolog atau psikiater."
+          },
+          {
+           "nomor": 6,
+           "teks": "Penyediaan aksesibilitas dan akomodasi yang layak sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "13",
+       "judul": "Pemberian Bantuan Transportasi, Konsumsi, Biaya Hidup Sementara, dan Tempat Kediaman Sementara yang Layak dan Aman",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "61",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Ayat is) Pemberian bantuan transportasi, konsumsi, biaya hidup sementara, atau tempat kediaman sementara yang layak dan aman diberikan sesuai dengan kemampuan Lembaga Penyedia Layanan Berbasis Masyarakat."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas. Ayat (S5) Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemberian bantuan transportasi, konsumsi, biaya hidup sementara, dan tempat kediaman sementara yang layak dan aman sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf g dilaksanakan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, dan/atau unit pelaksana teknis daerah di bidang sosial."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pemberian bantuan transportasi, konsumsi, biaya hidup sementara, atau tempat kediaman sementara yang layak dan aman sebagaimana dimaksud pada ayat (1) dapat dilaksanakan oleh Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 3,
+           "teks": "Dalam pemberian bantuan transportasi, konsumsi, biaya hidup sementara, dan tempat kediaman sementara yang layak dan aman sebagaimana dimaksud pada ayat (Jl), UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat memberikan berdasarkan kebutuhan Korban."
+          },
+          {
+           "nomor": 4,
+           "teks": "Penyediaan bantuan transportasi, konsumsi, biaya hidup sementara, dan tempat kediaman sementara yang layak dan aman kepada Korban sebagaimana dimaksud pada ayat (2) dikoordinasikan oleh LPSK."
+          },
+          {
+           "nomor": 5,
+           "teks": "Pelaksanaan penyediaan bantuan transportasi, konsumsi, biaya hidup sementara, dan tempat kediaman sementara yang layak dan aman sebagaimana dimaksud pada ayat (2) diberikan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "14",
+       "judul": "Penyediaan Bimbingan Rohani dan Spiritual",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "62",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan bimbingan rohani dan spiritual sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf h difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan bimbingan rohani dan spiritual sebagaimana dimaksud pada ayat (1) dapat melibatkan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan, organisasi keagamaan, dan tokoh agama."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan bimbingan rohani dan spiritual sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "15",
+       "judul": "Penyediaan Fasilitas Pendidikan Bagi Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "63",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (l| Yang dimaksud dengan \"fasilitas pendidikan\" adalah fasilitas bagi Korban yang masih berada dalam masa studi. Avat (2) Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “kementerian/lembaga terkait” adalah kementerian atau lembaga yang memiliki pendidikan kedinasan. Ayat (4"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3) huruf a",
+           "isi": [
+            {
+             "teks": "Yang dimaksud “pendidikan dasar” adalah sekolah dasar, madrasah ibtidaiyah, sekolah menengah pertama, dan madrasah tsanawiyah. Yang dimaksud dengan “yang disetarakan” antara lain Program paket A, sekolah dasar luar biasa, pendidikan diniyah dasar, sekolah dasar teologi kristen, adi widya pasraman, program paket B, sekolah menengah pertama luar biasa, pendidikan diniyah menengah pertama, sekolah menengah pertama teologi kristen, dan madyama widya pasraman."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3) huruf b",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “pendidikan menengah” adalah sekolah menengah atas, sekolah menengah kejuruan, madrasah aliyah, dan madrasah aliyah kejuruan. Yang dimaksud dengan “yang disetarakan” antara lain program paket C, sekolah menengah atas luar biasa, pendidikan diniyah atas, sekolah menengah teologi kristen, dan utama widya pasraman."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3) huruf c",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “jenjang pendidikan tinggi” adalah satuan pendidikan yang menyelenggarakan pendidikan tinggi dalam bentuk antara lain universitas, akademi, politeknik, sekolah tinggi, institut, ma'had aly, sekolah seminari, dan maha widya pasraman."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan fasilitas pendidikan bagi Korban sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf i difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "melanjutkan pendidikan;"
+            },
+            {
+             "label": "b",
+             "teks": "bantuan pendidikan;"
+            },
+            {
+             "label": "c",
+             "teks": "/beasiswa; dan/atau"
+            },
+            {
+             "label": "d",
+             "teks": "mendapatkan sekolah lain."
+            }
+           ],
+           "teks": "Penyediaan fasilitas pendidikan sebagaimana dimaksud pada ayat (1) diberikan bagi Korban yang masih berada dalam masa studi dapat berupa:"
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "jenjang pendidikan dasar atau yang disetarakan;"
+            },
+            {
+             "label": "b",
+             "teks": "jenjang pendidikan menengah atau yang disetarakan; dan"
+            },
+            {
+             "label": "c",
+             "teks": "jenjang pendidikan tinggi."
+            }
+           ],
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat dalam memfasilitasi penyediaan fasilitas pendidikan sebagaimana dimaksud pada ayat (2) berkoordinasi dengan perangkat daerah kabupaten/kota dan/atau provinsi, kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan, dan kementerian/lembaga terkait sebagai penyelenggara pendidikan. HH) Penyediaan fasilitas pendidikan yang sebagaimana dimaksud pada ayat (3) dilaksanakan sesuai dengan jenjang pendidikan yang terdiri atas:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "16",
+       "judul": "Penyediaan Dokumen Kependudukan dan Dokumen Pendukung Lain yang Dibutuhkan oleh Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "64",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (l) Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “dokumen kependudukan” antara lain kartu tanda penduduk, kartu keluarga, perubahan kartu tanda penduduk, dan perubahan kartu keluarga. Yang dimaksud dengan “dokumen pendukung lain” antara lam paspor, kartu kesehatan, dan dokumen pendidikan."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf j difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat sesuai dengan hasil asesmen."
+          },
+          {
+           "nomor": 2,
+           "teks": "Dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban sebagaimana dimaksud pada ayat (1) disediakan oleh perangkat daerah yang menyelenggarakan urusan di bidang administrasi kependudukan dan pencatatan sipil berdasarkan hasil asesmen UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan dokumen kependudukan dan dokumen pendukung lain sebagaimana dimaksud pada ayat (2) diberikan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "17",
+       "judul": "Hak atas Informasi dalam Hal Narapidana Telah Selesai Menjalani Hukuman",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "65",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Pemenuhan hak atas informasi dalam hal narapidana telah selesai menjalani hukuman sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf k diberikan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat berdasarkan permintaan Korban dan/atau Keluarga Korban."
+          },
+          {
+           "nomor": 2,
+           "teks": "Informasi sebagaimana dimaksud pada ayat (1) diberikan untuk memastikan keselamatan dan keamanan Korban."
+          },
+          {
+           "nomor": 3,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat berkoordinasi dengan instansi vertikal kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dalam penyiapan informasi dan memberikan informasi tersebut kepada Korban sebagai sarana tercepat."
+          },
+          {
+           "nomor": 4,
+           "teks": "Informasi sebagaimana dimaksud pada ayat (1) merupakan informasi yang disediakan oleh kementerian/ lembaga sebagaimana dimaksud dalam Pasal 24 ayat (1)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "18",
+       "judul": "Hak Korban atas Penghapusan Konten Bermuatan Seksual untuk Kasus Kekerasan Seksual dengan Sarana Elektronik",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "66",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "Kepolisian Negara Republik Indonesia;"
+            },
+            {
+             "label": "b",
+             "teks": "Kejaksaan Republik Indonesia; dan"
+            },
+            {
+             "label": "c",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+            }
+           ],
+           "teks": "Hak Korban atas penghapusan konten bermuatan seksual untuk kasus kekerasan seksual dengan sarana Elektronik sebagaimana dimaksud dalam Pasal 47 ayat (3) huruf 1 dapat diajukan oleh Korban, Keluarga Korban, dan/atau Pendamping kepada:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Selain pengajuan sebagaimana dimaksud pada ayat (1), pengajuan permintaan penghapusan konten dapat dilakukan oleh LPSK, UPTD PPA, unit pelaksana teknis di bidang sosial, dan unit pelaksana teknis daerah di bidang sosial berdasarkan permintaan Korban, Keluarga Korban, dan/atau Pendamping."
+          },
+          {
+           "nomor": 3,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "Kepolisian Negara Republik Indonesia;"
+            },
+            {
+             "label": "b",
+             "teks": "Kejaksaan Republik Indonesia; dan/atau"
+            },
+            {
+             "label": "c",
+             "teks": "kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+            }
+           ],
+           "teks": "Dalam jangka waktu paling lama 1x24 (satu kali dua puluh empat) jam setelah permintaan diterima, UPTD PPA, unit pelaksana teknis di bidang sosial, dan/atau unit pelaksana teknis daerah di bidang sosial mengajukan penghapusan konten bermuatan seksual untuk kasus kekerasan dengan sarana elektronik kepada:"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "19",
+       "judul": "Pemantauan, Pemeriksaan, serta Pelayanan Kesehatan Fisik dan Psikologis Korban Secara Berkala dan Berkelanjutan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "67",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll Pemantauan, pemeriksaan, serta pelayanan kesehatan fisik dan psikologis Korban secara berkala dan berkelanjutan sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf a dilakukan oleh tenaga medis dan tenaga kesehatan di fasilitas pelayanan kesehatan,"
+          },
+          {
+           "nomor": 2,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat memfasilitasi proses pemantauan, pemoriksaan, dan pelayanan kesehatan fisik dan psikologi Korban."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "20",
+       "judul": "Penguatan Dukungan Komunitas untuk Pemulihan Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "68",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas,"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “penyiapan Masyarakat\" antara lain penyiapan dukungan pemenuhan kebutuhan hidup dasar Korban, penyiapan Keluarga dalam proses menerima Korban, penyediaan sarana diskusi dan rujukan diskusi bersama kelompok penyintas atau kelompok lam sesuai dengan kebutuhan Korban, dan penyiapan pola komunikasi antara Masyarakat dengan Korban dan Keluarga Korban,"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan \"melaksanakan pendampingan\" antara lain advokasi, pemberian informasi melalui alat komunikasi informasi dan edukasi, bimbingan teknis, dan koordinasi teknis."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(lh Penguatan dukungan komunitas untuk Pemulihan Korban sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf b dilaksanakan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat"
+          },
+          {
+           "nomor": 2,
+           "teks": "Dalam pelaksanaan penguatan dukungan komunitas untuk Pemulihan Korban sebagaimana dimaksud pada ayat (1) dapat melibatkan Masyarakat dan/atau perangkat daerah terkait."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penguatan dukungan komunitas untuk Pemulihan Korban sebagaimana dimaksud pada ayat (1) dilaksanakan untuk penyiapan Masyarakat. (H4 Kementerian/ lembaga dapat melaksanakan pendampingan dalam proses penguatan dukungan komunitas untuk Pemulihan Korban sebagaimana dimaksud pada ayat (1)."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "21",
+       "judul": "Pendampingan Penggunaan Restitusi dan/atau Kompensasi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "69",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "(ll “Pendampingan penggunaan Restitusi dan/atau kompensasi sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf c dilakukan oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pendampingan penggunaan Restitusi dan/atau kompensasi sebagaimana dimaksud pada ayat (1) merupakan pengelolaan penggunaan Restitusi dan/atau kompensasi untuk kepentingan terbaik bagi Korban."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pendampingan penggunaan Restitusi dan/atau kompensasi sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan persetujuan Korban dan/atau Keluarga Korban. &) Dalam hal Korban merupakan anak, persetujuan sebagaimana dimaksud pada ayat (3) dapat diberikan oleh orang tua atau wali."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "22",
+       "judul": "Penyediaan Dokumen Kependudukan dan Dokumen Pendukung Lain yang Dibutuhkan oleh Korban",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "70",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Ayat (l) Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “dokumen kependudukan” antara lain kartu tanda penduduk, kartu keluarga, akta kelahiran, perubahan kartu tanda penduduk, dan perubahan kartu keluarga. Yang dimaksud “dokumen pendukung lain” antara lain paspor, kartu kesehatan, dan dokumen pendidikan."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf d difasilitasi oleh UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Dokumen kependudukan dan dokumen pendukung lain yang dibutuhkan oleh Korban sebagaimana dimaksud pada ayat (1) disediakan oleh perangkat daerah yang menyelenggarakan urusan di bidang administrasi kependudukan dan pencatatan sipil berdasarkan hasil asesmen UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan dokumen kependudukan dan dokumen pendukung lain sebagaimana dimaksud pada ayat (2) diberikan sesuai dengan ketentuan peraturan perundang-undangan,"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "23",
+       "judul": "Penyediaan Layanan Jaminan Sosial Berupa Jaminan Kesehatan dan Bantuan Sosial Lainnya Sesuai Dengan Kebutuhan Berdasarkan Penilaian Tim Terpadu",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "71",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan layanan jaminan sosial berupa jaminan kesehatan dan bantuan sosial lainnya sesuai dengan kebutuhan berdasarkan penilaian tim terpadu sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf e diberikan berdasarkan informasi dari UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan layanan jaminan sosial berupa jaminan kesehatan sebagaimana dimaksud pada ayat (1) diberikan dalam bentuk bantuan iuran oleh pemerintah."
+          },
+          {
+           "nomor": 3,
+           "teks": "Penyediaan layanan jaminan sosial berupa jaminan kesehatan dan bantuan sosial lainnya sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan kemampuan keuangan negara."
+          },
+          {
+           "nomor": 4,
+           "teks": "Penyediaan layanan jaminan sosial berupa jaminan kesehatan dan bantuan sosial lainnya sebagaimana dimaksud pada ayat (2) dan ayat (3) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan,"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "24",
+       "judul": "Pemberdayaan Ekonomi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "72",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pelatihan kerja; dan/atau"
+            },
+            {
+             "label": "b",
+             "teks": "pembinaan ekonomi."
+            }
+           ],
+           "teks": "Pemberdayaan ekonomi sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf f terdiri atas:"
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "73",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat melakukan asesmen untuk memfasilitasi pelatihan kerja sebagaimana dimaksud dalam Pasal 72 huruf a."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pelatihan kerja sebagaimana dimaksud pada ayat (1) diselenggarakan oleh perangkat daerah terkait dan/atau kementerian / lembaga terkait."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pelatihan kerja sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "74",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "UPTD PPA, unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, atau Lembaga Penyedia Layanan Berbasis Masyarakat melakukan asesmen untuk memfasilitasi pembinaan ekonomi sebagaimana dimaksud dalam Pasal 72 huruf b."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "pelatihan kewirausahaan kepada Korban;"
+            },
+            {
+             "label": "b",
+             "teks": "pendampingan kewirausahaan kepada Korban: dan/atau c, modal pemberdayaan ekonomi,"
+            }
+           ],
+           "teks": "Pembinaan ekonomi sebagaimana dimaksud pada ayat (1) dapat berupa:"
+          },
+          {
+           "nomor": 3,
+           "teks": "Pembinaan ekonomi sebagaimana dimaksud pada ayat (2) diselenggarakan oleh perangkat daerah terkait dan/atau kementerian/lembaga terkait."
+          },
+          {
+           "nomor": 4,
+           "teks": "Pemberian pembinaan ekonomi sebagaimana dimaksud pada ayat (3) dapat bekerja sama dengan swasta."
+          },
+          {
+           "nomor": 5,
+           "teks": "Pembinaan ekonomi sebagaimana dimaksud pada ayat (3) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "25",
+       "judul": "Penyediaan Kebutuhan Lain Berdasarkan Hasil Identifikasi UPTD PPA dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "75",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Penyediaan kebutuhan lain berdasarkan hasil identifikasi UPTD PPA dan/atau Lembaga Penyedia Layanan Berbasis Masyarakat sebagaimana dimaksud dalam Pasal 47 ayat (4) huruf g dilaksanakan oleh UPTD PPA dan Lembaga Penyedia Layanan Berbasis Masyarakat."
+          },
+          {
+           "nomor": 2,
+           "teks": "Penyediaan kebutuhan lain sebagaimana dimaksud pada ayat (1) dapat berkoordinasi dengan unit pelaksana teknis di bidang sosial, unit pelaksana teknis daerah di bidang sosial, perangkat daerah terkait, dan/atau kementernan/ lembaga terkait."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pelaksanaan penyediaan kebutuhan lain sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "76",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Ketentuan lebih lanjut mengenai teknis pemenuhan hak bagi Korban atas Pemulihan diatur dengan Peraturan Menteri."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kelima",
+     "judul": "Lembaga Penyedia Layanan Berbasis Masyarakat",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "77",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Lembaga Penyedia Layanan Berbasis Masyarakat dapat melaksanakan Pelayanan Terpadu setelah terdaftar pada kementerian yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan tugas pemerintahan di bidang perlindungan anak."
+        },
+        {
+         "nomor": 2,
+         "teks": "Lembaga Penyedia Layanan Berbasis Masyarakat sebagaimana dimaksud pada ayat (1)) harus memenuhi standardisasi layanan yang ditetapkan oleh Menteri."
+        },
+        {
+         "nomor": 3,
+         "teks": "Ketentusn mengenai pendaftaran dan standardisasi Lembaga Penyedia Layanan Berbasis Masyarakat diatur dengan Peraturan Menteri."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "IV",
+   "judul": "PENGHAPUSAN KONTEN DAN/ATAU PEMUTUSAN AKSES INFORMASI ELEKTRONIK DAN/ATAU DOKUMEN ELEKTRONIK",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "78",
+     "penjelasan": [
+      {
+       "label": "Ayat (1)",
+       "isi": [
+        {
+         "teks": "Dalam ketentuan ini diteruskan kepada kejaksaan negeri setempat menyesuaikan dengan tempat kejadian Tindak Pidana Kekerasan Seksual atau tempat laporan disampaikan untuk Tindak Pidana Kekerasan Seksual berbasis elektronik."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (2)",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "Kepolisian Negara Republik Indonesia;"
+        },
+        {
+         "label": "b",
+         "teks": "Kejaksaan Republik Indonesia; dan/atau"
+        },
+        {
+         "label": "c",
+         "teks": "Menteri,"
+        }
+       ],
+       "teks": "Il) Korban, Keluarga Korban, dan/atau Pendamping dapat mengajukan permintaan penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual kepada:"
+      },
+      {
+       "nomor": 2,
+       "teks": "Selain pengajuan sebagaimana dimaksud pada ayat (1) pengajuan permintaan penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual dapat dilakukan oleh LPSK, UPTD PPA, unit pelaksana teknis di bidang sosial, dan unit pelaksana teknis daerah di bidang sosial berdasarkan permintaan Korban, Keluarga Korban, dan/atau Pendamping."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "79",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Permintaan yang diajukan kepada pihak sebagaimana dimaksud dalam Pasal 78 diteruskan kepada Kejaksaan Agung dengan tembusan kepada menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi dan Kepolisian Negara Republik Indonesia melalui sistem informasi yang dikelola oleh Menteri,"
+      },
+      {
+       "nomor": 1,
+       "huruf": [
+        {
+         "label": "c",
+         "teks": "tautan atau uniform resource locator yang spesifik mengarah ke informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual; dan"
+        },
+        {
+         "label": "d",
+         "teks": "dasar permohonan."
+        }
+       ],
+       "teks": "Permintaan yang diteruskan kepada Kejaksaan Agung sebagaimana dimaksud pada ayat (1) paling sedikit memuat: a Identitas pemohon, b. /gambar atau tangkapan layar yang menampilkan informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "80",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Kejaksaan Agung mengeluarkan penetapan penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik dan meneruskan penetapan kepada kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi melalui sistem elektronik."
+      },
+      {
+       "nomor": 2,
+       "teks": "Penetapan Kejaksaan Agung dilakukan dalam waktu paling lama 4x24 (tiga kali dua puluh empat) jam sejak permintaan diteruskan sebagaimana dimaksud dalam Pasal 79 ayat (1)."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "81",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Dalam hal permintaan penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual merupakan muatan pornografi, kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi dapat menindaklanjuti permintaan sebagaimana dimaksud dalam Pasal 79 ayat (1) tanpa menunggu penetapan dari Kejaksaan Agung."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "82",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Ayat (l) Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (2)",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (3)",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan \"sesuai dengan ketentuan peraturan perundang-undangan” adalah termasuk penghapusan dan/atau pemutusan terhadap akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual dilakukan dengan memerintahkan penyelenggara sistem elektronik untuk melakukan pemutusan akses sebagaimana diatur dalam peraturan perundang-undangan di bidang informasi dan transaksi elektronik."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (4)",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "(IN Berdasarkan penetapan penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik sebagaimana dimaksud dalam Pasal 80 ayat (1) kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi melakukan penghapusan konten dan/atau pemutusan terhadap akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual."
+      },
+      {
+       "nomor": 2,
+       "teks": "Penghapusan konten dan/atau pemutusan terhadap akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling lama 1x24 (satu kali dua puluh empat) jam sejak penetapan Kejaksaan Agung."
+      },
+      {
+       "nomor": 3,
+       "teks": "Penghapusan konten dan/atau pemutusan terhadap akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. (Kementerian yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informasi memberitahukan kepada Kejaksaan Agung terkait pelaksanaan penghapusan konten dan/atau pemutusan terhadap akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual melalui sistem informasi yang terintegrasi dengan sistem informasi yang dikelola oleh Menteri."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "83",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Berdasarkan pemberitahuan sebagaimana dimaksud dalam Pasal 82 ayat (4, Kejaksaan Agung meneruskan kepada instansi sebagaimana dimaksud dalam Pasal 78 dalam jangka waktu paling lama 1x24 (satu kali dua puluh empat) jam."
+      },
+      {
+       "nomor": 2,
+       "teks": "Instansi yang mendapatkan pemberitahuan sebagaimana dimaksud pada ayat (1) menyampaikan kepada Korban atau Keluarga Korban dalam jangka waktu paling lama 1x24 (satu kali dua puluh empat) jam."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "84",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Penghapusan konten dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual sebagaimana dimaksud dalam Pasal 78 sampai dengan Pasal 83 dilakukan dengan memperhatikan kepentingan penegakan hukum dan pembuktian."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "V",
+   "judul": "SISTEM INFORMASI",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "85",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Untuk mendukung penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual serta Pemenuhan Hak Korban dan Keluarga Korban dalam Penanganan, Pelindungan, dan Pemulihan, Menteri mengembangkan sistem informasi."
+      },
+      {
+       "nomor": 2,
+       "teks": "Sistem informasi sebagaimana dimaksud pada ayat (1) dapat digunakan oleh Pemerintah Daerah kabupaten/kota, Pemerintah Daerah provinsi, dan kementerian/lembaga terkait atau diintegrasikan dengan sistem informasi milik Pemerintah Daerah kabupaten/kota, Pemerintah Daerah provinsi, dan kementerian / lembaga terkait."
+      },
+      {
+       "nomor": 3,
+       "teks": "Sistem informasi sebagaimana dimaksud pada ayat (1) dikelola oleh Menteri."
+      },
+      {
+       "nomor": 4,
+       "teks": "Sistem informasi sebagaimana dimaksud pada ayat (1) diselenggarakan berdasarkan sistem pemerintahan berbasis elektronik sesuai dengan ketentuan peraturan perundang-undangan."
+      },
+      {
+       "nomor": 5,
+       "teks": "Ketentuan mengenai sistem informasi sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "VI",
+   "judul": "KETENTUAN LAIN-LAIN",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "86",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Ketentuan dalam Peraturan Pemerintah ini berlaku juga bagi daerah yang memiliki status istimewa atau otonomi khusus, sepanjang tidak diatur secara khusus dalam undang-undang yang mengatur keistimewaan dan kekhususan daerah."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "VII",
+   "judul": "KETENTUAN PENUTUP",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "87",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "penjelasan_umum": [
+  "Negara menjamin hak setiap warga negara untuk mendapatkan Pelindungan dari kekerasan, bebas dari penyiksaan, atau perlakuan yang merendahkan derajat martabat manusia, sebagaimana diamanatkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Kekerasan seksual merupakan bentuk tindakan yang merendahkan derajat dan martabat manusia, bertentangan dengan mulai ketuhanan dan kemanusiaan, serta menimbulkan gangguan keamanan dan ketenteraman Masyarakat.",
+  "Pencegahan Tindak Pidana Kekerasan Seksual dilakukan oleh Pemerintah Pusat, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten/kota secara cepat, terpadu, dan terintegrasi dengan melibatkan Masyarakat, baik akademisi, praktisi, tokoh agama, tokoh Masyarakat, maupun pihak swasta. Penyelenggaraan Pencegahan dilakukan dengan memenuhi aksesibilitas bagi anak, Penyandang Disabilitas, dan lanjut usia. Dalam menyelenggarakan Pencegahan dilakukan dalam bidang, situasi khusus, dan berdasarkan tempat sebagaimana diatur dalam Pasal 79 Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual.",
+  "Korban Tindak Pidana Kekerasan Seksual berhak atas Penanganan, Pelindungan, dan Pemulihan sejak terjadinya Tindak Pidana Kekerasan Seksual sebagaimana diatur dalam Pasal 68 ayat (1) dan ayat (2) Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual. Dalam hal korban merupakan Penyandang Disabilitas selain mendapatkan hak atas Penanganan, Pelindungan, dan Pemulihan, Korban berhak mendapat aksesibilitas dan akomodasi yang layak guna pemenuhan haknya sesuai dengan ketentuan peraturan perundang-undangan. Korban dalam mendapatkan pemenuhan hak atas Pemulihan Rehabilitasi medis, Rehabilitasi mental dan sosial, pemberdayaan sosial, Restitusi dan/atau kompensasi, dan reintegrasi sosial, Korban mendapatkan hak atas Pemulihan sebelum dan selama proses peradilan serta Pemulihan setelah proses peradilan.",
+  "Salah satu bentuk Penanganan dan Pemulihan terhadap Korban Tindak Pidana Kekerasan Seksual yaitu penghapusan dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual, yang merupakan kewenangan Pemerintah Pusat diatur dalam Pasal 46, Pasal 68 huruf g, dan Pasal 70 ayat (2) huruf l Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual. Pemenuhan Hak Korban tersebut merupakan kewajiban negara dan dilaksanakan sesuai dengan kondisi dan kebutuhan Korban. Upaya Penanganan, Pelindungan, dan Pemulihan Korban dilaksanakan secara terpadu dan lintas sektor pada tingkat pusat, tingkat daerah provinsi, dan tingkat daerah kabupaten/kota, Selain itu, perhatian yang besar terhadap Korban juga diberikan dalam bentuk Restitusi oleh pelaku Tindak Pidana Kekerasan Seksual sebagai ganti kerugian bagi Korban, dan jika harta kekayaan terpidana yang disita tidak mencukupi biaya Restitusi, maka negara memberikan kompensasi kepada Korban sesuai dengan keputusan pengadilan yang dibayarkan melalui dana bantuan Korban. Untuk kelancaran pelaksanaan Penanganan, Pelindungan, dan Pemulihan Korban perlu pengaturan yang mengefektifkan pelaksanaan Penanganan, Pelindungan, dan Pemulihan Korban dengan menentukan tugas dari setiap kementerian, lembaga, dan perangkat daerah dalam upaya Penanganan, Pelindungan, dan Pemulihan Korban. Peraturan Pemerintah ini disusun untuk melaksanakan ketentuan Pasal 46 ayat (2), Pasal 66 ayat (3), dan Pasal 80 Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual terkait dengan penghapusan dan/atau pemutusan akses informasi elektronik dan/atau dokumen elektronik yang bermuatan Tindak Pidana Kekerasan Seksual, penyelenggaraan Pencegahan Tindak Pidana Kekerasan Seksual, serta tata cara Penanganan, Pelindungan, dan Pemulihan yang diberikan kepada Korban."
+ ],
+ "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+ "pengesahan": {
+  "disahkan": {
+   "tempat": "Jakarta",
+   "tanggal": "18 Juni 2025",
+   "jabatan": "PRESIDEN REPUBLIK INDONESIA",
+   "nama": "PRABOWO SUBIANTO"
+  },
+  "diundangkan": {
+   "tempat": "Jakarta",
+   "tanggal": "18 Juni 2025",
+   "jabatan": "MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA",
+   "nama": "PRASETYO HADI"
+  }
+ }
+}
